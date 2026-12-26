@@ -6,7 +6,9 @@ How few pieces turn one regular polygon into another, or into a rectangle or a m
 This site puts the best known counts beside the known lower bounds, cites every one, and animates dissections
 whose cuts are given in a research paper, with exact coordinates and isometries.
 
-Open `site/index.html` in a browser. There is nothing to install and no server is needed.
+Website: https://liam-moore-0504.github.io/Geometric-Dissections-and-Scissors-Congruence/
+
+To use it offline, open `site/index.html` in a browser. There is nothing to install and no server is needed.
 
 - `index.html`: choose a polygon, a target and a type of dissection
 - `chart.html`: all pairs up to 20 sides; click an entry for its citations
