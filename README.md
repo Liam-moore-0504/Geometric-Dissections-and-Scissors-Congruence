@@ -75,4 +75,9 @@ The chart can leave manuscripts out.
 OEIS data: The On-Line Encyclopedia of Integer Sequences, https://oeis.org/, CC BY-SA 4.0.
 Piece counts: G. Theobald, [Geometric Dissections Database](http://www.gavin-theobald.uk/HTML/Home.html), and
 E. W. Weisstein, [MathWorld](https://mathworld.wolfram.com/RegularPolygonDissection.html).
-Individual credits are shown with each dissection. A licence for this repository has not been chosen yet.
+Individual credits are shown with each dissection.
+
+- **Code** (`tools/`, `tests/`, `.github/`, and the HTML, CSS and JavaScript in `site/`): [MIT](LICENSE), © 2026 Liam Moore.
+- **Original text, computed coordinates, equations and animations:** [CC BY 4.0](LICENSE-CC-BY-4.0.txt), © 2026 Liam Moore.
+- **Not covered:** OEIS data, which stays under CC BY-SA 4.0; counts, names and links from Theobald's database and MathWorld;
+  the dissections and figures of the cited authors; and the cited papers, including Liam Moore's own.
