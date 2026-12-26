@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Full Chart | Geometric Dissections &amp; Scissors Congruence</title>
+<meta name="description" content="Fewest known pieces between regular polygons with up to 20 sides, with a citation for every entry.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="band" aria-label="Pages"><a href="index.html">Dissections</a><a href="chart.html" aria-current=page>Full Chart</a><a href="theobald.html">Theobald’s Database</a><a href="open.html">Open Problems</a><a href="https://liam-moore-0504.github.io/miniature-doodle/">About the Author</a></nav>
+<main class="band">
+<h1>Full Chart</h1>
+<p>Fewest pieces to turn one regular polygon into another. Click any entry for its citations.</p>
+<div class="filters">
+  <label for="rule">Type of dissection</label><select id="rule"></select>
+  <label class="check"><input id="ms" type="checkbox" checked> Count unrefereed manuscripts</label>
+</div>
+<div class="with-key">
+<div class="scroll" id="wrap"><table id="grid"></table></div>
+<aside class="keybox" aria-labelledby="keytitle">
+  <h2 id="keytitle">Key</h2>
+  <ul class="key">
+    <li><i class="k anim"></i> Animation available</li>
+    <li><i class="k"></i> Citations only</li>
+    <li><i class="k exact"><span>#</span></i> Minimum settled</li>
+    <li><i class="k"># – #</i> Lower bound – best known</li>
+    <li><i class="k gap">≥ #</i> No dissection recorded, lower bound only</li>
+    <li><i class="k">†</i> Lower bound rests on an unrefereed manuscript</li>
+    <li><i class="k same"></i> Same polygon</li>
+  </ul>
+</aside>
+</div>
+</main>
+<dialog id="detail" aria-labelledby="dt"><div id="dbody"></div><div class="controls"><a id="dopen" class="button" href="#">Open this dissection</a><a id="dtheo" class="ghost" target="_blank" rel="noopener">See the cuts on Theobald’s site</a><button id="dclose">Close</button></div></dialog>
+<footer class="band"><p>Piece counts come from <a href="https://oeis.org/">The On-Line Encyclopedia of Integer Sequences</a> (CC BY-SA 4.0), Theobald’s <a href="http://www.gavin-theobald.uk/HTML/Home.html">Geometric Dissections Database</a> and <a href="https://mathworld.wolfram.com/RegularPolygonDissection.html">MathWorld</a>. Every animated cut is taken from a figure or stated coordinates in the paper cited beside it. <span id="asof"></span></p><p>Compiled by <a href="https://liam-moore-0504.github.io/miniature-doodle/">Liam Moore</a>.</p></footer>
+<script src="data.js"></script>
+<script src="shared.js"></script>
+<script src="chart.js"></script>
+</body>
+</html>

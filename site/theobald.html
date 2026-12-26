@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Theobald’s Database | Geometric Dissections &amp; Scissors Congruence</title>
+<meta name="description" content="A searchable catalogue of Gavin Theobald’s geometric dissections, linking to each drawing on his website.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="band" aria-label="Pages"><a href="index.html">Dissections</a><a href="chart.html">Full Chart</a><a href="theobald.html" aria-current=page>Theobald’s Database</a><a href="open.html">Open Problems</a><a href="https://liam-moore-0504.github.io/miniature-doodle/">About the Author</a></nav>
+<main class="band">
+<h1>Theobald’s Database</h1>
+<p id="intro"></p>
+<p>Every entry below opens the matching drawing on his website. The drawings are his, so they are not copied here. Counts are the best he knows of, not proved minimums.</p>
+<div class="filters">
+  <label for="kind">Kind</label><select id="kind"></select>
+  <label for="shape">Using</label><select id="shape"></select>
+  <span id="count" aria-live="polite"></span>
+</div>
+<div id="cats"></div>
+<h2 style="margin-top:48px">How to read the names</h2>
+<p>{n} is a regular polygon with n sides. {n/m} is a star polygon, for example {5/2}, the pentagram. R√2, Rϕ and R2 are rectangles with sides in the ratio √2 (silver), the golden ratio, and 2 (domino). R× is a rectangle whose shape was chosen to use the fewest pieces. G and L are the Greek and Latin crosses.</p>
+<h2 style="margin-top:32px">Recent changes on his site</h2>
+<div id="recent"></div>
+<h2 style="margin-top:32px">His explanations of the methods</h2>
+<ul class="links" id="methods"></ul>
+<h2 style="margin-top:32px">More on his site</h2>
+<ul class="links" id="more"></ul>
+</main>
+<footer class="band"><p>Piece counts come from <a href="https://oeis.org/">The On-Line Encyclopedia of Integer Sequences</a> (CC BY-SA 4.0), Theobald’s <a href="http://www.gavin-theobald.uk/HTML/Home.html">Geometric Dissections Database</a> and <a href="https://mathworld.wolfram.com/RegularPolygonDissection.html">MathWorld</a>. Every animated cut is taken from a figure or stated coordinates in the paper cited beside it. <span id="asof"></span></p><p>Compiled by <a href="https://liam-moore-0504.github.io/miniature-doodle/">Liam Moore</a>.</p></footer>
+<script src="data.js"></script>
+<script src="theobald-data.js"></script>
+<script src="shared.js"></script>
+<script src="theobald.js"></script>
+</body>
+</html>

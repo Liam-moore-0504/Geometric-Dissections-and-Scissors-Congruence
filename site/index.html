@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Geometric Dissections &amp; Scissors Congruence</title>
+<meta name="description" content="Cited, animated dissections of regular polygons with exact coordinates, cuts and isometries.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="band" aria-label="Pages"><a href="index.html" aria-current=page>Dissections</a><a href="chart.html">Full Chart</a><a href="theobald.html">Theobald’s Database</a><a href="open.html">Open Problems</a><a href="https://liam-moore-0504.github.io/miniature-doodle/">About the Author</a></nav>
+<main>
+<header class="band">
+  <h1>Geometric Dissections &amp; Scissors Congruence</h1>
+  <form id="pick" onsubmit="return false">
+    <div><label for="n">Cut a regular</label><select id="n"></select></div>
+    <div><label for="t">to form a</label><select id="t"></select></div>
+    <div class="wide"><label for="rule">Type of dissection</label><select id="rule"></select></div>
+  </form>
+</header>
+<section class="stage" aria-label="Dissection viewer">
+  <div class="head"><div><h2 id="title"></h2><p id="sub"></p></div><div id="variants" role="group" aria-label="Recorded dissections"></div></div>
+  <p id="cite"></p>
+  <svg id="stage" role="img" aria-labelledby="title"></svg>
+  <div class="controls" id="controls">
+    <button id="play" class="primary">Play</button>
+    <button id="back" aria-label="Previous piece">Back</button>
+    <button id="next" aria-label="Next piece">Next piece</button>
+    <input id="scrub" type="range" min="0" max="1000" value="0" aria-label="Animation position">
+    <label class="check"><input id="labels" type="checkbox" checked> Labels</label>
+    <label class="check"><input id="dots" type="checkbox"> Meeting points</label>
+  </div>
+  <p id="names"></p>
+  <ul id="legend" aria-label="Meeting point colours"></ul>
+  <p id="readout" aria-live="polite"></p>
+</section>
+<article id="math" class="band" aria-label="Mathematics"></article>
+</main>
+<footer class="band"><p>Piece counts come from <a href="https://oeis.org/">The On-Line Encyclopedia of Integer Sequences</a> (CC BY-SA 4.0), Theobald’s <a href="http://www.gavin-theobald.uk/HTML/Home.html">Geometric Dissections Database</a> and <a href="https://mathworld.wolfram.com/RegularPolygonDissection.html">MathWorld</a>. Every animated cut is taken from a figure or stated coordinates in the paper cited beside it. <span id="asof"></span></p><p>Compiled by <a href="https://liam-moore-0504.github.io/miniature-doodle/">Liam Moore</a>.</p></footer>
+<script src="data.js"></script>
+<script src="shared.js"></script>
+<script src="viewer.js"></script>
+</body>
+</html>

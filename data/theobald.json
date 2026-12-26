@@ -1,0 +1,7255 @@
+{
+"fetched": "2026-12-26",
+"stated": 786,
+"updated": "25 December 2026",
+"groups": [
+{
+"title": "Polygon/Polygram Dissections: {p}–{q}",
+"items": [
+{
+"s": [
+"3",
+"4"
+],
+"k": 4,
+"url": "http://www.gavin-theobald.uk/HTML/SquareOdd.html#Triangle"
+},
+{
+"s": [
+"3",
+"5"
+],
+"k": 6,
+"url": "http://www.gavin-theobald.uk/HTML/Pentagon.html#Triangle"
+},
+{
+"s": [
+"4",
+"5"
+],
+"k": 6,
+"url": "http://www.gavin-theobald.uk/HTML/Pentagon.html#Square"
+},
+{
+"s": [
+"3",
+"6"
+],
+"k": 5,
+"url": "http://www.gavin-theobald.uk/HTML/Hexagon.html#Triangle"
+},
+{
+"s": [
+"4",
+"6"
+],
+"k": 5,
+"url": "http://www.gavin-theobald.uk/HTML/Hexagon.html#Square"
+},
+{
+"s": [
+"5",
+"6"
+],
+"k": 7,
+"url": "http://www.gavin-theobald.uk/HTML/Hexagon.html#Pentagon"
+},
+{
+"s": [
+"3",
+"7"
+],
+"k": 8,
+"url": "http://www.gavin-theobald.uk/HTML/Heptagon.html#Triangle"
+},
+{
+"s": [
+"4",
+"7"
+],
+"k": 7,
+"url": "http://www.gavin-theobald.uk/HTML/Heptagon.html#Square"
+},
+{
+"s": [
+"5",
+"7"
+],
+"k": 9,
+"url": "http://www.gavin-theobald.uk/HTML/Heptagon.html#Pentagon"
+},
+{
+"s": [
+"6",
+"7"
+],
+"k": 8,
+"url": "http://www.gavin-theobald.uk/HTML/Heptagon.html#Hexagon"
+},
+{
+"s": [
+"3",
+"8"
+],
+"k": 7,
+"url": "http://www.gavin-theobald.uk/HTML/Octagon.html#Triangle"
+},
+{
+"s": [
+"4",
+"8"
+],
+"k": 5,
+"url": "http://www.gavin-theobald.uk/HTML/Octagon.html#Square"
+},
+{
+"s": [
+"5",
+"8"
+],
+"k": 9,
+"url": "http://www.gavin-theobald.uk/HTML/Octagon.html#Pentagon",
+"flip": 8
+},
+{
+"s": [
+"6",
+"8"
+],
+"k": 8,
+"url": "http://www.gavin-theobald.uk/HTML/Octagon.html#Hexagon",
+"flip": 7
+},
+{
+"s": [
+"7",
+"8"
+],
+"k": 11,
+"url": "http://www.gavin-theobald.uk/HTML/Octagon.html#Heptagon",
+"flip": 10
+},
+{
+"s": [
+"3",
+"9"
+],
+"k": 8,
+"url": "http://www.gavin-theobald.uk/HTML/Enneagon.html#Triangle"
+},
+{
+"s": [
+"4",
+"9"
+],
+"k": 9,
+"url": "http://www.gavin-theobald.uk/HTML/Enneagon.html#Square"
+},
+{
+"s": [
+"5",
+"9"
+],
+"k": 10,
+"url": "http://www.gavin-theobald.uk/HTML/Enneagon.html#Pentagon"
+},
+{
+"s": [
+"6",
+"9"
+],
+"k": 11,
+"url": "http://www.gavin-theobald.uk/HTML/Enneagon.html#Hexagon",
+"flip": 10
+},
+{
+"s": [
+"7",
+"9"
+],
+"k": 13,
+"url": "http://www.gavin-theobald.uk/HTML/Enneagon.html#Heptagon"
+},
+{
+"s": [
+"8",
+"9"
+],
+"k": 12,
+"url": "http://www.gavin-theobald.uk/HTML/Enneagon.html#Octagon"
+},
+{
+"s": [
+"3",
+"10"
+],
+"k": 7,
+"url": "http://www.gavin-theobald.uk/HTML/Decagon.html#Triangle"
+},
+{
+"s": [
+"4",
+"10"
+],
+"k": 7,
+"url": "http://www.gavin-theobald.uk/HTML/Decagon.html#Square"
+},
+{
+"s": [
+"5",
+"10"
+],
+"k": 9,
+"url": "http://www.gavin-theobald.uk/HTML/Decagon.html#Pentagon"
+},
+{
+"s": [
+"6",
+"10"
+],
+"k": 9,
+"url": "http://www.gavin-theobald.uk/HTML/Decagon.html#Hexagon",
+"flip": 8
+},
+{
+"s": [
+"7",
+"10"
+],
+"k": 11,
+"url": "http://www.gavin-theobald.uk/HTML/Decagon.html#Heptagon"
+},
+{
+"s": [
+"8",
+"10"
+],
+"k": 10,
+"url": "http://www.gavin-theobald.uk/HTML/Decagon.html#Octagon"
+},
+{
+"s": [
+"9",
+"10"
+],
+"k": 13,
+"url": "http://www.gavin-theobald.uk/HTML/Decagon.html#Enneagon"
+},
+{
+"s": [
+"3",
+"12"
+],
+"k": 8,
+"url": "http://www.gavin-theobald.uk/HTML/Dodecagon.html#Triangle"
+},
+{
+"s": [
+"4",
+"12"
+],
+"k": 6,
+"url": "http://www.gavin-theobald.uk/HTML/Dodecagon.html#Square"
+},
+{
+"s": [
+"5",
+"12"
+],
+"k": 10,
+"url": "http://www.gavin-theobald.uk/HTML/Dodecagon.html#Pentagon"
+},
+{
+"s": [
+"6",
+"12"
+],
+"k": 6,
+"url": "http://www.gavin-theobald.uk/HTML/Dodecagon.html#Hexagon"
+},
+{
+"s": [
+"7",
+"12"
+],
+"k": 11,
+"url": "http://www.gavin-theobald.uk/HTML/Dodecagon.html#Heptagon"
+},
+{
+"s": [
+"8",
+"12"
+],
+"k": 10,
+"url": "http://www.gavin-theobald.uk/HTML/Dodecagon.html#Octagon"
+},
+{
+"s": [
+"9",
+"12"
+],
+"k": 13,
+"url": "http://www.gavin-theobald.uk/HTML/Dodecagon.html#Enneagon"
+},
+{
+"s": [
+"10",
+"12"
+],
+"k": 12,
+"url": "http://www.gavin-theobald.uk/HTML/Dodecagon.html#Decagon",
+"flip": 11
+},
+{
+"s": [
+"3",
+"5/2"
+],
+"k": 7,
+"url": "http://www.gavin-theobald.uk/HTML/Pentagram.html#Triangle"
+},
+{
+"s": [
+"4",
+"5/2"
+],
+"k": 7,
+"url": "http://www.gavin-theobald.uk/HTML/Pentagram.html#Square"
+},
+{
+"s": [
+"5",
+"5/2"
+],
+"k": 9,
+"url": "http://www.gavin-theobald.uk/HTML/Pentagram.html#Pentagon"
+},
+{
+"s": [
+"6",
+"5/2"
+],
+"k": 9,
+"url": "http://www.gavin-theobald.uk/HTML/Pentagram.html#Hexagon"
+},
+{
+"s": [
+"7",
+"5/2"
+],
+"k": 11,
+"url": "http://www.gavin-theobald.uk/HTML/Pentagram.html#Heptagon"
+},
+{
+"s": [
+"8",
+"5/2"
+],
+"k": 10,
+"url": "http://www.gavin-theobald.uk/HTML/Pentagram.html#Octagon"
+},
+{
+"s": [
+"9",
+"5/2"
+],
+"k": 14,
+"url": "http://www.gavin-theobald.uk/HTML/Pentagram.html#Enneagon"
+},
+{
+"s": [
+"10",
+"5/2"
+],
+"k": 6,
+"url": "http://www.gavin-theobald.uk/HTML/Pentagram.html#Decagon"
+},
+{
+"s": [
+"12",
+"5/2"
+],
+"k": 12,
+"url": "http://www.gavin-theobald.uk/HTML/Pentagram.html#Dodecagon"
+},
+{
+"s": [
+"3",
+"6/2"
+],
+"k": 5,
+"url": "http://www.gavin-theobald.uk/HTML/Hexagram.html#Triangle"
+},
+{
+"s": [
+"4",
+"6/2"
+],
+"k": 5,
+"url": "http://www.gavin-theobald.uk/HTML/Hexagram.html#Square"
+},
+{
+"s": [
+"5",
+"6/2"
+],
+"k": 8,
+"url": "http://www.gavin-theobald.uk/HTML/Hexagram.html#Pentagon"
+},
+{
+"s": [
+"6",
+"6/2"
+],
+"k": 6,
+"url": "http://www.gavin-theobald.uk/HTML/Hexagram.html#Hexagon"
+},
+{
+"s": [
+"7",
+"6/2"
+],
+"k": 9,
+"url": "http://www.gavin-theobald.uk/HTML/Hexagram.html#Heptagon"
+},
+{
+"s": [
+"8",
+"6/2"
+],
+"k": 8,
+"url": "http://www.gavin-theobald.uk/HTML/Hexagram.html#Octagon"
+},
+{
+"s": [
+"9",
+"6/2"
+],
+"k": 11,
+"url": "http://www.gavin-theobald.uk/HTML/Hexagram.html#Enneagon"
+},
+{
+"s": [
+"10",
+"6/2"
+],
+"k": 9,
+"url": "http://www.gavin-theobald.uk/HTML/Hexagram.html#Decagon"
+},
+{
+"s": [
+"12",
+"6/2"
+],
+"k": 9,
+"url": "http://www.gavin-theobald.uk/HTML/Hexagram.html#Dodecagon"
+},
+{
+"s": [
+"5/2",
+"6/2"
+],
+"k": 10,
+"url": "http://www.gavin-theobald.uk/HTML/Hexagram.html#Pentagram"
+},
+{
+"s": [
+"3",
+"8/2"
+],
+"k": 9,
+"url": "http://www.gavin-theobald.uk/HTML/Octagram1.html#Triangle"
+},
+{
+"s": [
+"4",
+"8/2"
+],
+"k": 7,
+"url": "http://www.gavin-theobald.uk/HTML/Octagram1.html#Square"
+},
+{
+"s": [
+"5",
+"8/2"
+],
+"k": 11,
+"url": "http://www.gavin-theobald.uk/HTML/Octagram1.html#Pentagon"
+},
+{
+"s": [
+"6",
+"8/2"
+],
+"k": 9,
+"url": "http://www.gavin-theobald.uk/HTML/Octagram1.html#Hexagon"
+},
+{
+"s": [
+"7",
+"8/2"
+],
+"k": 12,
+"url": "http://www.gavin-theobald.uk/HTML/Octagram1.html#Heptagon",
+"date": [
+"2023-11-29",
+"improved"
+]
+},
+{
+"s": [
+"8",
+"8/2"
+],
+"k": 11,
+"url": "http://www.gavin-theobald.uk/HTML/Octagram1.html#Octagon"
+},
+{
+"s": [
+"9",
+"8/2"
+],
+"k": 15,
+"url": "http://www.gavin-theobald.uk/HTML/Octagram1.html#Enneagon"
+},
+{
+"s": [
+"10",
+"8/2"
+],
+"k": 12,
+"url": "http://www.gavin-theobald.uk/HTML/Octagram1.html#Decagon"
+},
+{
+"s": [
+"12",
+"8/2"
+],
+"k": 9,
+"url": "http://www.gavin-theobald.uk/HTML/Octagram1.html#Dodecagon"
+},
+{
+"s": [
+"5/2",
+"8/2"
+],
+"k": 13,
+"url": "http://www.gavin-theobald.uk/HTML/Octagram1.html#Pentagram"
+},
+{
+"s": [
+"6/2",
+"8/2"
+],
+"k": 10,
+"url": "http://www.gavin-theobald.uk/HTML/Octagram1.html#Hexagram"
+},
+{
+"s": [
+"3",
+"8/3"
+],
+"k": 8,
+"url": "http://www.gavin-theobald.uk/HTML/Octagram2.html#Triangle"
+},
+{
+"s": [
+"4",
+"8/3"
+],
+"k": 8,
+"url": "http://www.gavin-theobald.uk/HTML/Octagram2.html#Square"
+},
+{
+"s": [
+"5",
+"8/3"
+],
+"k": 9,
+"url": "http://www.gavin-theobald.uk/HTML/Octagram2.html#Pentagon"
+},
+{
+"s": [
+"6",
+"8/3"
+],
+"k": 9,
+"url": "http://www.gavin-theobald.uk/HTML/Octagram2.html#Hexagon",
+"flip": 8
+},
+{
+"s": [
+"7",
+"8/3"
+],
+"k": 12,
+"url": "http://www.gavin-theobald.uk/HTML/Octagram2.html#Heptagon"
+},
+{
+"s": [
+"8",
+"8/3"
+],
+"k": 6,
+"url": "http://www.gavin-theobald.uk/HTML/Octagram2.html#Octagon"
+},
+{
+"s": [
+"9",
+"8/3"
+],
+"k": 13,
+"url": "http://www.gavin-theobald.uk/HTML/Octagram2.html#Enneagon"
+},
+{
+"s": [
+"10",
+"8/3"
+],
+"k": 12,
+"url": "http://www.gavin-theobald.uk/HTML/Octagram2.html#Decagon"
+},
+{
+"s": [
+"12",
+"8/3"
+],
+"k": 12,
+"url": "http://www.gavin-theobald.uk/HTML/Octagram2.html#Dodecagon"
+},
+{
+"s": [
+"5/2",
+"8/3"
+],
+"k": 13,
+"url": "http://www.gavin-theobald.uk/HTML/Octagram2.html#Pentagram"
+},
+{
+"s": [
+"6/2",
+"8/3"
+],
+"k": 10,
+"url": "http://www.gavin-theobald.uk/HTML/Octagram2.html#Hexagram"
+},
+{
+"s": [
+"8/2",
+"8/3"
+],
+"k": 13,
+"url": "http://www.gavin-theobald.uk/HTML/Octagram2.html#Octagram"
+},
+{
+"s": [
+"3",
+"10/2"
+],
+"k": 10,
+"url": "http://www.gavin-theobald.uk/HTML/Decagram.html#Triangle"
+},
+{
+"s": [
+"4",
+"10/2"
+],
+"k": 10,
+"url": "http://www.gavin-theobald.uk/HTML/Decagram.html#Square",
+"flip": 9
+},
+{
+"s": [
+"5",
+"10/2"
+],
+"k": 7,
+"url": "http://www.gavin-theobald.uk/HTML/Decagram.html#Pentagon"
+},
+{
+"s": [
+"6",
+"10/2"
+],
+"k": 11,
+"url": "http://www.gavin-theobald.uk/HTML/Decagram.html#Hexagon",
+"flip": 10
+},
+{
+"s": [
+"7",
+"10/2"
+],
+"k": 14,
+"url": "http://www.gavin-theobald.uk/HTML/Decagram.html#Heptagon",
+"flip": 13
+},
+{
+"s": [
+"8",
+"10/2"
+],
+"k": 13,
+"url": "http://www.gavin-theobald.uk/HTML/Decagram.html#Octagon",
+"flip": 12
+},
+{
+"s": [
+"9",
+"10/2"
+],
+"k": 17,
+"url": "http://www.gavin-theobald.uk/HTML/Decagram.html#Enneagon"
+},
+{
+"s": [
+"10",
+"10/2"
+],
+"k": 14,
+"url": "http://www.gavin-theobald.uk/HTML/Decagram.html#Decagon"
+},
+{
+"s": [
+"12",
+"10/2"
+],
+"k": 14,
+"url": "http://www.gavin-theobald.uk/HTML/Decagram.html#Dodecagon"
+},
+{
+"s": [
+"5/2",
+"10/2"
+],
+"k": 15,
+"url": "http://www.gavin-theobald.uk/HTML/Decagram.html#Pentagram"
+},
+{
+"s": [
+"6/2",
+"10/2"
+],
+"k": 13,
+"url": "http://www.gavin-theobald.uk/HTML/Decagram.html#Hexagram",
+"flip": 12
+},
+{
+"s": [
+"8/2",
+"10/2"
+],
+"k": 16,
+"url": "http://www.gavin-theobald.uk/HTML/Decagram.html#Octagram1",
+"flip": 14
+},
+{
+"s": [
+"8/3",
+"10/2"
+],
+"k": 14,
+"url": "http://www.gavin-theobald.uk/HTML/Decagram.html#Octagram2"
+},
+{
+"s": [
+"3",
+"12/2"
+],
+"k": 6,
+"url": "http://www.gavin-theobald.uk/HTML/Dodecagram.html#Triangle"
+},
+{
+"s": [
+"4",
+"12/2"
+],
+"k": 8,
+"url": "http://www.gavin-theobald.uk/HTML/Dodecagram.html#Square"
+},
+{
+"s": [
+"5",
+"12/2"
+],
+"k": 12,
+"url": "http://www.gavin-theobald.uk/HTML/Dodecagram.html#Pentagon",
+"flip": 11
+},
+{
+"s": [
+"6",
+"12/2"
+],
+"k": 8,
+"url": "http://www.gavin-theobald.uk/HTML/Dodecagram.html#Hexagon"
+},
+{
+"s": [
+"7",
+"12/2"
+],
+"k": 11,
+"url": "http://www.gavin-theobald.uk/HTML/Dodecagram.html#Heptagon"
+},
+{
+"s": [
+"8",
+"12/2"
+],
+"k": 12,
+"url": "http://www.gavin-theobald.uk/HTML/Dodecagram.html#Octagon"
+},
+{
+"s": [
+"9",
+"12/2"
+],
+"k": 14,
+"url": "http://www.gavin-theobald.uk/HTML/Dodecagram.html#Enneagon"
+},
+{
+"s": [
+"10",
+"12/2"
+],
+"k": 12,
+"url": "http://www.gavin-theobald.uk/HTML/Dodecagram.html#Decagon"
+},
+{
+"s": [
+"12",
+"12/2"
+],
+"k": 13,
+"url": "http://www.gavin-theobald.uk/HTML/Dodecagram.html#Dodecagon",
+"flip": 12
+},
+{
+"s": [
+"5/2",
+"12/2"
+],
+"k": 14,
+"url": "http://www.gavin-theobald.uk/HTML/Dodecagram.html#Pentagram"
+},
+{
+"s": [
+"6/2",
+"12/2"
+],
+"k": 9,
+"url": "http://www.gavin-theobald.uk/HTML/Dodecagram.html#Hexagram"
+},
+{
+"s": [
+"8/2",
+"12/2"
+],
+"k": 13,
+"url": "http://www.gavin-theobald.uk/HTML/Dodecagram.html#Octagram1"
+},
+{
+"s": [
+"8/3",
+"12/2"
+],
+"k": 14,
+"url": "http://www.gavin-theobald.uk/HTML/Dodecagram.html#Octagram2",
+"flip": 13
+},
+{
+"s": [
+"10/2",
+"12/2"
+],
+"k": 17,
+"url": "http://www.gavin-theobald.uk/HTML/Dodecagram.html#Decagram"
+},
+{
+"s": [
+"3",
+"12/3"
+],
+"k": 10,
+"url": "http://www.gavin-theobald.uk/HTML/Dodecagram2.html#Triangle"
+},
+{
+"s": [
+"4",
+"12/3"
+],
+"k": 8,
+"url": "http://www.gavin-theobald.uk/HTML/Dodecagram2.html#Square"
+},
+{
+"s": [
+"5",
+"12/3"
+],
+"k": 12,
+"url": "http://www.gavin-theobald.uk/HTML/Dodecagram2.html#Pentagon"
+},
+{
+"s": [
+"6",
+"12/3"
+],
+"k": 10,
+"url": "http://www.gavin-theobald.uk/HTML/Dodecagram2.html#Hexagon"
+},
+{
+"s": [
+"7",
+"12/3"
+],
+"k": 13,
+"url": "http://www.gavin-theobald.uk/HTML/Dodecagram2.html#Heptagon"
+},
+{
+"s": [
+"8",
+"12/3"
+],
+"k": 12,
+"url": "http://www.gavin-theobald.uk/HTML/Dodecagram2.html#Octagon"
+},
+{
+"s": [
+"10",
+"12/3"
+],
+"k": 14,
+"url": "http://www.gavin-theobald.uk/HTML/Dodecagram2.html#Decagon"
+},
+{
+"s": [
+"12",
+"12/3"
+],
+"k": 12,
+"url": "http://www.gavin-theobald.uk/HTML/Dodecagram2.html#Dodecagon"
+},
+{
+"s": [
+"5/2",
+"12/3"
+],
+"k": 15,
+"url": "http://www.gavin-theobald.uk/HTML/Dodecagram2.html#Pentagram"
+},
+{
+"s": [
+"6/2",
+"12/3"
+],
+"k": 11,
+"url": "http://www.gavin-theobald.uk/HTML/Dodecagram2.html#Hexagram"
+},
+{
+"s": [
+"8/2",
+"12/3"
+],
+"k": 13,
+"url": "http://www.gavin-theobald.uk/HTML/Dodecagram2.html#Octagram1"
+},
+{
+"s": [
+"8/3",
+"12/3"
+],
+"k": 14,
+"url": "http://www.gavin-theobald.uk/HTML/Dodecagram2.html#Octagram2"
+},
+{
+"s": [
+"12/2",
+"12/3"
+],
+"k": 14,
+"url": "http://www.gavin-theobald.uk/HTML/Dodecagram2.html#Dodecagram"
+},
+{
+"s": [
+"3",
+"G"
+],
+"k": 5,
+"url": "http://www.gavin-theobald.uk/HTML/GreekCross.html#Triangle"
+},
+{
+"s": [
+"4",
+"G"
+],
+"k": 4,
+"url": "http://www.gavin-theobald.uk/HTML/GreekCross.html#Square"
+},
+{
+"s": [
+"5",
+"G"
+],
+"k": 7,
+"url": "http://www.gavin-theobald.uk/HTML/GreekCross.html#Pentagon"
+},
+{
+"s": [
+"6",
+"G"
+],
+"k": 7,
+"url": "http://www.gavin-theobald.uk/HTML/GreekCross.html#Hexagon"
+},
+{
+"s": [
+"7",
+"G"
+],
+"k": 9,
+"url": "http://www.gavin-theobald.uk/HTML/GreekCross.html#Heptagon"
+},
+{
+"s": [
+"8",
+"G"
+],
+"k": 8,
+"url": "http://www.gavin-theobald.uk/HTML/GreekCross.html#Octagon"
+},
+{
+"s": [
+"9",
+"G"
+],
+"k": 11,
+"url": "http://www.gavin-theobald.uk/HTML/GreekCross.html#Enneagon"
+},
+{
+"s": [
+"10",
+"G"
+],
+"k": 10,
+"url": "http://www.gavin-theobald.uk/HTML/GreekCross.html#Decagon"
+},
+{
+"s": [
+"12",
+"G"
+],
+"k": 6,
+"url": "http://www.gavin-theobald.uk/HTML/GreekCross.html#Dodecagon"
+},
+{
+"s": [
+"5/2",
+"G"
+],
+"k": 10,
+"url": "http://www.gavin-theobald.uk/HTML/GreekCross.html#Pentagram"
+},
+{
+"s": [
+"6/2",
+"G"
+],
+"k": 8,
+"url": "http://www.gavin-theobald.uk/HTML/GreekCross.html#Hexagram"
+},
+{
+"s": [
+"8/2",
+"G"
+],
+"k": 7,
+"url": "http://www.gavin-theobald.uk/HTML/GreekCross.html#Octagram1"
+},
+{
+"s": [
+"8/3",
+"G"
+],
+"k": 10,
+"url": "http://www.gavin-theobald.uk/HTML/GreekCross.html#Octagram2"
+},
+{
+"s": [
+"10/2",
+"G"
+],
+"k": 13,
+"url": "http://www.gavin-theobald.uk/HTML/GreekCross.html#Decagram"
+},
+{
+"s": [
+"12/2",
+"G"
+],
+"k": 10,
+"url": "http://www.gavin-theobald.uk/HTML/GreekCross.html#Dodecagram1"
+},
+{
+"s": [
+"12/3",
+"G"
+],
+"k": 10,
+"url": "http://www.gavin-theobald.uk/HTML/GreekCross.html#Dodecagram2"
+},
+{
+"s": [
+"3",
+"L"
+],
+"k": 5,
+"url": "http://www.gavin-theobald.uk/HTML/LatinCross.html#Triangle"
+},
+{
+"s": [
+"4",
+"L"
+],
+"k": 5,
+"url": "http://www.gavin-theobald.uk/HTML/LatinCross.html#Square"
+},
+{
+"s": [
+"5",
+"L"
+],
+"k": 8,
+"url": "http://www.gavin-theobald.uk/HTML/LatinCross.html#Pentagon"
+},
+{
+"s": [
+"6",
+"L"
+],
+"k": 6,
+"url": "http://www.gavin-theobald.uk/HTML/LatinCross.html#Hexagon"
+},
+{
+"s": [
+"7",
+"L"
+],
+"k": 8,
+"url": "http://www.gavin-theobald.uk/HTML/LatinCross.html#Heptagon"
+},
+{
+"s": [
+"8",
+"L"
+],
+"k": 8,
+"url": "http://www.gavin-theobald.uk/HTML/LatinCross.html#Octagon"
+},
+{
+"s": [
+"9",
+"L"
+],
+"k": 10,
+"url": "http://www.gavin-theobald.uk/HTML/LatinCross.html#Enneagon"
+},
+{
+"s": [
+"10",
+"L"
+],
+"k": 10,
+"url": "http://www.gavin-theobald.uk/HTML/LatinCross.html#Decagon"
+},
+{
+"s": [
+"12",
+"L"
+],
+"k": 7,
+"url": "http://www.gavin-theobald.uk/HTML/LatinCross.html#Dodecagon"
+},
+{
+"s": [
+"5/2",
+"L"
+],
+"k": 10,
+"url": "http://www.gavin-theobald.uk/HTML/LatinCross.html#Pentagram"
+},
+{
+"s": [
+"6/2",
+"L"
+],
+"k": 8,
+"url": "http://www.gavin-theobald.uk/HTML/LatinCross.html#Hexagram"
+},
+{
+"s": [
+"8/2",
+"L"
+],
+"k": 10,
+"url": "http://www.gavin-theobald.uk/HTML/LatinCross.html#Octagram1"
+},
+{
+"s": [
+"8/3",
+"L"
+],
+"k": 11,
+"url": "http://www.gavin-theobald.uk/HTML/LatinCross.html#Octagram2"
+},
+{
+"s": [
+"10/2",
+"L"
+],
+"k": 13,
+"url": "http://www.gavin-theobald.uk/HTML/LatinCross.html#Decagram"
+},
+{
+"s": [
+"12/2",
+"L"
+],
+"k": 11,
+"url": "http://www.gavin-theobald.uk/HTML/LatinCross.html#Dodecagram1"
+},
+{
+"s": [
+"G",
+"L"
+],
+"k": 7,
+"url": "http://www.gavin-theobald.uk/HTML/LatinCross.html#GreekCross"
+}
+]
+},
+{
+"title": "Dissections of Triangle, Square, Pentagon and Hexagon to Polygons: {p}–{q}",
+"items": [
+{
+"s": [
+"3",
+"4"
+],
+"k": 4,
+"url": "http://www.gavin-theobald.uk/HTML/Triangle.html#Square"
+},
+{
+"s": [
+"3",
+"5"
+],
+"k": 6,
+"url": "http://www.gavin-theobald.uk/HTML/Triangle.html#Pentagon",
+"date": [
+"2025-06-24",
+"added"
+]
+},
+{
+"s": [
+"3",
+"6"
+],
+"k": 5,
+"url": "http://www.gavin-theobald.uk/HTML/Triangle.html#Hexagon"
+},
+{
+"s": [
+"3",
+"7"
+],
+"k": 8,
+"url": "http://www.gavin-theobald.uk/HTML/Triangle.html#Heptagon"
+},
+{
+"s": [
+"3",
+"8"
+],
+"k": 7,
+"url": "http://www.gavin-theobald.uk/HTML/Triangle.html#Octagon"
+},
+{
+"s": [
+"3",
+"9"
+],
+"k": 8,
+"url": "http://www.gavin-theobald.uk/HTML/Triangle.html#Enneagon"
+},
+{
+"s": [
+"3",
+"10"
+],
+"k": 7,
+"url": "http://www.gavin-theobald.uk/HTML/Triangle.html#Decagon"
+},
+{
+"s": [
+"3",
+"11"
+],
+"k": 11,
+"url": "http://www.gavin-theobald.uk/HTML/Triangle.html#Hendecagon"
+},
+{
+"s": [
+"3",
+"12"
+],
+"k": 8,
+"url": "http://www.gavin-theobald.uk/HTML/Triangle.html#Dodecagon"
+},
+{
+"s": [
+"3",
+"13"
+],
+"k": 12,
+"url": "http://www.gavin-theobald.uk/HTML/Triangle.html#Tridecagon"
+},
+{
+"s": [
+"3",
+"14"
+],
+"k": 11,
+"url": "http://www.gavin-theobald.uk/HTML/Triangle.html#Tetradecagon",
+"date": [
+"2018-09-30",
+"improved"
+]
+},
+{
+"s": [
+"3",
+"16"
+],
+"k": 12,
+"url": "http://www.gavin-theobald.uk/HTML/Triangle.html#Hexadecagon",
+"date": [
+"2018-10-02",
+"added"
+]
+},
+{
+"s": [
+"3",
+"18"
+],
+"k": 13,
+"url": "http://www.gavin-theobald.uk/HTML/Triangle.html#Octadecagon",
+"flip": 12,
+"date": [
+"2025-03-31",
+"improved"
+]
+},
+{
+"s": [
+"3",
+"20"
+],
+"k": 13,
+"url": "http://www.gavin-theobald.uk/HTML/Triangle.html#Icosagon",
+"date": [
+"2018-10-05",
+"added"
+]
+},
+{
+"s": [
+"4",
+"3"
+],
+"k": 4,
+"url": "http://www.gavin-theobald.uk/HTML/SquareOdd.html#Triangle"
+},
+{
+"s": [
+"4",
+"5"
+],
+"k": 6,
+"url": "http://www.gavin-theobald.uk/HTML/SquareOdd.html#Pentagon"
+},
+{
+"s": [
+"4",
+"6"
+],
+"k": 5,
+"url": "http://www.gavin-theobald.uk/HTML/SquareEven.html#Hexagon"
+},
+{
+"s": [
+"4",
+"7"
+],
+"k": 7,
+"url": "http://www.gavin-theobald.uk/HTML/SquareOdd.html#Heptagon"
+},
+{
+"s": [
+"4",
+"8"
+],
+"k": 5,
+"url": "http://www.gavin-theobald.uk/HTML/SquareEven.html#Octagon"
+},
+{
+"s": [
+"4",
+"9"
+],
+"k": 9,
+"url": "http://www.gavin-theobald.uk/HTML/SquareOdd.html#Enneagon"
+},
+{
+"s": [
+"4",
+"10"
+],
+"k": 7,
+"url": "http://www.gavin-theobald.uk/HTML/SquareEven.html#Decagon"
+},
+{
+"s": [
+"4",
+"11"
+],
+"k": 10,
+"url": "http://www.gavin-theobald.uk/HTML/SquareOdd.html#Hendecagon"
+},
+{
+"s": [
+"4",
+"12"
+],
+"k": 6,
+"url": "http://www.gavin-theobald.uk/HTML/SquareEven.html#Dodecagon"
+},
+{
+"s": [
+"4",
+"13"
+],
+"k": 11,
+"url": "http://www.gavin-theobald.uk/HTML/SquareOdd.html#Tridecagon"
+},
+{
+"s": [
+"4",
+"14"
+],
+"k": 9,
+"url": "http://www.gavin-theobald.uk/HTML/SquareEven.html#Tetradecagon",
+"date": [
+"2018-01-12",
+"improved"
+]
+},
+{
+"s": [
+"4",
+"15"
+],
+"k": 11,
+"url": "http://www.gavin-theobald.uk/HTML/SquareOdd.html#Pentadecagon"
+},
+{
+"s": [
+"4",
+"16"
+],
+"k": 10,
+"url": "http://www.gavin-theobald.uk/HTML/SquareEven.html#Hexadecagon"
+},
+{
+"s": [
+"4",
+"17"
+],
+"k": 12,
+"url": "http://www.gavin-theobald.uk/HTML/SquareOdd.html#Heptadecagon"
+},
+{
+"s": [
+"4",
+"18"
+],
+"k": 10,
+"url": "http://www.gavin-theobald.uk/HTML/SquareEven.html#Octadecagon",
+"date": [
+"2018-03-02",
+"improved"
+]
+},
+{
+"s": [
+"4",
+"19"
+],
+"k": 13,
+"url": "http://www.gavin-theobald.uk/HTML/SquareOdd.html#Enneadecagon"
+},
+{
+"s": [
+"4",
+"20"
+],
+"k": 11,
+"url": "http://www.gavin-theobald.uk/HTML/SquareEven.html#Icosagon",
+"date": [
+"2018-02-03",
+"replaced"
+]
+},
+{
+"s": [
+"5",
+"3"
+],
+"k": 6,
+"url": "http://www.gavin-theobald.uk/HTML/Pentagon.html#Triangle"
+},
+{
+"s": [
+"5",
+"4"
+],
+"k": 6,
+"url": "http://www.gavin-theobald.uk/HTML/Pentagon.html#Square"
+},
+{
+"s": [
+"5",
+"6"
+],
+"k": 7,
+"url": "http://www.gavin-theobald.uk/HTML/Pentagon.html#Hexagon"
+},
+{
+"s": [
+"5",
+"7"
+],
+"k": 9,
+"url": "http://www.gavin-theobald.uk/HTML/Pentagon.html#Heptagon"
+},
+{
+"s": [
+"5",
+"8"
+],
+"k": 9,
+"url": "http://www.gavin-theobald.uk/HTML/Pentagon.html#Octagon",
+"flip": 8
+},
+{
+"s": [
+"5",
+"9"
+],
+"k": 10,
+"url": "http://www.gavin-theobald.uk/HTML/Pentagon.html#Enneagon"
+},
+{
+"s": [
+"5",
+"10"
+],
+"k": 9,
+"url": "http://www.gavin-theobald.uk/HTML/Pentagon.html#Decagon"
+},
+{
+"s": [
+"5",
+"11"
+],
+"k": 12,
+"url": "http://www.gavin-theobald.uk/HTML/Pentagon.html#Hendecagon"
+},
+{
+"s": [
+"5",
+"12"
+],
+"k": 10,
+"url": "http://www.gavin-theobald.uk/HTML/Pentagon.html#Dodecagon"
+},
+{
+"s": [
+"5",
+"13"
+],
+"k": 14,
+"url": "http://www.gavin-theobald.uk/HTML/Pentagon.html#Tridecagon"
+},
+{
+"s": [
+"5",
+"14"
+],
+"k": 12,
+"url": "http://www.gavin-theobald.uk/HTML/Pentagon.html#Tetradecagon",
+"date": [
+"2018-10-01",
+"improved"
+]
+},
+{
+"s": [
+"5",
+"15"
+],
+"k": 14,
+"url": "http://www.gavin-theobald.uk/HTML/Pentagon.html#Pentadecagon"
+},
+{
+"s": [
+"5",
+"16"
+],
+"k": 13,
+"url": "http://www.gavin-theobald.uk/HTML/Pentagon.html#Hexadecagon"
+},
+{
+"s": [
+"5",
+"18"
+],
+"k": 13,
+"url": "http://www.gavin-theobald.uk/HTML/Pentagon.html#Octadecagon",
+"date": [
+"2025-03-28",
+"added"
+]
+},
+{
+"s": [
+"5",
+"20"
+],
+"k": 14,
+"url": "http://www.gavin-theobald.uk/HTML/Pentagon.html#Icosagon"
+},
+{
+"s": [
+"6",
+"3"
+],
+"k": 5,
+"url": "http://www.gavin-theobald.uk/HTML/Hexagon.html#Triangle"
+},
+{
+"s": [
+"6",
+"4"
+],
+"k": 5,
+"url": "http://www.gavin-theobald.uk/HTML/Hexagon.html#Square"
+},
+{
+"s": [
+"6",
+"5"
+],
+"k": 7,
+"url": "http://www.gavin-theobald.uk/HTML/Hexagon.html#Pentagon"
+},
+{
+"s": [
+"6",
+"7"
+],
+"k": 8,
+"url": "http://www.gavin-theobald.uk/HTML/Hexagon.html#Heptagon"
+},
+{
+"s": [
+"6",
+"8"
+],
+"k": 8,
+"url": "http://www.gavin-theobald.uk/HTML/Hexagon.html#Octagon",
+"flip": 7
+},
+{
+"s": [
+"6",
+"9"
+],
+"k": 11,
+"url": "http://www.gavin-theobald.uk/HTML/Hexagon.html#Enneagon",
+"flip": 10,
+"date": [
+"2024-12-16",
+"replaced"
+]
+},
+{
+"s": [
+"6",
+"10"
+],
+"k": 9,
+"url": "http://www.gavin-theobald.uk/HTML/Hexagon.html#Decagon",
+"flip": 8
+},
+{
+"s": [
+"6",
+"11"
+],
+"k": 12,
+"url": "http://www.gavin-theobald.uk/HTML/Hexagon.html#Hendecagon",
+"flip": 11,
+"date": [
+"2018-10-11",
+"replaced"
+]
+},
+{
+"s": [
+"6",
+"12"
+],
+"k": 6,
+"url": "http://www.gavin-theobald.uk/HTML/Hexagon.html#Dodecagon"
+},
+{
+"s": [
+"6",
+"14"
+],
+"k": 11,
+"url": "http://www.gavin-theobald.uk/HTML/Hexagon.html#Tetradecagon",
+"flip": 10,
+"date": [
+"2018-11-30",
+"modified"
+]
+},
+{
+"s": [
+"6",
+"16"
+],
+"k": 12,
+"url": "http://www.gavin-theobald.uk/HTML/Hexagon.html#Hexadecagon",
+"date": [
+"2018-10-03",
+"added"
+]
+},
+{
+"s": [
+"6",
+"18"
+],
+"k": 12,
+"url": "http://www.gavin-theobald.uk/HTML/Hexagon.html#Octadecagon"
+},
+{
+"s": [
+"6",
+"20"
+],
+"k": 13,
+"url": "http://www.gavin-theobald.uk/HTML/Hexagon.html#Icosagon",
+"date": [
+"2018-10-08",
+"added"
+]
+},
+{
+"s": [
+"7",
+"3"
+],
+"k": 8,
+"url": "http://www.gavin-theobald.uk/HTML/Heptagon.html#Triangle"
+},
+{
+"s": [
+"7",
+"4"
+],
+"k": 7,
+"url": "http://www.gavin-theobald.uk/HTML/Heptagon.html#Square"
+},
+{
+"s": [
+"7",
+"5"
+],
+"k": 9,
+"url": "http://www.gavin-theobald.uk/HTML/Heptagon.html#Pentagon"
+},
+{
+"s": [
+"7",
+"6"
+],
+"k": 8,
+"url": "http://www.gavin-theobald.uk/HTML/Heptagon.html#Hexagon"
+},
+{
+"s": [
+"7",
+"8"
+],
+"k": 11,
+"url": "http://www.gavin-theobald.uk/HTML/Heptagon.html#Octagon",
+"flip": 10
+},
+{
+"s": [
+"7",
+"9"
+],
+"k": 13,
+"url": "http://www.gavin-theobald.uk/HTML/Heptagon.html#Enneagon"
+},
+{
+"s": [
+"7",
+"10"
+],
+"k": 11,
+"url": "http://www.gavin-theobald.uk/HTML/Heptagon.html#Decagon"
+},
+{
+"s": [
+"7",
+"11"
+],
+"k": 15,
+"url": "http://www.gavin-theobald.uk/HTML/Heptagon.html#Hendecagon"
+},
+{
+"s": [
+"7",
+"12"
+],
+"k": 11,
+"url": "http://www.gavin-theobald.uk/HTML/Heptagon.html#Dodecagon"
+},
+{
+"s": [
+"7",
+"14"
+],
+"k": 13,
+"url": "http://www.gavin-theobald.uk/HTML/Heptagon.html#Tetradecagon",
+"date": [
+"2026-12-24",
+"improved"
+]
+},
+{
+"s": [
+"8",
+"3"
+],
+"k": 7,
+"url": "http://www.gavin-theobald.uk/HTML/Octagon.html#Triangle"
+},
+{
+"s": [
+"8",
+"4"
+],
+"k": 5,
+"url": "http://www.gavin-theobald.uk/HTML/Octagon.html#Square"
+},
+{
+"s": [
+"8",
+"5"
+],
+"k": 9,
+"url": "http://www.gavin-theobald.uk/HTML/Octagon.html#Pentagon",
+"flip": 8
+},
+{
+"s": [
+"8",
+"6"
+],
+"k": 8,
+"url": "http://www.gavin-theobald.uk/HTML/Octagon.html#Hexagon",
+"flip": 7
+},
+{
+"s": [
+"8",
+"7"
+],
+"k": 11,
+"url": "http://www.gavin-theobald.uk/HTML/Octagon.html#Heptagon",
+"flip": 10
+},
+{
+"s": [
+"8",
+"9"
+],
+"k": 12,
+"url": "http://www.gavin-theobald.uk/HTML/Octagon.html#Enneagon"
+},
+{
+"s": [
+"8",
+"10"
+],
+"k": 10,
+"url": "http://www.gavin-theobald.uk/HTML/Octagon.html#Decagon"
+},
+{
+"s": [
+"8",
+"11"
+],
+"k": 16,
+"url": "http://www.gavin-theobald.uk/HTML/Octagon.html#Hendecagon",
+"flip": 15
+},
+{
+"s": [
+"8",
+"12"
+],
+"k": 10,
+"url": "http://www.gavin-theobald.uk/HTML/Octagon.html#Dodecagon"
+},
+{
+"s": [
+"8",
+"16"
+],
+"k": 14,
+"url": "http://www.gavin-theobald.uk/HTML/Octagon.html#Hexadecagon",
+"date": [
+"2026-12-16",
+"improved"
+]
+}
+]
+},
+{
+"title": "Dissections of Square to Polygons: {4}–{p}",
+"items": [
+{
+"s": [
+"4",
+"3"
+],
+"k": 4,
+"url": "http://www.gavin-theobald.uk/HTML/SquareOdd.html#Triangle"
+},
+{
+"s": [
+"4",
+"5"
+],
+"k": 6,
+"url": "http://www.gavin-theobald.uk/HTML/SquareOdd.html#Pentagon"
+},
+{
+"s": [
+"4",
+"6"
+],
+"k": 5,
+"url": "http://www.gavin-theobald.uk/HTML/SquareEven.html#Hexagon"
+},
+{
+"s": [
+"4",
+"7"
+],
+"k": 7,
+"url": "http://www.gavin-theobald.uk/HTML/SquareOdd.html#Heptagon"
+},
+{
+"s": [
+"4",
+"8"
+],
+"k": 5,
+"url": "http://www.gavin-theobald.uk/HTML/SquareEven.html#Octagon"
+},
+{
+"s": [
+"4",
+"9"
+],
+"k": 9,
+"url": "http://www.gavin-theobald.uk/HTML/SquareOdd.html#Enneagon"
+},
+{
+"s": [
+"4",
+"10"
+],
+"k": 7,
+"url": "http://www.gavin-theobald.uk/HTML/SquareEven.html#Decagon"
+},
+{
+"s": [
+"4",
+"11"
+],
+"k": 10,
+"url": "http://www.gavin-theobald.uk/HTML/SquareOdd.html#Hendecagon"
+},
+{
+"s": [
+"4",
+"12"
+],
+"k": 6,
+"url": "http://www.gavin-theobald.uk/HTML/SquareEven.html#Dodecagon"
+},
+{
+"s": [
+"4",
+"13"
+],
+"k": 11,
+"url": "http://www.gavin-theobald.uk/HTML/SquareOdd.html#Tridecagon"
+},
+{
+"s": [
+"4",
+"14"
+],
+"k": 9,
+"url": "http://www.gavin-theobald.uk/HTML/SquareEven.html#Tetradecagon",
+"date": [
+"2018-01-12",
+"improved"
+]
+},
+{
+"s": [
+"4",
+"15"
+],
+"k": 11,
+"url": "http://www.gavin-theobald.uk/HTML/SquareOdd.html#Pentadecagon"
+},
+{
+"s": [
+"4",
+"16"
+],
+"k": 10,
+"url": "http://www.gavin-theobald.uk/HTML/SquareEven.html#Hexadecagon"
+},
+{
+"s": [
+"4",
+"17"
+],
+"k": 12,
+"url": "http://www.gavin-theobald.uk/HTML/SquareOdd.html#Heptadecagon"
+},
+{
+"s": [
+"4",
+"18"
+],
+"k": 10,
+"url": "http://www.gavin-theobald.uk/HTML/SquareEven.html#Octadecagon",
+"date": [
+"2018-03-02",
+"improved"
+]
+},
+{
+"s": [
+"4",
+"19"
+],
+"k": 13,
+"url": "http://www.gavin-theobald.uk/HTML/SquareOdd.html#Enneadecagon"
+},
+{
+"s": [
+"4",
+"20"
+],
+"k": 11,
+"url": "http://www.gavin-theobald.uk/HTML/SquareEven.html#Icosagon",
+"date": [
+"2018-02-03",
+"replaced"
+]
+},
+{
+"s": [
+"4",
+"21"
+],
+"k": 14,
+"url": "http://www.gavin-theobald.uk/HTML/SquareOdd.html#21-gon",
+"date": [
+"2018-01-04",
+"improved"
+]
+},
+{
+"s": [
+"4",
+"22"
+],
+"k": 11,
+"url": "http://www.gavin-theobald.uk/HTML/SquareEven.html#22-gon",
+"date": [
+"2018-01-11",
+"replaced"
+]
+},
+{
+"s": [
+"4",
+"23"
+],
+"k": 14,
+"url": "http://www.gavin-theobald.uk/HTML/SquareOdd.html#23-gon",
+"date": [
+"2019-03-19",
+"improved"
+]
+},
+{
+"s": [
+"4",
+"24"
+],
+"k": 12,
+"url": "http://www.gavin-theobald.uk/HTML/SquareEven.html#24-gon"
+},
+{
+"s": [
+"4",
+"25"
+],
+"k": 15,
+"url": "http://www.gavin-theobald.uk/HTML/SquareOdd.html#25-gon",
+"date": [
+"2019-03-08",
+"improved"
+]
+},
+{
+"s": [
+"4",
+"26"
+],
+"k": 12,
+"url": "http://www.gavin-theobald.uk/HTML/SquareEven.html#26-gon"
+},
+{
+"s": [
+"4",
+"27"
+],
+"k": 16,
+"url": "http://www.gavin-theobald.uk/HTML/SquareOdd.html#27-gon",
+"date": [
+"2019-03-09",
+"improved"
+]
+},
+{
+"s": [
+"4",
+"28"
+],
+"k": 13,
+"url": "http://www.gavin-theobald.uk/HTML/SquareEven.html#28-gon"
+},
+{
+"s": [
+"4",
+"29"
+],
+"k": 16,
+"url": "http://www.gavin-theobald.uk/HTML/SquareOdd.html#29-gon",
+"date": [
+"2026-12-05",
+"corrected"
+]
+},
+{
+"s": [
+"4",
+"30"
+],
+"k": 13,
+"url": "http://www.gavin-theobald.uk/HTML/SquareEven.html#30-gon",
+"date": [
+"2018-03-07",
+"improved"
+]
+},
+{
+"s": [
+"4",
+"32"
+],
+"k": 14,
+"url": "http://www.gavin-theobald.uk/HTML/SquareEven.html#32-gon",
+"date": [
+"2018-03-08",
+"improved"
+]
+},
+{
+"s": [
+"4",
+"34"
+],
+"k": 14,
+"url": "http://www.gavin-theobald.uk/HTML/SquareEven.html#34-gon",
+"date": [
+"2018-03-14",
+"improved"
+]
+},
+{
+"s": [
+"4",
+"36"
+],
+"k": 15,
+"url": "http://www.gavin-theobald.uk/HTML/SquareEven.html#36-gon",
+"date": [
+"2018-03-15",
+"replaced"
+]
+},
+{
+"s": [
+"4",
+"38"
+],
+"k": 15,
+"url": "http://www.gavin-theobald.uk/HTML/SquareEven.html#38-gon"
+},
+{
+"s": [
+"4",
+"40"
+],
+"k": 16,
+"url": "http://www.gavin-theobald.uk/HTML/SquareEven.html#40-gon",
+"date": [
+"2018-03-13",
+"improved"
+]
+},
+{
+"s": [
+"4",
+"42"
+],
+"k": 18,
+"url": "http://www.gavin-theobald.uk/HTML/SquareEven.html#42-gon",
+"date": [
+"2018-03-17",
+"improved"
+]
+},
+{
+"s": [
+"4",
+"44"
+],
+"k": 19,
+"url": "http://www.gavin-theobald.uk/HTML/SquareEven.html#44-gon",
+"date": [
+"2018-03-19",
+"improved"
+]
+},
+{
+"s": [
+"4",
+"46"
+],
+"k": 19,
+"url": "http://www.gavin-theobald.uk/HTML/SquareEven.html#46-gon",
+"date": [
+"2026-12-05",
+"corrected"
+]
+},
+{
+"s": [
+"4",
+"48"
+],
+"k": 20,
+"url": "http://www.gavin-theobald.uk/HTML/SquareEven.html#48-gon",
+"flip": 19,
+"date": [
+"2024-11-14",
+"improved"
+]
+},
+{
+"s": [
+"4",
+"50"
+],
+"k": 20,
+"url": "http://www.gavin-theobald.uk/HTML/SquareEven.html#50-gon",
+"date": [
+"2018-03-23",
+"improved"
+]
+},
+{
+"s": [
+"4",
+"52"
+],
+"k": 21,
+"url": "http://www.gavin-theobald.uk/HTML/SquareEven.html#52-gon",
+"date": [
+"2018-03-20",
+"improved"
+]
+},
+{
+"s": [
+"4",
+"54"
+],
+"k": 21,
+"url": "http://www.gavin-theobald.uk/HTML/SquareEven.html#54-gon"
+},
+{
+"s": [
+"4",
+"56"
+],
+"k": 22,
+"url": "http://www.gavin-theobald.uk/HTML/SquareEven.html#56-gon",
+"flip": 21,
+"date": [
+"2024-11-16",
+"improved"
+]
+},
+{
+"s": [
+"4",
+"58"
+],
+"k": 22,
+"url": "http://www.gavin-theobald.uk/HTML/SquareEven.html#58-gon"
+},
+{
+"s": [
+"4",
+"60"
+],
+"k": 23,
+"url": "http://www.gavin-theobald.uk/HTML/SquareEven.html#60-gon",
+"flip": 22,
+"date": [
+"2024-11-13",
+"improved"
+]
+},
+{
+"s": [
+"4",
+"70"
+],
+"k": 25,
+"url": "http://www.gavin-theobald.uk/HTML/SquareEven.html#70-gon",
+"date": [
+"2018-07-27",
+"added"
+]
+},
+{
+"s": [
+"4",
+"80"
+],
+"k": 28,
+"url": "http://www.gavin-theobald.uk/HTML/SquareEven.html#80-gon",
+"date": [
+"2026-11-02",
+"corrected"
+]
+},
+{
+"s": [
+"4",
+"84"
+],
+"k": 29,
+"url": "http://www.gavin-theobald.uk/HTML/SquareEven.html#84-gon",
+"flip": 28,
+"date": [
+"2024-11-18",
+"improved"
+]
+},
+{
+"s": [
+"4",
+"90"
+],
+"k": 30,
+"url": "http://www.gavin-theobald.uk/HTML/SquareEven.html#90-gon",
+"date": [
+"2018-07-29",
+"added"
+]
+},
+{
+"s": [
+"4",
+"100"
+],
+"k": 33,
+"url": "http://www.gavin-theobald.uk/HTML/SquareEven.html#100-gon",
+"date": [
+"2018-08-03",
+"added"
+]
+}
+]
+},
+{
+"title": "Dissections of Polygons to Polygrams: {p}–{m/n}",
+"items": [
+{
+"s": [
+"3",
+"5/2"
+],
+"k": 7,
+"url": "http://www.gavin-theobald.uk/HTML/Triangle.html#Pentagram"
+},
+{
+"s": [
+"3",
+"6/2"
+],
+"k": 5,
+"url": "http://www.gavin-theobald.uk/HTML/Triangle.html#Hexagram"
+},
+{
+"s": [
+"3",
+"7/3"
+],
+"k": 12,
+"url": "http://www.gavin-theobald.uk/HTML/Triangle.html#Heptagram"
+},
+{
+"s": [
+"3",
+"8/2"
+],
+"k": 9,
+"url": "http://www.gavin-theobald.uk/HTML/Triangle.html#Octagram1",
+"date": [
+"2024-10-21",
+"replaced"
+]
+},
+{
+"s": [
+"3",
+"8/3"
+],
+"k": 8,
+"url": "http://www.gavin-theobald.uk/HTML/Triangle.html#Octagram2"
+},
+{
+"s": [
+"3",
+"10/2"
+],
+"k": 10,
+"url": "http://www.gavin-theobald.uk/HTML/Triangle.html#Decagram1"
+},
+{
+"s": [
+"3",
+"10/4"
+],
+"k": 10,
+"url": "http://www.gavin-theobald.uk/HTML/Triangle.html#Decagram2"
+},
+{
+"s": [
+"3",
+"12/2"
+],
+"k": 6,
+"url": "http://www.gavin-theobald.uk/HTML/Triangle.html#Dodecagram1"
+},
+{
+"s": [
+"3",
+"12/3"
+],
+"k": 10,
+"url": "http://www.gavin-theobald.uk/HTML/Triangle.html#Dodecagram2",
+"date": [
+"2024-11-23",
+"added"
+]
+},
+{
+"s": [
+"4",
+"5/2"
+],
+"k": 7,
+"url": "http://www.gavin-theobald.uk/HTML/SquareStar.html#Pentagram"
+},
+{
+"s": [
+"4",
+"6/2"
+],
+"k": 5,
+"url": "http://www.gavin-theobald.uk/HTML/SquareStar.html#Hexagram"
+},
+{
+"s": [
+"4",
+"7/2"
+],
+"k": 10,
+"url": "http://www.gavin-theobald.uk/HTML/SquareStar.html#Heptagram1",
+"date": [
+"2023-07-04",
+"replaced"
+]
+},
+{
+"s": [
+"4",
+"7/3"
+],
+"k": 12,
+"url": "http://www.gavin-theobald.uk/HTML/SquareStar.html#Heptagram2"
+},
+{
+"s": [
+"4",
+"8/2"
+],
+"k": 7,
+"url": "http://www.gavin-theobald.uk/HTML/SquareStar.html#Octagram1"
+},
+{
+"s": [
+"4",
+"8/3"
+],
+"k": 8,
+"url": "http://www.gavin-theobald.uk/HTML/SquareStar.html#Octagram2",
+"date": [
+"2025-01-08",
+"added"
+]
+},
+{
+"s": [
+"4",
+"9/2"
+],
+"k": 11,
+"url": "http://www.gavin-theobald.uk/HTML/SquareStar.html#Enneagram1",
+"flip": 10,
+"date": [
+"2023-12-13",
+"improved"
+]
+},
+{
+"s": [
+"4",
+"9/3"
+],
+"k": 13,
+"url": "http://www.gavin-theobald.uk/HTML/SquareStar.html#Enneagram2",
+"flip": 12
+},
+{
+"s": [
+"4",
+"10/2"
+],
+"k": 10,
+"url": "http://www.gavin-theobald.uk/HTML/SquareStar.html#Decagram1",
+"flip": 9
+},
+{
+"s": [
+"4",
+"10/3"
+],
+"k": 11,
+"url": "http://www.gavin-theobald.uk/HTML/SquareStar.html#Decagram2",
+"flip": 10
+},
+{
+"s": [
+"4",
+"10/4"
+],
+"k": 10,
+"url": "http://www.gavin-theobald.uk/HTML/SquareStar.html#Decagram3"
+},
+{
+"s": [
+"4",
+"12/2"
+],
+"k": 8,
+"url": "http://www.gavin-theobald.uk/HTML/SquareStar.html#Dodecagram1"
+},
+{
+"s": [
+"4",
+"12/3"
+],
+"k": 8,
+"url": "http://www.gavin-theobald.uk/HTML/SquareStar.html#Dodecagram2",
+"date": [
+"2019-02-14",
+"improved"
+]
+},
+{
+"s": [
+"4",
+"12/4"
+],
+"k": 11,
+"url": "http://www.gavin-theobald.uk/HTML/SquareStar.html#Dodecagram3"
+},
+{
+"s": [
+"4",
+"12/5"
+],
+"k": 9,
+"url": "http://www.gavin-theobald.uk/HTML/SquareStar.html#Dodecagram4"
+},
+{
+"s": [
+"4",
+"16/2"
+],
+"k": 13,
+"url": "http://www.gavin-theobald.uk/HTML/SquareStar.html#Hexadecagram",
+"flip": 12,
+"date": [
+"2024-12-10",
+"improved"
+]
+},
+{
+"s": [
+"4",
+"20/2"
+],
+"k": 15,
+"url": "http://www.gavin-theobald.uk/HTML/SquareStar.html#Icosagram",
+"date": [
+"2025-03-09",
+"added"
+]
+},
+{
+"s": [
+"5",
+"5/2"
+],
+"k": 9,
+"url": "http://www.gavin-theobald.uk/HTML/Pentagon.html#Pentagram"
+},
+{
+"s": [
+"5",
+"6/2"
+],
+"k": 8,
+"url": "http://www.gavin-theobald.uk/HTML/Pentagon.html#Hexagram"
+},
+{
+"s": [
+"5",
+"8/2"
+],
+"k": 11,
+"url": "http://www.gavin-theobald.uk/HTML/Pentagon.html#Octagram1"
+},
+{
+"s": [
+"5",
+"8/3"
+],
+"k": 9,
+"url": "http://www.gavin-theobald.uk/HTML/Pentagon.html#Octagram2"
+},
+{
+"s": [
+"5",
+"10/2"
+],
+"k": 7,
+"url": "http://www.gavin-theobald.uk/HTML/Pentagon.html#Decagram"
+},
+{
+"s": [
+"5",
+"12/2"
+],
+"k": 12,
+"url": "http://www.gavin-theobald.uk/HTML/Pentagon.html#Dodecagram1",
+"flip": 11
+},
+{
+"s": [
+"5",
+"12/3"
+],
+"k": 12,
+"url": "http://www.gavin-theobald.uk/HTML/Pentagon.html#Dodecagram2",
+"date": [
+"2024-11-24",
+"added"
+]
+},
+{
+"s": [
+"6",
+"5/2"
+],
+"k": 9,
+"url": "http://www.gavin-theobald.uk/HTML/Hexagon.html#Pentagram"
+},
+{
+"s": [
+"6",
+"6/2"
+],
+"k": 6,
+"url": "http://www.gavin-theobald.uk/HTML/Hexagon.html#Hexagram"
+},
+{
+"s": [
+"6",
+"7/2"
+],
+"k": 11,
+"url": "http://www.gavin-theobald.uk/HTML/Hexagon.html#Heptagram",
+"date": [
+"2026-12-07",
+"corrected"
+]
+},
+{
+"s": [
+"6",
+"8/2"
+],
+"k": 9,
+"url": "http://www.gavin-theobald.uk/HTML/Hexagon.html#Octagram1",
+"date": [
+"2024-11-23",
+"improved"
+]
+},
+{
+"s": [
+"6",
+"8/3"
+],
+"k": 9,
+"url": "http://www.gavin-theobald.uk/HTML/Hexagon.html#Octagram2",
+"flip": 8
+},
+{
+"s": [
+"6",
+"9/2"
+],
+"k": 13,
+"url": "http://www.gavin-theobald.uk/HTML/Hexagon.html#Enneagram1",
+"date": [
+"2018-11-29",
+"added"
+]
+},
+{
+"s": [
+"6",
+"9/3"
+],
+"k": 9,
+"url": "http://www.gavin-theobald.uk/HTML/Hexagon.html#Enneagram2",
+"flip": 8
+},
+{
+"s": [
+"6",
+"10/2"
+],
+"k": 11,
+"url": "http://www.gavin-theobald.uk/HTML/Hexagon.html#Decagram"
+},
+{
+"s": [
+"6",
+"12/2"
+],
+"k": 8,
+"url": "http://www.gavin-theobald.uk/HTML/Hexagon.html#Dodecagram1"
+},
+{
+"s": [
+"6",
+"12/3"
+],
+"k": 10,
+"url": "http://www.gavin-theobald.uk/HTML/Hexagon.html#Dodecagram2",
+"date": [
+"2024-11-22",
+"improved"
+]
+},
+{
+"s": [
+"7",
+"5/2"
+],
+"k": 11,
+"url": "http://www.gavin-theobald.uk/HTML/Heptagon.html#Pentagram"
+},
+{
+"s": [
+"7",
+"6/2"
+],
+"k": 9,
+"url": "http://www.gavin-theobald.uk/HTML/Heptagon.html#Hexagram"
+},
+{
+"s": [
+"7",
+"7/2"
+],
+"k": 15,
+"url": "http://www.gavin-theobald.uk/HTML/Heptagon.html#Heptagram1"
+},
+{
+"s": [
+"7",
+"7/3"
+],
+"k": 13,
+"url": "http://www.gavin-theobald.uk/HTML/Heptagon.html#Heptagram2"
+},
+{
+"s": [
+"7",
+"8/2"
+],
+"k": 12,
+"url": "http://www.gavin-theobald.uk/HTML/Heptagon.html#Octagram1"
+},
+{
+"s": [
+"7",
+"8/3"
+],
+"k": 12,
+"url": "http://www.gavin-theobald.uk/HTML/Heptagon.html#Octagram2"
+},
+{
+"s": [
+"7",
+"10/2"
+],
+"k": 14,
+"url": "http://www.gavin-theobald.uk/HTML/Heptagon.html#Decagram",
+"flip": 13
+},
+{
+"s": [
+"7",
+"12/2"
+],
+"k": 11,
+"url": "http://www.gavin-theobald.uk/HTML/Heptagon.html#Dodecagram1"
+},
+{
+"s": [
+"7",
+"12/3"
+],
+"k": 13,
+"url": "http://www.gavin-theobald.uk/HTML/Heptagon.html#Dodecagram2",
+"date": [
+"2024-11-25",
+"added"
+]
+},
+{
+"s": [
+"8",
+"5/2"
+],
+"k": 10,
+"url": "http://www.gavin-theobald.uk/HTML/Octagon.html#Pentagram"
+},
+{
+"s": [
+"8",
+"6/2"
+],
+"k": 8,
+"url": "http://www.gavin-theobald.uk/HTML/Octagon.html#Hexagram"
+},
+{
+"s": [
+"8",
+"8/2"
+],
+"k": 11,
+"url": "http://www.gavin-theobald.uk/HTML/Octagon.html#Octagram1"
+},
+{
+"s": [
+"8",
+"8/3"
+],
+"k": 6,
+"url": "http://www.gavin-theobald.uk/HTML/Octagon.html#Octagram2"
+},
+{
+"s": [
+"8",
+"10/2"
+],
+"k": 13,
+"url": "http://www.gavin-theobald.uk/HTML/Octagon.html#Decagram",
+"flip": 12
+},
+{
+"s": [
+"8",
+"12/2"
+],
+"k": 12,
+"url": "http://www.gavin-theobald.uk/HTML/Octagon.html#Dodecagram1"
+},
+{
+"s": [
+"8",
+"12/3"
+],
+"k": 12,
+"url": "http://www.gavin-theobald.uk/HTML/Octagon.html#Dodecagram2",
+"date": [
+"2024-12-06",
+"improved"
+]
+},
+{
+"s": [
+"9",
+"5/2"
+],
+"k": 14,
+"url": "http://www.gavin-theobald.uk/HTML/Enneagon.html#Pentagram"
+},
+{
+"s": [
+"9",
+"6/2"
+],
+"k": 11,
+"url": "http://www.gavin-theobald.uk/HTML/Enneagon.html#Hexagram"
+},
+{
+"s": [
+"9",
+"8/2"
+],
+"k": 15,
+"url": "http://www.gavin-theobald.uk/HTML/Enneagon.html#Octagram1"
+},
+{
+"s": [
+"9",
+"8/3"
+],
+"k": 13,
+"url": "http://www.gavin-theobald.uk/HTML/Enneagon.html#Octagram2"
+},
+{
+"s": [
+"9",
+"9/2"
+],
+"k": 19,
+"url": "http://www.gavin-theobald.uk/HTML/Enneagon.html#Enneagram1"
+},
+{
+"s": [
+"9",
+"10/2"
+],
+"k": 17,
+"url": "http://www.gavin-theobald.uk/HTML/Enneagon.html#Decagram"
+},
+{
+"s": [
+"9",
+"12/2"
+],
+"k": 14,
+"url": "http://www.gavin-theobald.uk/HTML/Enneagon.html#Dodecagram"
+},
+{
+"s": [
+"10",
+"5/2"
+],
+"k": 6,
+"url": "http://www.gavin-theobald.uk/HTML/Decagon.html#Pentagram"
+},
+{
+"s": [
+"10",
+"6/2"
+],
+"k": 9,
+"url": "http://www.gavin-theobald.uk/HTML/Decagon.html#Hexagram"
+},
+{
+"s": [
+"10",
+"8/2"
+],
+"k": 12,
+"url": "http://www.gavin-theobald.uk/HTML/Decagon.html#Octagram1",
+"date": [
+"2023-12-11",
+"improved"
+]
+},
+{
+"s": [
+"10",
+"8/3"
+],
+"k": 12,
+"url": "http://www.gavin-theobald.uk/HTML/Decagon.html#Octagram2"
+},
+{
+"s": [
+"10",
+"10/2"
+],
+"k": 14,
+"url": "http://www.gavin-theobald.uk/HTML/Decagon.html#Decagram1"
+},
+{
+"s": [
+"10",
+"10/3"
+],
+"k": 21,
+"url": "http://www.gavin-theobald.uk/HTML/Decagon.html#Decagram2"
+},
+{
+"s": [
+"10",
+"12/2"
+],
+"k": 12,
+"url": "http://www.gavin-theobald.uk/HTML/Decagon.html#Dodecagram1"
+},
+{
+"s": [
+"10",
+"12/3"
+],
+"k": 14,
+"url": "http://www.gavin-theobald.uk/HTML/Decagon.html#Dodecagram2",
+"date": [
+"2024-11-27",
+"added"
+]
+},
+{
+"s": [
+"12",
+"5/2"
+],
+"k": 12,
+"url": "http://www.gavin-theobald.uk/HTML/Dodecagon.html#Pentagram"
+},
+{
+"s": [
+"12",
+"6/2"
+],
+"k": 9,
+"url": "http://www.gavin-theobald.uk/HTML/Dodecagon.html#Hexagram"
+},
+{
+"s": [
+"12",
+"8/2"
+],
+"k": 9,
+"url": "http://www.gavin-theobald.uk/HTML/Dodecagon.html#Octagram1"
+},
+{
+"s": [
+"12",
+"8/3"
+],
+"k": 12,
+"url": "http://www.gavin-theobald.uk/HTML/Dodecagon.html#Octagram2"
+},
+{
+"s": [
+"12",
+"10/2"
+],
+"k": 14,
+"url": "http://www.gavin-theobald.uk/HTML/Dodecagon.html#Decagram"
+},
+{
+"s": [
+"12",
+"12/2"
+],
+"k": 13,
+"url": "http://www.gavin-theobald.uk/HTML/Dodecagon.html#Dodecagram1",
+"flip": 12
+},
+{
+"s": [
+"12",
+"12/3"
+],
+"k": 12,
+"url": "http://www.gavin-theobald.uk/HTML/Dodecagon.html#Dodecagram2"
+},
+{
+"s": [
+"12",
+"12/5"
+],
+"k": 10,
+"url": "http://www.gavin-theobald.uk/HTML/Dodecagon.html#Dodecagram4"
+}
+]
+},
+{
+"title": "Dissections of Rectangles to Polygons/Polygrams: {R}–{p} and {R}–{p/q}",
+"items": [
+{
+"s": [
+"4",
+"3"
+],
+"k": 4,
+"url": "http://www.gavin-theobald.uk/HTML/SquareOdd.html#Triangle"
+},
+{
+"s": [
+"4",
+"5"
+],
+"k": 6,
+"url": "http://www.gavin-theobald.uk/HTML/SquareOdd.html#Pentagon"
+},
+{
+"s": [
+"4",
+"6"
+],
+"k": 5,
+"url": "http://www.gavin-theobald.uk/HTML/SquareEven.html#Hexagon"
+},
+{
+"s": [
+"4",
+"7"
+],
+"k": 7,
+"url": "http://www.gavin-theobald.uk/HTML/SquareOdd.html#Heptagon"
+},
+{
+"s": [
+"4",
+"8"
+],
+"k": 5,
+"url": "http://www.gavin-theobald.uk/HTML/SquareEven.html#Octagon"
+},
+{
+"s": [
+"4",
+"9"
+],
+"k": 9,
+"url": "http://www.gavin-theobald.uk/HTML/SquareOdd.html#Enneagon"
+},
+{
+"s": [
+"4",
+"10"
+],
+"k": 7,
+"url": "http://www.gavin-theobald.uk/HTML/SquareEven.html#Decagon"
+},
+{
+"s": [
+"4",
+"12"
+],
+"k": 6,
+"url": "http://www.gavin-theobald.uk/HTML/SquareEven.html#Dodecagon"
+},
+{
+"s": [
+"4",
+"5/2"
+],
+"k": 7,
+"url": "http://www.gavin-theobald.uk/HTML/SquareStar.html#Pentagram"
+},
+{
+"s": [
+"4",
+"6/2"
+],
+"k": 5,
+"url": "http://www.gavin-theobald.uk/HTML/SquareStar.html#Hexagram"
+},
+{
+"s": [
+"4",
+"8/2"
+],
+"k": 7,
+"url": "http://www.gavin-theobald.uk/HTML/SquareStar.html#Octagram1"
+},
+{
+"s": [
+"4",
+"8/3"
+],
+"k": 8,
+"url": "http://www.gavin-theobald.uk/HTML/SquareStar.html#Octagram2",
+"date": [
+"2025-01-08",
+"added"
+]
+},
+{
+"s": [
+"4",
+"10/2"
+],
+"k": 10,
+"url": "http://www.gavin-theobald.uk/HTML/SquareStar.html#Decagram1",
+"flip": 9
+},
+{
+"s": [
+"4",
+"12/2"
+],
+"k": 8,
+"url": "http://www.gavin-theobald.uk/HTML/SquareStar.html#Dodecagram1"
+},
+{
+"s": [
+"4",
+"12/3"
+],
+"k": 8,
+"url": "http://www.gavin-theobald.uk/HTML/SquareStar.html#Dodecagram2",
+"date": [
+"2019-02-14",
+"improved"
+]
+},
+{
+"s": [
+"4",
+"G"
+],
+"k": 4,
+"url": "http://www.gavin-theobald.uk/HTML/SquareOther.html#GreekCross"
+},
+{
+"s": [
+"4",
+"L"
+],
+"k": 5,
+"url": "http://www.gavin-theobald.uk/HTML/SquareOther.html#LatinCross"
+},
+{
+"s": [
+"R√2",
+"3"
+],
+"k": 4,
+"url": "http://www.gavin-theobald.uk/HTML/RectangleR2.html#Triangle"
+},
+{
+"s": [
+"R√2",
+"4"
+],
+"k": 3,
+"url": "http://www.gavin-theobald.uk/HTML/RectangleR2.html#Square"
+},
+{
+"s": [
+"R√2",
+"5"
+],
+"k": 5,
+"url": "http://www.gavin-theobald.uk/HTML/RectangleR2.html#Pentagon"
+},
+{
+"s": [
+"R√2",
+"6"
+],
+"k": 5,
+"url": "http://www.gavin-theobald.uk/HTML/RectangleR2.html#Hexagon"
+},
+{
+"s": [
+"R√2",
+"7"
+],
+"k": 7,
+"url": "http://www.gavin-theobald.uk/HTML/RectangleR2.html#Heptagon"
+},
+{
+"s": [
+"R√2",
+"8"
+],
+"k": 4,
+"url": "http://www.gavin-theobald.uk/HTML/RectangleR2.html#Octagon"
+},
+{
+"s": [
+"R√2",
+"9"
+],
+"k": 9,
+"url": "http://www.gavin-theobald.uk/HTML/RectangleR2.html#Enneagon",
+"date": [
+"2018-08-17",
+"added"
+]
+},
+{
+"s": [
+"R√2",
+"10"
+],
+"k": 7,
+"url": "http://www.gavin-theobald.uk/HTML/RectangleR2.html#Decagon"
+},
+{
+"s": [
+"R√2",
+"12"
+],
+"k": 7,
+"url": "http://www.gavin-theobald.uk/HTML/RectangleR2.html#Dodecagon"
+},
+{
+"s": [
+"R√2",
+"5/2"
+],
+"k": 7,
+"url": "http://www.gavin-theobald.uk/HTML/RectangleR2.html#Pentagram"
+},
+{
+"s": [
+"R√2",
+"6/2"
+],
+"k": 5,
+"url": "http://www.gavin-theobald.uk/HTML/RectangleR2.html#Hexagram"
+},
+{
+"s": [
+"R√2",
+"8/2"
+],
+"k": 8,
+"url": "http://www.gavin-theobald.uk/HTML/RectangleR2.html#Octagram1"
+},
+{
+"s": [
+"R√2",
+"8/3"
+],
+"k": 5,
+"url": "http://www.gavin-theobald.uk/HTML/RectangleR2.html#Octagram2"
+},
+{
+"s": [
+"R√2",
+"10/2"
+],
+"k": 10,
+"url": "http://www.gavin-theobald.uk/HTML/RectangleR2.html#Decagram",
+"flip": 9
+},
+{
+"s": [
+"R√2",
+"12/2"
+],
+"k": 9,
+"url": "http://www.gavin-theobald.uk/HTML/RectangleR2.html#Dodecagram1"
+},
+{
+"s": [
+"R√2",
+"12/3"
+],
+"k": 9,
+"url": "http://www.gavin-theobald.uk/HTML/RectangleR2.html#Dodecagram2",
+"date": [
+"2024-12-04",
+"added"
+]
+},
+{
+"s": [
+"R√2",
+"G"
+],
+"k": 5,
+"url": "http://www.gavin-theobald.uk/HTML/RectangleR2.html#GreekCross"
+},
+{
+"s": [
+"R√2",
+"L"
+],
+"k": 5,
+"url": "http://www.gavin-theobald.uk/HTML/RectangleR2.html#LatinCross"
+},
+{
+"s": [
+"Rϕ",
+"3"
+],
+"k": 4,
+"url": "http://www.gavin-theobald.uk/HTML/Rectangle.html#Triangle"
+},
+{
+"s": [
+"Rϕ",
+"4"
+],
+"k": 3,
+"url": "http://www.gavin-theobald.uk/HTML/Rectangle.html#Square"
+},
+{
+"s": [
+"Rϕ",
+"5"
+],
+"k": 6,
+"url": "http://www.gavin-theobald.uk/HTML/Rectangle.html#Pentagon"
+},
+{
+"s": [
+"Rϕ",
+"6"
+],
+"k": 5,
+"url": "http://www.gavin-theobald.uk/HTML/Rectangle.html#Hexagon"
+},
+{
+"s": [
+"Rϕ",
+"7"
+],
+"k": 7,
+"url": "http://www.gavin-theobald.uk/HTML/Rectangle.html#Heptagon"
+},
+{
+"s": [
+"Rϕ",
+"8"
+],
+"k": 6,
+"url": "http://www.gavin-theobald.uk/HTML/Rectangle.html#Octagon"
+},
+{
+"s": [
+"Rϕ",
+"9"
+],
+"k": 9,
+"url": "http://www.gavin-theobald.uk/HTML/Rectangle.html#Enneagon"
+},
+{
+"s": [
+"Rϕ",
+"10"
+],
+"k": 6,
+"url": "http://www.gavin-theobald.uk/HTML/Rectangle.html#Decagon"
+},
+{
+"s": [
+"Rϕ",
+"12"
+],
+"k": 7,
+"url": "http://www.gavin-theobald.uk/HTML/Rectangle.html#Dodecagon"
+},
+{
+"s": [
+"Rϕ",
+"5/2"
+],
+"k": 7,
+"url": "http://www.gavin-theobald.uk/HTML/Rectangle.html#Pentagram"
+},
+{
+"s": [
+"Rϕ",
+"6/2"
+],
+"k": 5,
+"url": "http://www.gavin-theobald.uk/HTML/Rectangle.html#Hexagram"
+},
+{
+"s": [
+"Rϕ",
+"8/2"
+],
+"k": 8,
+"url": "http://www.gavin-theobald.uk/HTML/Rectangle.html#Octagram1"
+},
+{
+"s": [
+"Rϕ",
+"8/3"
+],
+"k": 7,
+"url": "http://www.gavin-theobald.uk/HTML/Rectangle.html#Octagram2"
+},
+{
+"s": [
+"Rϕ",
+"10/2"
+],
+"k": 10,
+"url": "http://www.gavin-theobald.uk/HTML/Rectangle.html#Decagram"
+},
+{
+"s": [
+"Rϕ",
+"12/2"
+],
+"k": 9,
+"url": "http://www.gavin-theobald.uk/HTML/Rectangle.html#Dodecagram1"
+},
+{
+"s": [
+"Rϕ",
+"12/3"
+],
+"k": 9,
+"url": "http://www.gavin-theobald.uk/HTML/Rectangle.html#Dodecagram2",
+"date": [
+"2024-12-05",
+"added"
+]
+},
+{
+"s": [
+"Rϕ",
+"G"
+],
+"k": 5,
+"url": "http://www.gavin-theobald.uk/HTML/Rectangle.html#GreekCross"
+},
+{
+"s": [
+"Rϕ",
+"L"
+],
+"k": 5,
+"url": "http://www.gavin-theobald.uk/HTML/Rectangle.html#LatinCross"
+},
+{
+"s": [
+"R2",
+"3"
+],
+"k": 4,
+"url": "http://www.gavin-theobald.uk/HTML/Domino.html#Triangle"
+},
+{
+"s": [
+"R2",
+"4"
+],
+"k": 3,
+"url": "http://www.gavin-theobald.uk/HTML/Domino.html#Square"
+},
+{
+"s": [
+"R2",
+"5"
+],
+"k": 6,
+"url": "http://www.gavin-theobald.uk/HTML/Domino.html#Pentagon"
+},
+{
+"s": [
+"R2",
+"6"
+],
+"k": 5,
+"url": "http://www.gavin-theobald.uk/HTML/Domino.html#Hexagon"
+},
+{
+"s": [
+"R2",
+"7"
+],
+"k": 7,
+"url": "http://www.gavin-theobald.uk/HTML/Domino.html#Heptagon"
+},
+{
+"s": [
+"R2",
+"8"
+],
+"k": 6,
+"url": "http://www.gavin-theobald.uk/HTML/Domino.html#Octagon"
+},
+{
+"s": [
+"R2",
+"9"
+],
+"k": 9,
+"url": "http://www.gavin-theobald.uk/HTML/Domino.html#Enneagon",
+"date": [
+"2018-08-19",
+"added"
+]
+},
+{
+"s": [
+"R2",
+"10"
+],
+"k": 7,
+"url": "http://www.gavin-theobald.uk/HTML/Domino.html#Decagon"
+},
+{
+"s": [
+"R2",
+"12"
+],
+"k": 5,
+"url": "http://www.gavin-theobald.uk/HTML/Domino.html#Dodecagon"
+},
+{
+"s": [
+"R2",
+"5/2"
+],
+"k": 7,
+"url": "http://www.gavin-theobald.uk/HTML/Domino.html#Pentagram"
+},
+{
+"s": [
+"R2",
+"6/2"
+],
+"k": 5,
+"url": "http://www.gavin-theobald.uk/HTML/Domino.html#Hexagram"
+},
+{
+"s": [
+"R2",
+"8/2"
+],
+"k": 7,
+"url": "http://www.gavin-theobald.uk/HTML/Domino.html#Octagram1",
+"flip": 6,
+"date": [
+"2019-02-18",
+"improved"
+]
+},
+{
+"s": [
+"R2",
+"8/3"
+],
+"k": 7,
+"url": "http://www.gavin-theobald.uk/HTML/Domino.html#Octagram2"
+},
+{
+"s": [
+"R2",
+"10/2"
+],
+"k": 10,
+"url": "http://www.gavin-theobald.uk/HTML/Domino.html#Decagram"
+},
+{
+"s": [
+"R2",
+"12/2"
+],
+"k": 9,
+"url": "http://www.gavin-theobald.uk/HTML/Domino.html#Dodecagram1"
+},
+{
+"s": [
+"R2",
+"12/3"
+],
+"k": 8,
+"url": "http://www.gavin-theobald.uk/HTML/Domino.html#Dodecagram2",
+"date": [
+"2024-12-05",
+"added"
+]
+},
+{
+"s": [
+"R2",
+"G"
+],
+"k": 3,
+"url": "http://www.gavin-theobald.uk/HTML/Domino.html#GreekCross"
+},
+{
+"s": [
+"R2",
+"L"
+],
+"k": 5,
+"url": "http://www.gavin-theobald.uk/HTML/Domino.html#LatinCross"
+},
+{
+"s": [
+"R×",
+"3"
+],
+"k": 3,
+"url": "http://www.gavin-theobald.uk/HTML/RectangleOpt.html#Triangle",
+"flip": 2
+},
+{
+"s": [
+"R×",
+"5"
+],
+"k": 4,
+"url": "http://www.gavin-theobald.uk/HTML/RectangleOpt.html#Pentagon"
+},
+{
+"s": [
+"R×",
+"6"
+],
+"k": 3,
+"url": "http://www.gavin-theobald.uk/HTML/RectangleOpt.html#Hexagon"
+},
+{
+"s": [
+"R×",
+"7"
+],
+"k": 5,
+"url": "http://www.gavin-theobald.uk/HTML/RectangleOpt.html#Heptagon"
+},
+{
+"s": [
+"R×",
+"8"
+],
+"k": 4,
+"url": "http://www.gavin-theobald.uk/HTML/RectangleOpt.html#Octagon"
+},
+{
+"s": [
+"R×",
+"9"
+],
+"k": 7,
+"url": "http://www.gavin-theobald.uk/HTML/RectangleOpt.html#Enneagon"
+},
+{
+"s": [
+"R×",
+"10"
+],
+"k": 4,
+"url": "http://www.gavin-theobald.uk/HTML/RectangleOpt.html#Decagon"
+},
+{
+"s": [
+"R×",
+"12"
+],
+"k": 5,
+"url": "http://www.gavin-theobald.uk/HTML/RectangleOpt.html#Dodecagon"
+},
+{
+"s": [
+"R×",
+"5/2"
+],
+"k": 5,
+"url": "http://www.gavin-theobald.uk/HTML/RectangleOpt.html#Pentagram"
+},
+{
+"s": [
+"R×",
+"6/2"
+],
+"k": 4,
+"url": "http://www.gavin-theobald.uk/HTML/RectangleOpt.html#Hexagram"
+},
+{
+"s": [
+"R×",
+"8/2"
+],
+"k": 7,
+"url": "http://www.gavin-theobald.uk/HTML/RectangleOpt.html#Octagram1",
+"flip": 6
+},
+{
+"s": [
+"R×",
+"8/3"
+],
+"k": 4,
+"url": "http://www.gavin-theobald.uk/HTML/RectangleOpt.html#Octagram2"
+},
+{
+"s": [
+"R×",
+"10/2"
+],
+"k": 8,
+"url": "http://www.gavin-theobald.uk/HTML/RectangleOpt.html#Decagram1"
+},
+{
+"s": [
+"R×",
+"12/2"
+],
+"k": 7,
+"url": "http://www.gavin-theobald.uk/HTML/RectangleOpt.html#Dodecagram1"
+},
+{
+"s": [
+"R×",
+"G"
+],
+"k": 3,
+"url": "http://www.gavin-theobald.uk/HTML/RectangleOpt.html#GreekCross"
+},
+{
+"s": [
+"R×",
+"L"
+],
+"k": 3,
+"url": "http://www.gavin-theobald.uk/HTML/RectangleOpt.html#LatinCross"
+}
+]
+},
+{
+"title": "Dissections of Polygons to Multiple Polygons: {p}–n×{q}",
+"items": [
+{
+"s": [
+"3",
+"2×3"
+],
+"k": 5,
+"url": "http://www.gavin-theobald.uk/HTML/Triangles.html#TrianglesX2"
+},
+{
+"s": [
+"3",
+"3×3"
+],
+"k": 6,
+"url": "http://www.gavin-theobald.uk/HTML/Triangles.html#TrianglesX3"
+},
+{
+"s": [
+"3",
+"4×3"
+],
+"k": 4,
+"url": "http://www.gavin-theobald.uk/HTML/Triangles.html#TrianglesX4"
+},
+{
+"s": [
+"3",
+"5×3"
+],
+"k": 9,
+"url": "http://www.gavin-theobald.uk/HTML/Triangles.html#TrianglesX5"
+},
+{
+"s": [
+"3",
+"6×3"
+],
+"k": 11,
+"url": "http://www.gavin-theobald.uk/HTML/Triangles.html#TrianglesX6"
+},
+{
+"s": [
+"3",
+"7×3"
+],
+"k": 11,
+"url": "http://www.gavin-theobald.uk/HTML/Triangles.html#TrianglesX7",
+"date": [
+"2026-12-25",
+"corrected"
+]
+},
+{
+"s": [
+"3",
+"8×3"
+],
+"k": 13,
+"url": "http://www.gavin-theobald.uk/HTML/Triangles.html#TrianglesX8"
+},
+{
+"s": [
+"3",
+"9×3"
+],
+"k": 9,
+"url": "http://www.gavin-theobald.uk/HTML/Triangles.html#TrianglesX9"
+},
+{
+"s": [
+"3",
+"10×3"
+],
+"k": 16,
+"url": "http://www.gavin-theobald.uk/HTML/Triangles.html#TrianglesX10"
+},
+{
+"s": [
+"3",
+"11×3"
+],
+"k": 18,
+"url": "http://www.gavin-theobald.uk/HTML/Triangles.html#TrianglesX11"
+},
+{
+"s": [
+"3",
+"12×3"
+],
+"k": 18,
+"url": "http://www.gavin-theobald.uk/HTML/Triangles.html#TrianglesX12"
+},
+{
+"s": [
+"3",
+"13×3"
+],
+"k": 19,
+"url": "http://www.gavin-theobald.uk/HTML/Triangles.html#TrianglesX13"
+},
+{
+"s": [
+"3",
+"16×3"
+],
+"k": 16,
+"url": "http://www.gavin-theobald.uk/HTML/Triangles.html#TrianglesX16"
+},
+{
+"s": [
+"4",
+"2×4"
+],
+"k": 4,
+"url": "http://www.gavin-theobald.uk/HTML/Double.html#Square"
+},
+{
+"s": [
+"5",
+"2×5"
+],
+"k": 9,
+"url": "http://www.gavin-theobald.uk/HTML/Double.html#Pentagon"
+},
+{
+"s": [
+"6",
+"2×3"
+],
+"k": 4,
+"url": "http://www.gavin-theobald.uk/HTML/HexagonToTriangles.html#TrianglesX2"
+},
+{
+"s": [
+"6",
+"3×3"
+],
+"k": 9,
+"url": "http://www.gavin-theobald.uk/HTML/HexagonToTriangles.html#TrianglesX3"
+},
+{
+"s": [
+"6",
+"4×3"
+],
+"k": 10,
+"url": "http://www.gavin-theobald.uk/HTML/HexagonToTriangles.html#TrianglesX4"
+},
+{
+"s": [
+"6",
+"5×3"
+],
+"k": 13,
+"url": "http://www.gavin-theobald.uk/HTML/HexagonToTriangles.html#TrianglesX5"
+},
+{
+"s": [
+"6",
+"6×3"
+],
+"k": 6,
+"url": "http://www.gavin-theobald.uk/HTML/HexagonToTriangles.html#TrianglesX6"
+},
+{
+"s": [
+"6",
+"7×3"
+],
+"k": 16,
+"url": "http://www.gavin-theobald.uk/HTML/HexagonToTriangles.html#TrianglesX7"
+},
+{
+"s": [
+"6",
+"8×3"
+],
+"k": 12,
+"url": "http://www.gavin-theobald.uk/HTML/HexagonToTriangles.html#TrianglesX8"
+},
+{
+"s": [
+"6",
+"12×3"
+],
+"k": 22,
+"url": "http://www.gavin-theobald.uk/HTML/HexagonToTriangles.html#TrianglesX12",
+"flip": 20,
+"date": [
+"2026-12-01",
+"improved"
+]
+},
+{
+"s": [
+"6",
+"14×3"
+],
+"k": 22,
+"url": "http://www.gavin-theobald.uk/HTML/HexagonToTriangles.html#TrianglesX14"
+},
+{
+"s": [
+"6",
+"2×6"
+],
+"k": 9,
+"url": "http://www.gavin-theobald.uk/HTML/Hexagons.html#HexagonsX2",
+"flip": 8
+},
+{
+"s": [
+"6",
+"3×6"
+],
+"k": 6,
+"url": "http://www.gavin-theobald.uk/HTML/Hexagons.html#HexagonsX3"
+},
+{
+"s": [
+"6",
+"4×6"
+],
+"k": 6,
+"url": "http://www.gavin-theobald.uk/HTML/Hexagons.html#HexagonsX4"
+},
+{
+"s": [
+"6",
+"5×6"
+],
+"k": 14,
+"url": "http://www.gavin-theobald.uk/HTML/Hexagons.html#HexagonsX5",
+"flip": 13
+},
+{
+"s": [
+"6",
+"6×6"
+],
+"k": 16,
+"url": "http://www.gavin-theobald.uk/HTML/Hexagons.html#HexagonsX6",
+"flip": 15
+},
+{
+"s": [
+"6",
+"7×6"
+],
+"k": 12,
+"url": "http://www.gavin-theobald.uk/HTML/Hexagons.html#HexagonsX7"
+},
+{
+"s": [
+"6",
+"8×6"
+],
+"k": 19,
+"url": "http://www.gavin-theobald.uk/HTML/Hexagons.html#HexagonsX8",
+"flip": 18
+},
+{
+"s": [
+"6",
+"9×6"
+],
+"k": 12,
+"url": "http://www.gavin-theobald.uk/HTML/Hexagons.html#HexagonsX9"
+},
+{
+"s": [
+"6",
+"12×6"
+],
+"k": 18,
+"url": "http://www.gavin-theobald.uk/HTML/Hexagons.html#HexagonsX12"
+},
+{
+"s": [
+"6",
+"13×6"
+],
+"k": 19,
+"url": "http://www.gavin-theobald.uk/HTML/Hexagons.html#HexagonsX13"
+},
+{
+"s": [
+"6",
+"16×6"
+],
+"k": 19,
+"url": "http://www.gavin-theobald.uk/HTML/Hexagons.html#HexagonsX16"
+},
+{
+"s": [
+"7",
+"2×7"
+],
+"k": 11,
+"url": "http://www.gavin-theobald.uk/HTML/Double.html#Heptagon",
+"flip": 10
+},
+{
+"s": [
+"8",
+"2×8"
+],
+"k": 8,
+"url": "http://www.gavin-theobald.uk/HTML/Double.html#Octagon"
+},
+{
+"s": [
+"9",
+"2×9"
+],
+"k": 19,
+"url": "http://www.gavin-theobald.uk/HTML/Double.html#Enneagon",
+"flip": 16
+},
+{
+"s": [
+"10",
+"2×10"
+],
+"k": 16,
+"url": "http://www.gavin-theobald.uk/HTML/Decagons.html#DecagonsX2"
+},
+{
+"s": [
+"10",
+"3×10"
+],
+"k": 23,
+"url": "http://www.gavin-theobald.uk/HTML/Decagons.html#DecagonsX3"
+},
+{
+"s": [
+"10",
+"4×10"
+],
+"k": 10,
+"url": "http://www.gavin-theobald.uk/HTML/Decagons.html#DecagonsX4"
+},
+{
+"s": [
+"10",
+"5×10"
+],
+"k": 17,
+"url": "http://www.gavin-theobald.uk/HTML/Decagons.html#DecagonsX5"
+},
+{
+"s": [
+"12",
+"2×12"
+],
+"k": 10,
+"url": "http://www.gavin-theobald.uk/HTML/Double.html#Dodecagon"
+}
+]
+},
+{
+"title": "Dissections of Square to Two Identical Polygons: {4}–2×{p}",
+"items": [
+{
+"s": [
+"4",
+"2×3"
+],
+"k": 5,
+"url": "http://www.gavin-theobald.uk/HTML/SquareDouble.html#Triangle"
+},
+{
+"s": [
+"4",
+"2×4"
+],
+"k": 4,
+"url": "http://www.gavin-theobald.uk/HTML/SquareDouble.html#Square"
+},
+{
+"s": [
+"4",
+"2×5"
+],
+"k": 8,
+"url": "http://www.gavin-theobald.uk/HTML/SquareDouble.html#Pentagon"
+},
+{
+"s": [
+"4",
+"2×6"
+],
+"k": 7,
+"url": "http://www.gavin-theobald.uk/HTML/SquareDouble.html#Hexagon"
+},
+{
+"s": [
+"4",
+"2×7"
+],
+"k": 10,
+"url": "http://www.gavin-theobald.uk/HTML/SquareDouble.html#Heptagon",
+"date": [
+"2025-12-07",
+"improved"
+]
+},
+{
+"s": [
+"4",
+"2×8"
+],
+"k": 10,
+"url": "http://www.gavin-theobald.uk/HTML/SquareDouble.html#Octagon"
+},
+{
+"s": [
+"4",
+"2×9"
+],
+"k": 13,
+"url": "http://www.gavin-theobald.uk/HTML/SquareDouble.html#Enneagon"
+},
+{
+"s": [
+"4",
+"2×10"
+],
+"k": 10,
+"url": "http://www.gavin-theobald.uk/HTML/SquareDouble.html#Decagon"
+},
+{
+"s": [
+"4",
+"2×11"
+],
+"k": 14,
+"url": "http://www.gavin-theobald.uk/HTML/SquareDouble.html#Hendecagon"
+},
+{
+"s": [
+"4",
+"2×12"
+],
+"k": 8,
+"url": "http://www.gavin-theobald.uk/HTML/SquareDouble.html#Dodecagon"
+}
+]
+},
+{
+"title": "Dissections of Square to Two Identical Polygrams: {4}–2×{p/q}",
+"items": [
+{
+"s": [
+"4",
+"2×5/2"
+],
+"k": 12,
+"url": "http://www.gavin-theobald.uk/HTML/SquareDouble.html#Pentagram"
+},
+{
+"s": [
+"4",
+"2×6/2"
+],
+"k": 9,
+"url": "http://www.gavin-theobald.uk/HTML/SquareDouble.html#Hexagram"
+},
+{
+"s": [
+"4",
+"2×8/2"
+],
+"k": 11,
+"url": "http://www.gavin-theobald.uk/HTML/SquareDouble.html#Octagram1",
+"flip": 10
+},
+{
+"s": [
+"4",
+"2×8/3"
+],
+"k": 10,
+"url": "http://www.gavin-theobald.uk/HTML/SquareDouble.html#Octagram2"
+},
+{
+"s": [
+"4",
+"2×10/4"
+],
+"k": 16,
+"url": "http://www.gavin-theobald.uk/HTML/SquareDouble.html#Decagram"
+},
+{
+"s": [
+"4",
+"2×12/2"
+],
+"k": 15,
+"url": "http://www.gavin-theobald.uk/HTML/SquareDouble.html#Dodecagram1",
+"flip": 14
+},
+{
+"s": [
+"4",
+"2×12/3"
+],
+"k": 14,
+"url": "http://www.gavin-theobald.uk/HTML/SquareDouble.html#Dodecagram2",
+"date": [
+"2019-02-18",
+"improved"
+]
+}
+]
+},
+{
+"title": "Dissections of Square to Two Different Polygons/Polygrams: {4}–{p}+{q}",
+"items": [
+{
+"s": [
+"4",
+"3+4"
+],
+"k": 6,
+"url": "http://www.gavin-theobald.uk/HTML/SquareTwo.html#TriangleSquare"
+},
+{
+"s": [
+"4",
+"3+5"
+],
+"k": 8,
+"url": "http://www.gavin-theobald.uk/HTML/SquareTwo.html#TrianglePentagon"
+},
+{
+"s": [
+"4",
+"4+5"
+],
+"k": 7,
+"url": "http://www.gavin-theobald.uk/HTML/SquareTwo.html#SquarePentagon"
+},
+{
+"s": [
+"4",
+"3+6"
+],
+"k": 8,
+"url": "http://www.gavin-theobald.uk/HTML/SquareTwo.html#TriangleHexagon"
+},
+{
+"s": [
+"4",
+"4+6"
+],
+"k": 7,
+"url": "http://www.gavin-theobald.uk/HTML/SquareTwo.html#SquareHexagon"
+},
+{
+"s": [
+"4",
+"5+6"
+],
+"k": 9,
+"url": "http://www.gavin-theobald.uk/HTML/SquareTwo.html#PentagonHexagon"
+},
+{
+"s": [
+"4",
+"3+7"
+],
+"k": 10,
+"url": "http://www.gavin-theobald.uk/HTML/SquareTwo.html#TriangleHeptagon"
+},
+{
+"s": [
+"4",
+"4+7"
+],
+"k": 9,
+"url": "http://www.gavin-theobald.uk/HTML/SquareTwo.html#SquareHeptagon"
+},
+{
+"s": [
+"4",
+"5+7"
+],
+"k": 12,
+"url": "http://www.gavin-theobald.uk/HTML/SquareTwo.html#PentagonHeptagon"
+},
+{
+"s": [
+"4",
+"6+7"
+],
+"k": 11,
+"url": "http://www.gavin-theobald.uk/HTML/SquareTwo.html#HexagonHeptagon"
+},
+{
+"s": [
+"4",
+"3+8"
+],
+"k": 9,
+"url": "http://www.gavin-theobald.uk/HTML/SquareTwo.html#TriangleOctagon"
+},
+{
+"s": [
+"4",
+"4+8"
+],
+"k": 8,
+"url": "http://www.gavin-theobald.uk/HTML/SquareTwo.html#SquareOctagon"
+},
+{
+"s": [
+"4",
+"5+8"
+],
+"k": 11,
+"url": "http://www.gavin-theobald.uk/HTML/SquareTwo.html#PentagonOctagon"
+},
+{
+"s": [
+"4",
+"6+8"
+],
+"k": 10,
+"url": "http://www.gavin-theobald.uk/HTML/SquareTwo.html#HexagonOctagon"
+},
+{
+"s": [
+"4",
+"7+8"
+],
+"k": 13,
+"url": "http://www.gavin-theobald.uk/HTML/SquareTwo.html#HeptagonOctagon"
+},
+{
+"s": [
+"4",
+"3+10"
+],
+"k": 10,
+"url": "http://www.gavin-theobald.uk/HTML/SquareTwo.html#TriangleDecagon"
+},
+{
+"s": [
+"4",
+"4+10"
+],
+"k": 9,
+"url": "http://www.gavin-theobald.uk/HTML/SquareTwo.html#SquareDecagon"
+},
+{
+"s": [
+"4",
+"5+10"
+],
+"k": 11,
+"url": "http://www.gavin-theobald.uk/HTML/SquareTwo.html#PentagonDecagon"
+},
+{
+"s": [
+"4",
+"6+10"
+],
+"k": 11,
+"url": "http://www.gavin-theobald.uk/HTML/SquareTwo.html#HexagonDecagon"
+},
+{
+"s": [
+"4",
+"7+10"
+],
+"k": 13,
+"url": "http://www.gavin-theobald.uk/HTML/SquareTwo.html#HeptagonDecagon"
+},
+{
+"s": [
+"4",
+"8+10"
+],
+"k": 12,
+"url": "http://www.gavin-theobald.uk/HTML/SquareTwo.html#OctagonDecagon"
+},
+{
+"s": [
+"4",
+"3+12"
+],
+"k": 8,
+"url": "http://www.gavin-theobald.uk/HTML/SquareTwo.html#TriangleDodecagon"
+},
+{
+"s": [
+"4",
+"4+12"
+],
+"k": 7,
+"url": "http://www.gavin-theobald.uk/HTML/SquareTwo.html#SquareDodecagon"
+},
+{
+"s": [
+"4",
+"5+12"
+],
+"k": 9,
+"url": "http://www.gavin-theobald.uk/HTML/SquareTwo.html#PentagonDodecagon"
+},
+{
+"s": [
+"4",
+"6+12"
+],
+"k": 9,
+"url": "http://www.gavin-theobald.uk/HTML/SquareTwo.html#HexagonDodecagon"
+},
+{
+"s": [
+"4",
+"7+12"
+],
+"k": 11,
+"url": "http://www.gavin-theobald.uk/HTML/SquareTwo.html#HeptagonDodecagon"
+},
+{
+"s": [
+"4",
+"8+12"
+],
+"k": 10,
+"url": "http://www.gavin-theobald.uk/HTML/SquareTwo.html#OctagonDodecagon"
+},
+{
+"s": [
+"4",
+"10+12"
+],
+"k": 11,
+"url": "http://www.gavin-theobald.uk/HTML/SquareTwo.html#DecagonDodecagon"
+},
+{
+"s": [
+"4",
+"3+5/2"
+],
+"k": 10,
+"url": "http://www.gavin-theobald.uk/HTML/SquareTwo.html#TrianglePentagram"
+},
+{
+"s": [
+"4",
+"4+5/2"
+],
+"k": 10,
+"url": "http://www.gavin-theobald.uk/HTML/SquareTwo.html#SquarePentagram"
+},
+{
+"s": [
+"4",
+"5+5/2"
+],
+"k": 12,
+"url": "http://www.gavin-theobald.uk/HTML/SquareTwo.html#PentagonPentagram"
+},
+{
+"s": [
+"4",
+"6+5/2"
+],
+"k": 11,
+"url": "http://www.gavin-theobald.uk/HTML/SquareTwo.html#HexagonPentagram"
+},
+{
+"s": [
+"4",
+"7+5/2"
+],
+"k": 14,
+"url": "http://www.gavin-theobald.uk/HTML/SquareTwo.html#HeptagonPentagram"
+},
+{
+"s": [
+"4",
+"8+5/2"
+],
+"k": 12,
+"url": "http://www.gavin-theobald.uk/HTML/SquareTwo.html#OctagonPentagram"
+},
+{
+"s": [
+"4",
+"10+5/2"
+],
+"k": 14,
+"url": "http://www.gavin-theobald.uk/HTML/SquareTwo.html#DecagonPentagram"
+},
+{
+"s": [
+"4",
+"12+5/2"
+],
+"k": 11,
+"url": "http://www.gavin-theobald.uk/HTML/SquareTwo.html#DodecagonPentagram"
+},
+{
+"s": [
+"4",
+"3+6/2"
+],
+"k": 9,
+"url": "http://www.gavin-theobald.uk/HTML/SquareTwo.html#TriangleHexagram"
+},
+{
+"s": [
+"4",
+"4+6/2"
+],
+"k": 8,
+"url": "http://www.gavin-theobald.uk/HTML/SquareTwo.html#SquareHexagram"
+},
+{
+"s": [
+"4",
+"5+6/2"
+],
+"k": 10,
+"url": "http://www.gavin-theobald.uk/HTML/SquareTwo.html#PentagonHexagram"
+},
+{
+"s": [
+"4",
+"6+6/2"
+],
+"k": 10,
+"url": "http://www.gavin-theobald.uk/HTML/SquareTwo.html#HexagonHexagram"
+},
+{
+"s": [
+"4",
+"7+6/2"
+],
+"k": 12,
+"url": "http://www.gavin-theobald.uk/HTML/SquareTwo.html#HeptagonHexagram"
+},
+{
+"s": [
+"4",
+"8+6/2"
+],
+"k": 11,
+"url": "http://www.gavin-theobald.uk/HTML/SquareTwo.html#OctagonHexagram"
+},
+{
+"s": [
+"4",
+"10+6/2"
+],
+"k": 12,
+"url": "http://www.gavin-theobald.uk/HTML/SquareTwo.html#DecagonHexagram"
+},
+{
+"s": [
+"4",
+"12+6/2"
+],
+"k": 10,
+"url": "http://www.gavin-theobald.uk/HTML/SquareTwo.html#DodecagonHexagram"
+},
+{
+"s": [
+"4",
+"5/2+6/2"
+],
+"k": 12,
+"url": "http://www.gavin-theobald.uk/HTML/SquareTwo.html#PentagramHexagram"
+},
+{
+"s": [
+"4",
+"3+8/3"
+],
+"k": 9,
+"url": "http://www.gavin-theobald.uk/HTML/SquareTwo.html#TriangleOctagram"
+},
+{
+"s": [
+"4",
+"4+8/3"
+],
+"k": 8,
+"url": "http://www.gavin-theobald.uk/HTML/SquareTwo.html#SquareOctagram"
+},
+{
+"s": [
+"4",
+"5+8/3"
+],
+"k": 11,
+"url": "http://www.gavin-theobald.uk/HTML/SquareTwo.html#PentagonOctagram"
+},
+{
+"s": [
+"4",
+"6+8/3"
+],
+"k": 10,
+"url": "http://www.gavin-theobald.uk/HTML/SquareTwo.html#HexagonOctagram"
+},
+{
+"s": [
+"4",
+"7+8/3"
+],
+"k": 13,
+"url": "http://www.gavin-theobald.uk/HTML/SquareTwo.html#HeptagonOctagram"
+},
+{
+"s": [
+"4",
+"8+8/3"
+],
+"k": 12,
+"url": "http://www.gavin-theobald.uk/HTML/SquareTwo.html#OctagonOctagram"
+},
+{
+"s": [
+"4",
+"10+8/3"
+],
+"k": 13,
+"url": "http://www.gavin-theobald.uk/HTML/SquareTwo.html#DecagonOctagram"
+},
+{
+"s": [
+"4",
+"12+8/3"
+],
+"k": 10,
+"url": "http://www.gavin-theobald.uk/HTML/SquareTwo.html#DodecagonOctagram"
+},
+{
+"s": [
+"4",
+"5/2+8/3"
+],
+"k": 13,
+"url": "http://www.gavin-theobald.uk/HTML/SquareTwo.html#PentagramOctagram"
+},
+{
+"s": [
+"4",
+"6/2+8/3"
+],
+"k": 11,
+"url": "http://www.gavin-theobald.uk/HTML/SquareTwo.html#HexagramOctagram"
+}
+]
+},
+{
+"title": "Dissections of Two Polygons to One: {p}–2×{p}",
+"items": [
+{
+"s": [
+"3",
+"2×3"
+],
+"k": 5,
+"url": "http://www.gavin-theobald.uk/HTML/Double.html#Triangle"
+},
+{
+"s": [
+"4",
+"2×4"
+],
+"k": 4,
+"url": "http://www.gavin-theobald.uk/HTML/Double.html#Square"
+},
+{
+"s": [
+"5",
+"2×5"
+],
+"k": 9,
+"url": "http://www.gavin-theobald.uk/HTML/Double.html#Pentagon"
+},
+{
+"s": [
+"6",
+"2×6"
+],
+"k": 9,
+"url": "http://www.gavin-theobald.uk/HTML/Double.html#Hexagon",
+"flip": 8,
+"date": [
+"2024-09-16",
+"replaced"
+]
+},
+{
+"s": [
+"7",
+"2×7"
+],
+"k": 11,
+"url": "http://www.gavin-theobald.uk/HTML/Double.html#Heptagon",
+"flip": 10
+},
+{
+"s": [
+"8",
+"2×8"
+],
+"k": 8,
+"url": "http://www.gavin-theobald.uk/HTML/Double.html#Octagon"
+},
+{
+"s": [
+"9",
+"2×9"
+],
+"k": 19,
+"url": "http://www.gavin-theobald.uk/HTML/Double.html#Enneagon",
+"flip": 16
+},
+{
+"s": [
+"10",
+"2×10"
+],
+"k": 16,
+"url": "http://www.gavin-theobald.uk/HTML/Double.html#Decagon"
+},
+{
+"s": [
+"11",
+"2×11"
+],
+"k": 23,
+"url": "http://www.gavin-theobald.uk/HTML/Double.html#Hendecagon"
+},
+{
+"s": [
+"12",
+"2×12"
+],
+"k": 10,
+"url": "http://www.gavin-theobald.uk/HTML/Double.html#Dodecagon"
+},
+{
+"s": [
+"13",
+"2×13"
+],
+"k": 25,
+"url": "http://www.gavin-theobald.uk/HTML/Double.html#Tridecagon",
+"flip": 21
+},
+{
+"s": [
+"14",
+"2×14"
+],
+"k": 26,
+"url": "http://www.gavin-theobald.uk/HTML/Double.html#Tetradecagon",
+"flip": 22
+},
+{
+"s": [
+"15",
+"2×15"
+],
+"k": 28,
+"url": "http://www.gavin-theobald.uk/HTML/Double.html#Pentadecagon",
+"flip": 24
+},
+{
+"s": [
+"16",
+"2×16"
+],
+"k": 16,
+"url": "http://www.gavin-theobald.uk/HTML/Double.html#Hexadecagon"
+}
+]
+},
+{
+"title": "Dissections of Two Polygrams to One: {p/q}–2×{p/q}",
+"items": [
+{
+"s": [
+"6/2",
+"2×6/2"
+],
+"k": 11,
+"url": "http://www.gavin-theobald.uk/HTML/Double.html#Hexagram"
+},
+{
+"s": [
+"8/2",
+"2×8/2"
+],
+"k": 11,
+"url": "http://www.gavin-theobald.uk/HTML/Double.html#Octagram1"
+},
+{
+"s": [
+"8/3",
+"2×8/3"
+],
+"k": 12,
+"url": "http://www.gavin-theobald.uk/HTML/Double.html#Octagram2"
+},
+{
+"s": [
+"12/2",
+"2×12/2"
+],
+"k": 13,
+"url": "http://www.gavin-theobald.uk/HTML/Double.html#Dodecagram1"
+},
+{
+"s": [
+"12/3",
+"2×12/3"
+],
+"k": 12,
+"url": "http://www.gavin-theobald.uk/HTML/Double.html#Dodecagram2"
+},
+{
+"s": [
+"12/4",
+"2×12/4"
+],
+"k": 18,
+"url": "http://www.gavin-theobald.uk/HTML/Double.html#Dodecagram3"
+}
+]
+},
+{
+"title": "Dissections of Three Polygons/Polygrams: {p}–{q}–{r}",
+"items": [
+{
+"s": [
+"3",
+"4",
+"5"
+],
+"k": 10,
+"url": "http://www.gavin-theobald.uk/HTML/3Way.html#3-4-5"
+},
+{
+"s": [
+"3",
+"4",
+"6"
+],
+"k": 9,
+"url": "http://www.gavin-theobald.uk/HTML/3Way.html#3-4-6"
+},
+{
+"s": [
+"3",
+"5",
+"6"
+],
+"k": 12,
+"url": "http://www.gavin-theobald.uk/HTML/3Way.html#3-5-6"
+},
+{
+"s": [
+"3",
+"4",
+"8"
+],
+"k": 11,
+"url": "http://www.gavin-theobald.uk/HTML/3Way.html#3-4-8"
+},
+{
+"s": [
+"3",
+"6",
+"8"
+],
+"k": 12,
+"url": "http://www.gavin-theobald.uk/HTML/3Way.html#3-6-8"
+},
+{
+"s": [
+"3",
+"4",
+"12"
+],
+"k": 11,
+"url": "http://www.gavin-theobald.uk/HTML/3Way.html#3-4-12"
+},
+{
+"s": [
+"3",
+"6",
+"12"
+],
+"k": 12,
+"url": "http://www.gavin-theobald.uk/HTML/3Way.html#3-6-12"
+},
+{
+"s": [
+"3",
+"4",
+"5/2"
+],
+"k": 12,
+"url": "http://www.gavin-theobald.uk/HTML/3Way.html#3-4-5o2"
+},
+{
+"s": [
+"3",
+"4",
+"6/2"
+],
+"k": 8,
+"url": "http://www.gavin-theobald.uk/HTML/3Way.html#3-4-6o2"
+},
+{
+"s": [
+"3",
+"5",
+"6/2"
+],
+"k": 11,
+"url": "http://www.gavin-theobald.uk/HTML/3Way.html#3-5-6o2"
+},
+{
+"s": [
+"3",
+"6",
+"6/2"
+],
+"k": 11,
+"url": "http://www.gavin-theobald.uk/HTML/3Way.html#3-6-6o2"
+},
+{
+"s": [
+"3",
+"7",
+"6/2"
+],
+"k": 12,
+"url": "http://www.gavin-theobald.uk/HTML/3Way.html#3-7-6o2"
+},
+{
+"s": [
+"3",
+"8",
+"6/2"
+],
+"k": 11,
+"url": "http://www.gavin-theobald.uk/HTML/3Way.html#3-8-6o2"
+},
+{
+"s": [
+"3",
+"4",
+"8/2"
+],
+"k": 12,
+"url": "http://www.gavin-theobald.uk/HTML/3Way.html#3-4-8o2"
+},
+{
+"s": [
+"3",
+"4",
+"12/2"
+],
+"k": 11,
+"url": "http://www.gavin-theobald.uk/HTML/3Way.html#3-4-12o2"
+},
+{
+"s": [
+"3",
+"6/2",
+"12/2"
+],
+"k": 11,
+"url": "http://www.gavin-theobald.uk/HTML/3Way.html#3-6o2-12o2"
+},
+{
+"s": [
+"4",
+"5",
+"6"
+],
+"k": 12,
+"url": "http://www.gavin-theobald.uk/HTML/3Way.html#4-5-6",
+"flip": 11
+},
+{
+"s": [
+"4",
+"6",
+"7"
+],
+"k": 12,
+"url": "http://www.gavin-theobald.uk/HTML/3Way.html#4-6-7"
+},
+{
+"s": [
+"4",
+"5",
+"8"
+],
+"k": 12,
+"url": "http://www.gavin-theobald.uk/HTML/3Way.html#4-5-8",
+"flip": 11
+},
+{
+"s": [
+"4",
+"6",
+"8"
+],
+"k": 11,
+"url": "http://www.gavin-theobald.uk/HTML/3Way.html#4-6-8",
+"flip": 10
+},
+{
+"s": [
+"4",
+"5",
+"12"
+],
+"k": 12,
+"url": "http://www.gavin-theobald.uk/HTML/3Way.html#4-5-12"
+},
+{
+"s": [
+"4",
+"6",
+"12"
+],
+"k": 11,
+"url": "http://www.gavin-theobald.uk/HTML/3Way.html#4-6-12"
+},
+{
+"s": [
+"4",
+"8",
+"12"
+],
+"k": 11,
+"url": "http://www.gavin-theobald.uk/HTML/3Way.html#4-8-12"
+},
+{
+"s": [
+"4",
+"5",
+"6/2"
+],
+"k": 12,
+"url": "http://www.gavin-theobald.uk/HTML/3Way.html#4-5-6o2"
+},
+{
+"s": [
+"4",
+"6",
+"6/2"
+],
+"k": 10,
+"url": "http://www.gavin-theobald.uk/HTML/3Way.html#4-6-6o2"
+},
+{
+"s": [
+"4",
+"8",
+"6/2"
+],
+"k": 11,
+"url": "http://www.gavin-theobald.uk/HTML/3Way.html#4-8-6o2"
+},
+{
+"s": [
+"4",
+"12",
+"6/2"
+],
+"k": 12,
+"url": "http://www.gavin-theobald.uk/HTML/3Way.html#4-12-6o2"
+}
+]
+},
+{
+"title": "Polygon/Polygram Locked Dissections: {p}={q}",
+"items": [
+{
+"s": [
+"3",
+"4"
+],
+"k": 7,
+"url": "http://www.gavin-theobald.uk/HTML/LockedSquare.html#Triangle"
+},
+{
+"s": [
+"3",
+"5"
+],
+"k": 8,
+"url": "http://www.gavin-theobald.uk/HTML/LockedPentagon.html#Triangle"
+},
+{
+"s": [
+"4",
+"5"
+],
+"k": 7,
+"url": "http://www.gavin-theobald.uk/HTML/LockedPentagon.html#Square"
+},
+{
+"s": [
+"3",
+"6"
+],
+"k": 7,
+"url": "http://www.gavin-theobald.uk/HTML/LockedHexagon.html#Triangle"
+},
+{
+"s": [
+"4",
+"6"
+],
+"k": 6,
+"url": "http://www.gavin-theobald.uk/HTML/LockedHexagon.html#Square"
+},
+{
+"s": [
+"5",
+"6"
+],
+"k": 10,
+"url": "http://www.gavin-theobald.uk/HTML/LockedHexagon.html#Pentagon"
+},
+{
+"s": [
+"4",
+"7"
+],
+"k": 10,
+"url": "http://www.gavin-theobald.uk/HTML/LockedSquare.html#Heptagon"
+},
+{
+"s": [
+"6",
+"7"
+],
+"k": 11,
+"url": "http://www.gavin-theobald.uk/HTML/LockedHexagon.html#Heptagon",
+"date": [
+"2025-06-29",
+"added"
+]
+},
+{
+"s": [
+"3",
+"8"
+],
+"k": 10,
+"url": "http://www.gavin-theobald.uk/HTML/LockedOctagon.html#Triangle"
+},
+{
+"s": [
+"4",
+"8"
+],
+"k": 8,
+"url": "http://www.gavin-theobald.uk/HTML/LockedOctagon.html#Square"
+},
+{
+"s": [
+"5",
+"8"
+],
+"k": 11,
+"url": "http://www.gavin-theobald.uk/HTML/LockedOctagon.html#Pentagon"
+},
+{
+"s": [
+"6",
+"8"
+],
+"k": 10,
+"url": "http://www.gavin-theobald.uk/HTML/LockedOctagon.html#Hexagon"
+},
+{
+"s": [
+"3",
+"10"
+],
+"k": 10,
+"url": "http://www.gavin-theobald.uk/HTML/LockedDecagon.html#Triangle"
+},
+{
+"s": [
+"4",
+"10"
+],
+"k": 8,
+"url": "http://www.gavin-theobald.uk/HTML/LockedDecagon.html#Square"
+},
+{
+"s": [
+"5",
+"10"
+],
+"k": 11,
+"url": "http://www.gavin-theobald.uk/HTML/LockedDecagon.html#Pentagon"
+},
+{
+"s": [
+"6",
+"10"
+],
+"k": 10,
+"url": "http://www.gavin-theobald.uk/HTML/LockedDecagon.html#Hexagon"
+},
+{
+"s": [
+"8",
+"10"
+],
+"k": 11,
+"url": "http://www.gavin-theobald.uk/HTML/LockedDecagon.html#Octagon"
+},
+{
+"s": [
+"4",
+"12"
+],
+"k": 9,
+"url": "http://www.gavin-theobald.uk/HTML/LockedSquare.html#Dodecagon"
+},
+{
+"s": [
+"6",
+"12"
+],
+"k": 7,
+"url": "http://www.gavin-theobald.uk/HTML/LockedHexagon.html#Dodecagon"
+},
+{
+"s": [
+"3",
+"5/2"
+],
+"k": 11,
+"url": "http://www.gavin-theobald.uk/HTML/LockedTriangle.html#Pentagram",
+"date": [
+"2025-08-30",
+"replaced"
+]
+},
+{
+"s": [
+"4",
+"5/2"
+],
+"k": 11,
+"url": "http://www.gavin-theobald.uk/HTML/LockedSquare.html#Pentagram"
+},
+{
+"s": [
+"5",
+"5/2"
+],
+"k": 11,
+"url": "http://www.gavin-theobald.uk/HTML/LockedPentagon.html#Pentagram"
+},
+{
+"s": [
+"10",
+"5/2"
+],
+"k": 10,
+"url": "http://www.gavin-theobald.uk/HTML/LockedDecagon.html#Pentagram",
+"date": [
+"2025-09-04",
+"corrected"
+]
+},
+{
+"s": [
+"3",
+"6/2"
+],
+"k": 6,
+"url": "http://www.gavin-theobald.uk/HTML/LockedTriangle.html#Hexagram"
+},
+{
+"s": [
+"4",
+"6/2"
+],
+"k": 8,
+"url": "http://www.gavin-theobald.uk/HTML/LockedSquare.html#Hexagram",
+"date": [
+"2025-07-04",
+"replaced"
+]
+},
+{
+"s": [
+"6",
+"6/2"
+],
+"k": 7,
+"url": "http://www.gavin-theobald.uk/HTML/LockedHexagon.html#Hexagram"
+},
+{
+"s": [
+"4",
+"8/2"
+],
+"k": 8,
+"url": "http://www.gavin-theobald.uk/HTML/LockedSquare.html#Octagram2"
+},
+{
+"s": [
+"6",
+"8/2"
+],
+"k": 11,
+"url": "http://www.gavin-theobald.uk/HTML/LockedHexagon.html#Octagram2",
+"date": [
+"2025-07-19",
+"added"
+]
+},
+{
+"s": [
+"3",
+"8/3"
+],
+"k": 12,
+"url": "http://www.gavin-theobald.uk/HTML/LockedTriangle.html#Octagram3"
+},
+{
+"s": [
+"4",
+"8/3"
+],
+"k": 11,
+"url": "http://www.gavin-theobald.uk/HTML/LockedSquare.html#Octagram3",
+"date": [
+"2025-06-30",
+"added"
+]
+},
+{
+"s": [
+"8",
+"8/3"
+],
+"k": 10,
+"url": "http://www.gavin-theobald.uk/HTML/LockedOctagon.html#Octagram3",
+"date": [
+"2026-12-19",
+"added"
+]
+},
+{
+"s": [
+"5",
+"10/2"
+],
+"k": 10,
+"url": "http://www.gavin-theobald.uk/HTML/LockedPentagon.html#Decagram2",
+"date": [
+"2025-08-30",
+"replaced"
+]
+},
+{
+"s": [
+"3",
+"12/2"
+],
+"k": 11,
+"url": "http://www.gavin-theobald.uk/HTML/LockedTriangle.html#Dodecagram2",
+"date": [
+"2025-08-03",
+"improved"
+]
+},
+{
+"s": [
+"4",
+"12/3"
+],
+"k": 10,
+"url": "http://www.gavin-theobald.uk/HTML/LockedSquare.html#Dodecagram3"
+},
+{
+"s": [
+"6",
+"12/3"
+],
+"k": 11,
+"url": "http://www.gavin-theobald.uk/HTML/LockedHexagon.html#Dodecagram3",
+"date": [
+"2025-07-21",
+"improved"
+]
+}
+]
+},
+{
+"title": "Polygon/Polygram Hole Dissections: [p]–[q]",
+"items": [
+{
+"s": [
+"3",
+"4"
+],
+"k": 3,
+"url": "http://www.gavin-theobald.uk/HTML/HoleSquare.html#Triangle"
+},
+{
+"s": [
+"3",
+"5"
+],
+"k": 5,
+"url": "http://www.gavin-theobald.uk/HTML/HolePentagon.html#Triangle"
+},
+{
+"s": [
+"4",
+"5"
+],
+"k": 4,
+"url": "http://www.gavin-theobald.uk/HTML/HolePentagon.html#Square"
+},
+{
+"s": [
+"3",
+"6"
+],
+"k": 4,
+"url": "http://www.gavin-theobald.uk/HTML/HoleHexagon.html#Triangle"
+},
+{
+"s": [
+"4",
+"6"
+],
+"k": 3,
+"url": "http://www.gavin-theobald.uk/HTML/HoleHexagon.html#Square"
+},
+{
+"s": [
+"5",
+"6"
+],
+"k": 5,
+"url": "http://www.gavin-theobald.uk/HTML/HoleHexagon.html#Pentagon"
+},
+{
+"s": [
+"3",
+"7"
+],
+"k": 6,
+"url": "http://www.gavin-theobald.uk/HTML/HoleTriangle.html#Heptagon"
+},
+{
+"s": [
+"4",
+"7"
+],
+"k": 6,
+"url": "http://www.gavin-theobald.uk/HTML/HoleSquare.html#Heptagon"
+},
+{
+"s": [
+"6",
+"7"
+],
+"k": 6,
+"url": "http://www.gavin-theobald.uk/HTML/HoleHexagon.html#Heptagon"
+},
+{
+"s": [
+"3",
+"8"
+],
+"k": 5,
+"url": "http://www.gavin-theobald.uk/HTML/HoleOctagon.html#Triangle"
+},
+{
+"s": [
+"4",
+"8"
+],
+"k": 3,
+"url": "http://www.gavin-theobald.uk/HTML/HoleOctagon.html#Square"
+},
+{
+"s": [
+"5",
+"8"
+],
+"k": 6,
+"url": "http://www.gavin-theobald.uk/HTML/HoleOctagon.html#Pentagon"
+},
+{
+"s": [
+"6",
+"8"
+],
+"k": 5,
+"url": "http://www.gavin-theobald.uk/HTML/HoleOctagon.html#Hexagon"
+},
+{
+"s": [
+"4",
+"9"
+],
+"k": 6,
+"url": "http://www.gavin-theobald.uk/HTML/HoleSquare.html#Enneagon"
+},
+{
+"s": [
+"3",
+"10"
+],
+"k": 5,
+"url": "http://www.gavin-theobald.uk/HTML/HoleDecagon.html#Triangle"
+},
+{
+"s": [
+"4",
+"10"
+],
+"k": 4,
+"url": "http://www.gavin-theobald.uk/HTML/HoleDecagon.html#Square"
+},
+{
+"s": [
+"5",
+"10"
+],
+"k": 6,
+"url": "http://www.gavin-theobald.uk/HTML/HoleDecagon.html#Pentagon"
+},
+{
+"s": [
+"6",
+"10"
+],
+"k": 5,
+"url": "http://www.gavin-theobald.uk/HTML/HoleDecagon.html#Hexagon"
+},
+{
+"s": [
+"8",
+"10"
+],
+"k": 6,
+"url": "http://www.gavin-theobald.uk/HTML/HoleDecagon.html#Octagon"
+},
+{
+"s": [
+"3",
+"12"
+],
+"k": 6,
+"url": "http://www.gavin-theobald.uk/HTML/HoleTriangle.html#Dodecagon"
+},
+{
+"s": [
+"4",
+"12"
+],
+"k": 4,
+"url": "http://www.gavin-theobald.uk/HTML/HoleSquare.html#Dodecagon"
+},
+{
+"s": [
+"6",
+"12"
+],
+"k": 4,
+"url": "http://www.gavin-theobald.uk/HTML/HoleHexagon.html#Dodecagon"
+},
+{
+"s": [
+"3",
+"5/2"
+],
+"k": 5,
+"url": "http://www.gavin-theobald.uk/HTML/HolePentagram.html#Triangle"
+},
+{
+"s": [
+"4",
+"5/2"
+],
+"k": 5,
+"url": "http://www.gavin-theobald.uk/HTML/HolePentagram.html#Square"
+},
+{
+"s": [
+"6",
+"5/2"
+],
+"k": 5,
+"url": "http://www.gavin-theobald.uk/HTML/HolePentagram.html#Hexagon"
+},
+{
+"s": [
+"10",
+"5/2"
+],
+"k": 5,
+"url": "http://www.gavin-theobald.uk/HTML/HolePentagram.html#Decagon"
+},
+{
+"s": [
+"3",
+"6/2"
+],
+"k": 3,
+"url": "http://www.gavin-theobald.uk/HTML/HoleHexagram.html#Triangle"
+},
+{
+"s": [
+"4",
+"6/2"
+],
+"k": 4,
+"url": "http://www.gavin-theobald.uk/HTML/HoleHexagram.html#Square"
+},
+{
+"s": [
+"5",
+"6/2"
+],
+"k": 6,
+"url": "http://www.gavin-theobald.uk/HTML/HoleHexagram.html#Pentagon"
+},
+{
+"s": [
+"6",
+"6/2"
+],
+"k": 5,
+"url": "http://www.gavin-theobald.uk/HTML/HoleHexagram.html#Hexagon"
+},
+{
+"s": [
+"8",
+"6/2"
+],
+"k": 6,
+"url": "http://www.gavin-theobald.uk/HTML/HoleHexagram.html#Octagon"
+},
+{
+"s": [
+"10",
+"6/2"
+],
+"k": 6,
+"url": "http://www.gavin-theobald.uk/HTML/HoleHexagram.html#Decagon"
+},
+{
+"s": [
+"5/2",
+"6/2"
+],
+"k": 6,
+"url": "http://www.gavin-theobald.uk/HTML/HoleHexagram.html#Pentagram"
+},
+{
+"s": [
+"3",
+"8/2"
+],
+"k": 7,
+"url": "http://www.gavin-theobald.uk/HTML/HoleTriangle.html#Octagram1",
+"flip": 6,
+"date": [
+"2019-02-19",
+"added"
+]
+},
+{
+"s": [
+"4",
+"8/2"
+],
+"k": 5,
+"url": "http://www.gavin-theobald.uk/HTML/HoleSquare.html#Octagram1"
+},
+{
+"s": [
+"6",
+"8/2"
+],
+"k": 7,
+"url": "http://www.gavin-theobald.uk/HTML/HoleHexagon.html#Octagram1",
+"flip": 6
+},
+{
+"s": [
+"3",
+"8/3"
+],
+"k": 5,
+"url": "http://www.gavin-theobald.uk/HTML/HoleOctagram2.html#Triangle"
+},
+{
+"s": [
+"4",
+"8/3"
+],
+"k": 4,
+"url": "http://www.gavin-theobald.uk/HTML/HoleOctagram2.html#Square"
+},
+{
+"s": [
+"5",
+"8/3"
+],
+"k": 6,
+"url": "http://www.gavin-theobald.uk/HTML/HoleOctagram2.html#Pentagon"
+},
+{
+"s": [
+"6",
+"8/3"
+],
+"k": 5,
+"url": "http://www.gavin-theobald.uk/HTML/HoleOctagram2.html#Hexagon"
+},
+{
+"s": [
+"8",
+"8/3"
+],
+"k": 5,
+"url": "http://www.gavin-theobald.uk/HTML/HoleOctagram2.html#Octagon"
+},
+{
+"s": [
+"10",
+"8/3"
+],
+"k": 6,
+"url": "http://www.gavin-theobald.uk/HTML/HoleOctagram2.html#Decagon"
+},
+{
+"s": [
+"5/2",
+"8/3"
+],
+"k": 6,
+"url": "http://www.gavin-theobald.uk/HTML/HoleOctagram2.html#Pentagram"
+},
+{
+"s": [
+"6/2",
+"8/3"
+],
+"k": 6,
+"url": "http://www.gavin-theobald.uk/HTML/HoleOctagram2.html#Hexagram"
+},
+{
+"s": [
+"3",
+"12/2"
+],
+"k": 5,
+"url": "http://www.gavin-theobald.uk/HTML/HoleTriangle.html#Dodecagram"
+},
+{
+"s": [
+"4",
+"12/2"
+],
+"k": 6,
+"url": "http://www.gavin-theobald.uk/HTML/HoleSquare.html#Dodecagram1"
+},
+{
+"s": [
+"6",
+"12/2"
+],
+"k": 6,
+"url": "http://www.gavin-theobald.uk/HTML/HoleHexagon.html#Dodecagram"
+}
+]
+}
+],
+"recent": [
+[
+"2026-12-25",
+"Corrected",
+"dissection of",
+"{3} to 7×{3}",
+"http://www.gavin-theobald.uk/HTML/Triangles.html#TrianglesX7"
+],
+[
+"2026-12-24",
+"Improved",
+"dissection of",
+"{7} to {14}",
+"http://www.gavin-theobald.uk/HTML/Heptagon.html#Tetradecagon"
+],
+[
+"2026-12-23",
+"Improved",
+"dissection of",
+"{9} to {12}",
+"http://www.gavin-theobald.uk/HTML/Enneagon.html#Dodecagon"
+],
+[
+"2026-12-19",
+"Improved",
+"dissection of",
+"{3} to {3}+{4}+{5}+{6}+{7}",
+"http://www.gavin-theobald.uk/HTML/TriangleSeries.html#3+4+5+6+7"
+],
+[
+"2026-12-19",
+"Improved",
+"dissection of",
+"{4} to {9/4}",
+"http://www.gavin-theobald.uk/HTML/SquareStar.html#Enneagram3"
+],
+[
+"2026-12-19",
+"Added",
+"locked dissection of",
+"{8} to {8/3}",
+"http://www.gavin-theobald.uk/HTML/LockedOctagon.html#Octagram3"
+],
+[
+"2026-12-17",
+"Improved",
+"dissection of",
+"{L} to 2×{L}",
+"http://www.gavin-theobald.uk/HTML/Double.html#LatinCross"
+],
+[
+"2026-12-16",
+"Improved",
+"dissection of",
+"{8} to {16}",
+"http://www.gavin-theobald.uk/HTML/Octagon.html#Hexadecagon"
+],
+[
+"2026-12-07",
+"Corrected",
+"dissection of",
+"{6} to {7/2}",
+"http://www.gavin-theobald.uk/HTML/Hexagon.html#Heptagram"
+],
+[
+"2026-12-07",
+"Corrected",
+"four way dissections of",
+"{3} to {4} to {6} to {8}",
+"http://www.gavin-theobald.uk/HTML/4Way.html#3-4-6-8"
+],
+[
+"2026-12-05",
+"Corrected",
+"dissection of",
+"{4} to {29}",
+"http://www.gavin-theobald.uk/HTML/SquareOdd.html#29-gon"
+],
+[
+"2026-12-05",
+"Corrected",
+"dissection of",
+"{4} to {46}",
+"http://www.gavin-theobald.uk/HTML/SquareEven.html#46-gon"
+],
+[
+"2026-12-01",
+"Improved",
+"dissection of",
+"{6} to 12×{3}",
+"http://www.gavin-theobald.uk/HTML/HexagonToTriangles.html#TrianglesX12"
+],
+[
+"2026-11-16",
+"Corrected",
+"dissection of",
+"{12/2} to {L}",
+"http://www.gavin-theobald.uk/HTML/Dodecagram.html#LatinCross"
+],
+[
+"2026-11-02",
+"Corrected",
+"dissection of",
+"{4} to {80}",
+"http://www.gavin-theobald.uk/HTML/SquareEven.html#80-gon"
+],
+[
+"2026-03-30",
+"Added",
+"dissection of",
+"{4} to rotated {6}",
+"http://www.gavin-theobald.uk/HTML/SquareOther.html#Hexagon"
+],
+[
+"2026-03-30",
+"Added",
+"dissection of",
+"{6} to rotated {6}",
+"http://www.gavin-theobald.uk/HTML/Hexagon.html#Hexagon"
+],
+[
+"2025-12-24",
+"Modified",
+"locked dissection of",
+"{3} to {6} to {12}",
+"http://www.gavin-theobald.uk/HTML/Locked3Way.html#TriangleHexagonDodecagon"
+],
+[
+"2025-12-24",
+"Modified",
+"locked dissection of",
+"{3} to {6} to {6/2}",
+"http://www.gavin-theobald.uk/HTML/Locked3Way.html#TriangleHexagonHexagram"
+],
+[
+"2025-12-17",
+"Added",
+"yet another locked dissection of",
+"{5} to {10}",
+"http://www.gavin-theobald.uk/HTML/LockedPentagon.html#Decagon"
+],
+[
+"2025-12-16",
+"Added",
+"dissection of",
+"{4} to rotated {4}",
+"http://www.gavin-theobald.uk/HTML/SquareOther.html#Square"
+],
+[
+"2025-12-07",
+"Improved",
+"dissection of",
+"{4} to 2×{7}",
+"http://www.gavin-theobald.uk/HTML/SquareDouble.html#Heptagon"
+],
+[
+"2025-09-15",
+"Corrected",
+"locked dissection of",
+"{8} to {10}",
+"http://www.gavin-theobald.uk/HTML/LockedOctagon.html#Decagon"
+],
+[
+"2025-09-04",
+"Corrected",
+"locked dissection of",
+"{10} to {5/2}",
+"http://www.gavin-theobald.uk/HTML/LockedDecagon.html#Pentagram"
+],
+[
+"2025-09-01",
+"Replaced",
+"locked dissection of",
+"{5} to {6}",
+"http://www.gavin-theobald.uk/HTML/LockedPentagon.html#Hexagon"
+],
+[
+"2025-09-01",
+"Replaced",
+"locked dissection of",
+"{5} to {8}",
+"http://www.gavin-theobald.uk/HTML/LockedPentagon.html#Octagon"
+],
+[
+"2025-08-30",
+"Replaced",
+"locked dissection of",
+"{3} to {5/2}",
+"http://www.gavin-theobald.uk/HTML/LockedTriangle.html#Pentagram"
+],
+[
+"2025-08-30",
+"Replaced",
+"locked dissection of",
+"{5} to {10/2}",
+"http://www.gavin-theobald.uk/HTML/LockedPentagon.html#Decagram2"
+],
+[
+"2025-08-03",
+"Improved",
+"locked dissection of",
+"{3} to {12/2}",
+"http://www.gavin-theobald.uk/HTML/LockedTriangle.html#Dodecagram2"
+],
+[
+"2025-08-02",
+"Added",
+"locked dissection of",
+"{3} to {12/2}",
+"http://www.gavin-theobald.uk/HTML/LockedTriangle.html#Dodecagram2"
+],
+[
+"2025-07-26",
+"Added",
+"another locked dissection of",
+"{5} to {10}",
+"http://www.gavin-theobald.uk/HTML/LockedPentagon.html#Decagon"
+],
+[
+"2025-07-22",
+"Added",
+"locked dissection of",
+"{5} to {10/2}",
+"http://www.gavin-theobald.uk/HTML/LockedPentagon.html#Decagram2"
+],
+[
+"2025-07-21",
+"Added",
+"locked dissection of",
+"{10} to {5/2}",
+"http://www.gavin-theobald.uk/HTML/LockedDecagon.html#Pentagram"
+],
+[
+"2025-07-21",
+"Improved",
+"locked dissection of",
+"{6} to {12/3}",
+"http://www.gavin-theobald.uk/HTML/LockedHexagon.html#Dodecagram3"
+],
+[
+"2025-07-20",
+"Added",
+"locked dissection of",
+"{6} to {8}",
+"http://www.gavin-theobald.uk/HTML/LockedHexagon.html#Octagon"
+],
+[
+"2025-07-19",
+"Added",
+"locked dissection of",
+"{6} to {8/2}",
+"http://www.gavin-theobald.uk/HTML/LockedHexagon.html#Octagram2"
+],
+[
+"2025-07-18",
+"Corrected",
+"locked dissection of",
+"{3} to {10}",
+"http://www.gavin-theobald.uk/HTML/LockedTriangle.html#Decagon"
+],
+[
+"2025-07-18",
+"Added",
+"locked dissection of",
+"{6} to {12/3}",
+"http://www.gavin-theobald.uk/HTML/LockedHexagon.html#Dodecagram3"
+],
+[
+"2025-07-08",
+"Added",
+"locked dissection of",
+"{8} to {10}",
+"http://www.gavin-theobald.uk/HTML/LockedOctagon.html#Decagon"
+],
+[
+"2025-07-08",
+"Added",
+"locked dissection of",
+"{3} to {6} to {12}",
+"http://www.gavin-theobald.uk/HTML/Locked3Way.html#TriangleHexagonDodecagon"
+],
+[
+"2025-07-08",
+"Added",
+"locked dissection of",
+"{3} to {6} to {6/2}",
+"http://www.gavin-theobald.uk/HTML/Locked3Way.html#TriangleHexagonHexagram"
+],
+[
+"2025-07-08",
+"Added",
+"locked dissection of",
+"{3} to {5/2}",
+"http://www.gavin-theobald.uk/HTML/LockedTriangle.html#Pentagram"
+],
+[
+"2025-07-07",
+"Added",
+"locked dissection of",
+"{4} to {10}",
+"http://www.gavin-theobald.uk/HTML/LockedSquare.html#Decagon"
+],
+[
+"2025-07-04",
+"Replaced",
+"locked dissection of",
+"{4} to {6/2}",
+"http://www.gavin-theobald.uk/HTML/LockedSquare.html#Hexagram"
+],
+[
+"2025-07-04",
+"Added",
+"locked dissection of",
+"{3} to {10}",
+"http://www.gavin-theobald.uk/HTML/LockedTriangle.html#Decagon"
+],
+[
+"2025-07-04",
+"Added",
+"locked dissection of",
+"{6} to {10}",
+"http://www.gavin-theobald.uk/HTML/LockedHexagon.html#Decagon"
+],
+[
+"2025-07-03",
+"Added",
+"locked dissection of",
+"{5} to {8}",
+"http://www.gavin-theobald.uk/HTML/LockedPentagon.html#Octagon"
+],
+[
+"2025-06-30",
+"Added",
+"locked dissection of",
+"{4} to {8/3}",
+"http://www.gavin-theobald.uk/HTML/LockedSquare.html#Octagram3"
+],
+[
+"2025-06-29",
+"Added",
+"locked dissection of",
+"{6} to {7}",
+"http://www.gavin-theobald.uk/HTML/LockedHexagon.html#Heptagon"
+],
+[
+"2025-06-24",
+"Added",
+"another dissection of",
+"{3} to {5}",
+"http://www.gavin-theobald.uk/HTML/Triangle.html#Pentagon"
+],
+[
+"2025-06-24",
+"Added",
+"",
+"locked dissections",
+"http://www.gavin-theobald.uk/HTML/LockedIntro.html"
+],
+[
+"2025-03-31",
+"Improved",
+"dissection of",
+"{3} to {18}",
+"http://www.gavin-theobald.uk/HTML/Triangle.html#Octadecagon"
+],
+[
+"2025-03-28",
+"Added",
+"dissection of",
+"{5} to {18}",
+"http://www.gavin-theobald.uk/HTML/Pentagon.html#Octadecagon"
+],
+[
+"2025-03-27",
+"Added",
+"dissection of",
+"{3} to {18}",
+"http://www.gavin-theobald.uk/HTML/Triangle.html#Octadecagon"
+],
+[
+"2025-03-09",
+"Added",
+"dissection of",
+"{4} to {20/2}",
+"http://www.gavin-theobald.uk/HTML/SquareStar.html#Icosagram"
+],
+[
+"2025-01-10",
+"Added",
+"dissection of",
+"{4} to concave {16}",
+"http://www.gavin-theobald.uk/HTML/GregFrederickson.html#ConcaveHexadecagon"
+],
+[
+"2025-01-10",
+"Added",
+"dissection of",
+"{10} to {4}+{4}+{4}+{4}",
+"http://www.gavin-theobald.uk/HTML/GregFrederickson.html#Squares1-2-3-4"
+],
+[
+"2025-01-08",
+"Added",
+"second dissection of",
+"{4} to {8/3}",
+"http://www.gavin-theobald.uk/HTML/SquareStar.html#Octagram2"
+],
+[
+"2025-01-03",
+"Replaced",
+"dissection of",
+"{6/2} to {12/2}",
+"http://www.gavin-theobald.uk/HTML/Hexagram.html#Dodecagram1"
+],
+[
+"2025-01-02",
+"Added",
+"",
+"variable tessellations",
+"http://www.gavin-theobald.uk/HTML/VariableTessellations.html"
+],
+[
+"2024-12-23",
+"Added",
+"",
+"tessellations from strips",
+"http://www.gavin-theobald.uk/HTML/TessellationsFromStrips.html"
+],
+[
+"2024-12-19",
+"Added",
+"",
+"completed tessellations",
+"http://www.gavin-theobald.uk/HTML/CompletedTessellations.html"
+],
+[
+"2024-12-16",
+"Replaced",
+"dissection of",
+"{6} to {9}",
+"http://www.gavin-theobald.uk/HTML/Hexagon.html#Enneagon"
+],
+[
+"2024-12-13",
+"Added",
+"dissection of",
+"{4} to {24/2}",
+"http://www.gavin-theobald.uk/HTML/SquareStar.html#Icositetragram"
+],
+[
+"2024-12-10",
+"Improved",
+"dissection of",
+"{4} to {16/2}",
+"http://www.gavin-theobald.uk/HTML/SquareStar.html#Hexadecagram"
+],
+[
+"2024-12-09",
+"Added",
+"dissection of",
+"{4} to {16/2}",
+"http://www.gavin-theobald.uk/HTML/SquareStar.html#Hexadecagram"
+],
+[
+"2024-12-09",
+"Added",
+"dissection of",
+"{5/2} to {12/3}",
+"http://www.gavin-theobald.uk/HTML/Pentagram.html#Dodecagram2"
+],
+[
+"2024-12-08",
+"Improved",
+"dissection of",
+"{5/2} to {8/2}",
+"http://www.gavin-theobald.uk/HTML/Pentagram.html#Octagram1"
+],
+[
+"2024-12-06",
+"Added",
+"dissection of",
+"{6/2} to {12/3}",
+"http://www.gavin-theobald.uk/HTML/Hexagram.html#Dodecagram2"
+],
+[
+"2024-12-06",
+"Improved",
+"dissection of",
+"{8} to {12/3}",
+"http://www.gavin-theobald.uk/HTML/Octagon.html#Dodecagram2"
+],
+[
+"2024-12-05",
+"Added",
+"dissection of",
+"{12/2} to {12/3}",
+"http://www.gavin-theobald.uk/HTML/Dodecagram.html#Dodecagram"
+],
+[
+"2024-12-05",
+"Added",
+"dissection of",
+"{Rϕ} to {12/3}",
+"http://www.gavin-theobald.uk/HTML/Rectangle.html#Dodecagram2"
+],
+[
+"2024-12-05",
+"Added",
+"dissection of",
+"{R2} to {12/3}",
+"http://www.gavin-theobald.uk/HTML/Domino.html#Dodecagram2"
+],
+[
+"2024-12-04",
+"Added",
+"dissection of",
+"{R√2} to {12/3}",
+"http://www.gavin-theobald.uk/HTML/RectangleR2.html#Dodecagram2"
+],
+[
+"2024-11-27",
+"Added",
+"dissection of",
+"{10} to {12/3}",
+"http://www.gavin-theobald.uk/HTML/Decagon.html#Dodecagram2"
+],
+[
+"2024-11-26",
+"Added",
+"dissection of",
+"{8/3} to {12/3}",
+"http://www.gavin-theobald.uk/HTML/Octagram2.html#Dodecagram2"
+],
+[
+"2024-11-25",
+"Added",
+"",
+"dodecagram {12/3}",
+"http://www.gavin-theobald.uk/HTML/Dodecagram2.html"
+],
+[
+"2024-11-25",
+"Added",
+"dissection of",
+"{7} to {12/3}",
+"http://www.gavin-theobald.uk/HTML/Heptagon.html#Dodecagram2"
+],
+[
+"2024-11-24",
+"Added",
+"dissection of",
+"{5} to {12/3}",
+"http://www.gavin-theobald.uk/HTML/Pentagon.html#Dodecagram2"
+],
+[
+"2024-11-23",
+"Added",
+"dissection of",
+"{3} to {12/3}",
+"http://www.gavin-theobald.uk/HTML/Triangle.html#Dodecagram2"
+],
+[
+"2024-11-23",
+"Improved",
+"dissection of",
+"{6} to {8/2}",
+"http://www.gavin-theobald.uk/HTML/Hexagon.html#Octagram1"
+],
+[
+"2024-11-22",
+"Improved",
+"dissection of",
+"{6} to {12/3}",
+"http://www.gavin-theobald.uk/HTML/Hexagon.html#Dodecagram2"
+],
+[
+"2024-11-21",
+"Added",
+"new",
+"method",
+"http://www.gavin-theobald.uk/HTML/Methods.html"
+],
+[
+"2024-11-20",
+"Added",
+"four way dissection of",
+"{3} to {4} to {6} to {8}",
+"http://www.gavin-theobald.uk/HTML/4Way.html#3-4-6-8"
+],
+[
+"2024-11-20",
+"Improved",
+"four way dissection of",
+"{3} to {4} to {8} to {6/2}",
+"http://www.gavin-theobald.uk/HTML/4Way.html#3-4-8-6/2"
+],
+[
+"2024-11-18",
+"Improved",
+"dissection of",
+"{4} to {84}",
+"http://www.gavin-theobald.uk/HTML/SquareEven.html#84-gon"
+],
+[
+"2024-11-16",
+"Improved",
+"dissection of",
+"{4} to {56}",
+"http://www.gavin-theobald.uk/HTML/SquareEven.html#56-gon"
+],
+[
+"2024-11-14",
+"Improved",
+"dissection of",
+"{4} to {48}",
+"http://www.gavin-theobald.uk/HTML/SquareEven.html#48-gon"
+],
+[
+"2024-11-13",
+"Improved",
+"dissection of",
+"{4} to {60}",
+"http://www.gavin-theobald.uk/HTML/SquareEven.html#60-gon"
+],
+[
+"2024-10-21",
+"Replaced",
+"dissection of",
+"{3} to {8/2}",
+"http://www.gavin-theobald.uk/HTML/Triangle.html#Octagram1"
+],
+[
+"2024-10-18",
+"Added",
+"",
+"{10} to n×{10}",
+"http://www.gavin-theobald.uk/HTML/Decagons.html"
+],
+[
+"2024-10-16",
+"Added",
+"dissection of",
+"{6} to 9×{3}",
+"http://www.gavin-theobald.uk/HTML/HexagonToTriangles.html#TrianglesX9"
+],
+[
+"2024-10-15",
+"Added",
+"",
+"{6} to n×{6}",
+"http://www.gavin-theobald.uk/HTML/Hexagons.html"
+],
+[
+"2024-09-16",
+"Replaced",
+"dissection of",
+"{6} to 2×{6}",
+"http://www.gavin-theobald.uk/HTML/Double.html#Hexagon"
+],
+[
+"2024-01-10",
+"Added",
+"",
+"{3} to n×{3}",
+"http://www.gavin-theobald.uk/HTML/Triangles.html"
+],
+[
+"2023-12-19",
+"Added",
+"dissection of",
+"{6} to {7/2}",
+"http://www.gavin-theobald.uk/HTML/Hexagon.html#Heptagram"
+],
+[
+"2023-12-13",
+"Improved",
+"dissection of",
+"{4} to {9/2}",
+"http://www.gavin-theobald.uk/HTML/SquareStar.html#Enneagram1"
+],
+[
+"2023-12-11",
+"Improved",
+"dissection of",
+"{10} to {8/2}",
+"http://www.gavin-theobald.uk/HTML/Decagon.html#Octagram1"
+],
+[
+"2023-12-04",
+"Improved",
+"dissection of",
+"{8/2} to {10/2}",
+"http://www.gavin-theobald.uk/HTML/Octagram1.html#Decagram"
+],
+[
+"2023-11-30",
+"Improved",
+"dissection of",
+"{6} to {8/2}",
+"http://www.gavin-theobald.uk/HTML/Hexagon.html#Octagram1"
+],
+[
+"2023-11-29",
+"Improved",
+"dissections of {8/2} to",
+"{7}",
+"http://www.gavin-theobald.uk/HTML/Octagram1.html#Heptagon"
+],
+[
+"2023-10-02",
+"Improved",
+"dissection of",
+"{R×} to {7/2}",
+"http://www.gavin-theobald.uk/HTML/RectangleOpt.html#Heptagram"
+],
+[
+"2023-09-29",
+"Added",
+"",
+"optimised rectangle",
+"http://www.gavin-theobald.uk/HTML/RectangleOpt.html"
+],
+[
+"2023-07-04",
+"Replaced",
+"dissection of",
+"{4} to {7/2}",
+"http://www.gavin-theobald.uk/HTML/SquareStar.html#Heptagram1"
+],
+[
+"2019-03-22",
+"Added",
+"dissections of",
+"{20} to 2×{20}",
+"http://www.gavin-theobald.uk/HTML/Double.html#Icosagon"
+],
+[
+"2019-03-19",
+"Improved",
+"dissection of",
+"{4} to {23}",
+"http://www.gavin-theobald.uk/HTML/SquareOdd.html#23-gon"
+],
+[
+"2019-03-18",
+"Improved",
+"dissection of",
+"{4} to {29}",
+"http://www.gavin-theobald.uk/HTML/SquareOdd.html#29-gon"
+],
+[
+"2019-03-15",
+"Added",
+"hole dissection of",
+"[4] to [13]",
+"http://www.gavin-theobald.uk/HTML/HoleSquare.html#Tridecagon"
+],
+[
+"2019-03-14",
+"Added",
+"hole dissections of",
+"[4] to [11]",
+"http://www.gavin-theobald.uk/HTML/HoleSquare.html#Hendecagon"
+],
+[
+"2019-03-09",
+"Improved",
+"dissection of",
+"{4} to {27}",
+"http://www.gavin-theobald.uk/HTML/SquareOdd.html#27-gon"
+],
+[
+"2019-03-09",
+"Added",
+"hole dissection of",
+"[4] to [10/2]",
+"http://www.gavin-theobald.uk/HTML/HoleSquare.html#Decagram1"
+],
+[
+"2019-03-08",
+"Improved",
+"dissection of",
+"{4} to {25}",
+"http://www.gavin-theobald.uk/HTML/SquareOdd.html#25-gon"
+],
+[
+"2019-03-06",
+"Added",
+"hole dissections of",
+"[4] to [7/3]",
+"http://www.gavin-theobald.uk/HTML/HoleSquare.html#Heptagram2"
+],
+[
+"2019-03-05",
+"Added",
+"hole dissections of",
+"[4] to [16]",
+"http://www.gavin-theobald.uk/HTML/HoleSquare.html#Hexadecagon"
+],
+[
+"2019-03-04",
+"Added",
+"hole dissection of",
+"[4] to [14]",
+"http://www.gavin-theobald.uk/HTML/HoleSquare.html#Tetradecagon"
+],
+[
+"2019-03-01",
+"Improved",
+"dissection of",
+"{8/2} to {8/3}",
+"http://www.gavin-theobald.uk/HTML/Octagram1.html#Octagram"
+],
+[
+"2019-02-22",
+"Added",
+"hole dissection of",
+"[4] to [9/3]",
+"http://www.gavin-theobald.uk/HTML/HoleSquare.html#Enneagram2"
+],
+[
+"2019-02-19",
+"Added",
+"hole dissections of",
+"[3] to [8/2]",
+"http://www.gavin-theobald.uk/HTML/HoleTriangle.html#Octagram1"
+],
+[
+"2019-02-18",
+"Improved",
+"dissection of",
+"{R2} to {8/2}",
+"http://www.gavin-theobald.uk/HTML/Domino.html#Octagram1"
+],
+[
+"2019-02-18",
+"Improved",
+"dissection of",
+"{4} to 2×{12/3}",
+"http://www.gavin-theobald.uk/HTML/SquareDouble.html#Dodecagram2"
+],
+[
+"2019-02-14",
+"Improved",
+"dissection of",
+"{4} to {12/3}",
+"http://www.gavin-theobald.uk/HTML/SquareStar.html#Dodecagram2"
+],
+[
+"2019-01-27",
+"Added",
+"hole dissection of",
+"[5/2] to [6/2] to [8/3]",
+"http://www.gavin-theobald.uk/HTML/HoleMulti.html#PentagramHexagramOctagram"
+],
+[
+"2019-01-09",
+"Added",
+"hole dissections of",
+"[4] to [10/4]",
+"http://www.gavin-theobald.uk/HTML/HoleSquare.html#Decagram3"
+],
+[
+"2019-01-08",
+"Added",
+"hole dissections of",
+"[4] to [G]",
+"http://www.gavin-theobald.uk/HTML/HoleSquare.html#GreekCross"
+],
+[
+"2019-01-07",
+"Added",
+"hole dissection of",
+"[4] to [6] to [8] to [10] to [12]",
+"http://www.gavin-theobald.uk/HTML/HoleMulti.html#SquareHexagonOctagonDecagonDodecagon"
+],
+[
+"2019-01-29",
+"Added",
+"a",
+"multiple hole",
+"http://www.gavin-theobald.uk/HTML/HoleMulti.html"
+],
+[
+"2019-01-09",
+"Added",
+"many more",
+"hole dissections",
+"http://www.gavin-theobald.uk/HTML/Hole.html"
+],
+[
+"2018-12-31",
+"Added",
+"more",
+"hole dissections",
+"http://www.gavin-theobald.uk/HTML/Hole.html"
+],
+[
+"2018-12-31",
+"Added",
+"",
+"hole dissections",
+"http://www.gavin-theobald.uk/HTML/Hole.html"
+],
+[
+"2018-11-30",
+"Modified",
+"dissection of",
+"{6} to {14}",
+"http://www.gavin-theobald.uk/HTML/Hexagon.html#Tetradecagon"
+],
+[
+"2018-11-29",
+"Added",
+"dissection of",
+"{6} to {9/2}",
+"http://www.gavin-theobald.uk/HTML/Hexagon.html#Enneagram1"
+],
+[
+"2018-11-02",
+"Improved",
+"dissection of",
+"{6} to {14}",
+"http://www.gavin-theobald.uk/HTML/Hexagon.html#Tetradecagon"
+],
+[
+"2018-10-24",
+"Improved",
+"dissections of",
+"{6} to {12/3}",
+"http://www.gavin-theobald.uk/HTML/Hexagon.html#Dodecagram2"
+],
+[
+"2018-10-19",
+"Added",
+"dissection of",
+"{6} to {12/3}",
+"http://www.gavin-theobald.uk/HTML/Hexagon.html#Dodecagram2"
+],
+[
+"2018-10-11",
+"Replaced",
+"dissection of",
+"{6} to {11}",
+"http://www.gavin-theobald.uk/HTML/Hexagon.html#Hendecagon"
+],
+[
+"2018-10-08",
+"Added",
+"dissection of",
+"{6} to {20}",
+"http://www.gavin-theobald.uk/HTML/Hexagon.html#Icosagon"
+],
+[
+"2018-10-05",
+"Added",
+"dissections of",
+"{3} to {20}",
+"http://www.gavin-theobald.uk/HTML/Triangle.html#Icosagon"
+],
+[
+"2018-10-03",
+"Added",
+"dissection of",
+"{6} to {16}",
+"http://www.gavin-theobald.uk/HTML/Hexagon.html#Hexadecagon"
+],
+[
+"2018-10-02",
+"Added",
+"dissections of",
+"{3} to {16}",
+"http://www.gavin-theobald.uk/HTML/Triangle.html#Hexadecagon"
+],
+[
+"2018-10-01",
+"Improved",
+"dissection of",
+"{5} to {14}",
+"http://www.gavin-theobald.uk/HTML/Pentagon.html#Tetradecagon"
+],
+[
+"2018-09-30",
+"Improved",
+"dissection of",
+"{3} to {14}",
+"http://www.gavin-theobald.uk/HTML/Triangle.html#Tetradecagon"
+],
+[
+"2018-09-20",
+"Added",
+"dissection of",
+"{6} to {14}",
+"http://www.gavin-theobald.uk/HTML/Hexagon.html#Tetradecagon"
+],
+[
+"2018-09-15",
+"Added",
+"",
+"hexagon series",
+"http://www.gavin-theobald.uk/HTML/HexagonSeries.html"
+],
+[
+"2018-08-23",
+"Added",
+"dissection of",
+"{9} to {18/2}",
+"http://www.gavin-theobald.uk/HTML/Enneagon.html#Octadecagram"
+],
+[
+"2018-08-19",
+"Added",
+"dissection of",
+"{9} to {R2}",
+"http://www.gavin-theobald.uk/HTML/Domino.html#Enneagon"
+],
+[
+"2018-08-17",
+"Added",
+"dissection of",
+"{9} to {R√2}",
+"http://www.gavin-theobald.uk/HTML/RectangleR2.html#Enneagon"
+],
+[
+"2018-08-03",
+"Added",
+"dissection of",
+"{4} to {100}",
+"http://www.gavin-theobald.uk/HTML/SquareEven.html#100-gon"
+],
+[
+"2018-07-29",
+"Added",
+"dissection of",
+"{4} to {90}",
+"http://www.gavin-theobald.uk/HTML/SquareEven.html#90-gon"
+],
+[
+"2018-07-28",
+"Added",
+"dissection of",
+"{4} to {80}",
+"http://www.gavin-theobald.uk/HTML/SquareEven.html#80-gon"
+],
+[
+"2018-07-27",
+"Added",
+"dissection of",
+"{4} to {70}",
+"http://www.gavin-theobald.uk/HTML/SquareEven.html#70-gon"
+],
+[
+"2018-03-30",
+"Improved",
+"dissection of",
+"{4} to {46}",
+"http://www.gavin-theobald.uk/HTML/SquareEven.html#46-gon"
+],
+[
+"2018-03-23",
+"Improved",
+"dissections of",
+"{4} to {50}",
+"http://www.gavin-theobald.uk/HTML/SquareEven.html#50-gon"
+],
+[
+"2018-03-22",
+"Improved",
+"dissections of",
+"{4} to {48}",
+"http://www.gavin-theobald.uk/HTML/SquareEven.html#48-gon"
+],
+[
+"2018-03-20",
+"Improved",
+"dissections of",
+"{4} to {52}",
+"http://www.gavin-theobald.uk/HTML/SquareEven.html#52-gon"
+],
+[
+"2018-03-19",
+"Improved",
+"dissections of",
+"{4} to {44}",
+"http://www.gavin-theobald.uk/HTML/SquareEven.html#44-gon"
+],
+[
+"2018-03-17",
+"Improved",
+"dissection of",
+"{4} to {42}",
+"http://www.gavin-theobald.uk/HTML/SquareEven.html#42-gon"
+],
+[
+"2018-03-15",
+"Replaced",
+"dissection of",
+"{4} to {36}",
+"http://www.gavin-theobald.uk/HTML/SquareEven.html#36-gon"
+],
+[
+"2018-03-14",
+"Improved",
+"dissection of",
+"{4} to {34}",
+"http://www.gavin-theobald.uk/HTML/SquareEven.html#34-gon"
+],
+[
+"2018-03-13",
+"Replaced",
+"dissection of",
+"{4} to {36}",
+"http://www.gavin-theobald.uk/HTML/SquareEven.html#36-gon"
+],
+[
+"2018-03-13",
+"Improved",
+"dissection of",
+"{4} to {40}",
+"http://www.gavin-theobald.uk/HTML/SquareEven.html#40-gon"
+],
+[
+"2018-03-10",
+"Improved",
+"dissections of",
+"{4} to {36}",
+"http://www.gavin-theobald.uk/HTML/SquareEven.html#36-gon"
+],
+[
+"2018-03-08",
+"Improved",
+"dissection of",
+"{4} to {32}",
+"http://www.gavin-theobald.uk/HTML/SquareEven.html#32-gon"
+],
+[
+"2018-03-07",
+"Improved",
+"dissection of",
+"{4} to {30}",
+"http://www.gavin-theobald.uk/HTML/SquareEven.html#30-gon"
+],
+[
+"2018-03-02",
+"Improved",
+"dissections of",
+"{4} to {18}",
+"http://www.gavin-theobald.uk/HTML/SquareEven.html#Octadecagon"
+],
+[
+"2018-02-03",
+"Replaced",
+"dissections of {4} to {18} and",
+"{4} to {20}",
+"http://www.gavin-theobald.uk/HTML/SquareEven.html#Icosagon"
+],
+[
+"2018-01-27",
+"Added",
+"dissections of",
+"silver rectangle",
+"http://www.gavin-theobald.uk/HTML/RectangleR2.html"
+],
+[
+"2018-01-18",
+"Added",
+"dissection of",
+"{4} to {29}",
+"http://www.gavin-theobald.uk/HTML/SquareOdd.html#29-gon"
+],
+[
+"2018-01-15",
+"Added",
+"dissection of",
+"{4} to {27}",
+"http://www.gavin-theobald.uk/HTML/SquareOdd.html#27-gon"
+],
+[
+"2018-01-12",
+"Improved",
+"dissections of",
+"{4} to {14}",
+"http://www.gavin-theobald.uk/HTML/SquareEven.html#Tetradecagon"
+],
+[
+"2018-01-11",
+"Replaced",
+"dissections of {4} to {20},",
+"{4} to {22}",
+"http://www.gavin-theobald.uk/HTML/SquareEven.html#22-gon"
+],
+[
+"2018-01-09",
+"Added",
+"dissections of",
+"{4} to {23}",
+"http://www.gavin-theobald.uk/HTML/SquareOdd.html#23-gon"
+],
+[
+"2018-01-04",
+"Improved",
+"dissection of",
+"{4} to {21}",
+"http://www.gavin-theobald.uk/HTML/SquareOdd.html#21-gon"
+],
+[
+"2017-05-11",
+"Added",
+"another dissection of",
+"{4} to augmented square",
+"http://www.gavin-theobald.uk/HTML/SquareOther.html#AugmentedSquare"
+],
+[
+"2017-05-09",
+"Added",
+"more dissections of",
+"{4} to truncated and augmented squares",
+"http://www.gavin-theobald.uk/HTML/SquareOther.html#TruncatedSquare"
+],
+[
+"2017-04-28",
+"Added",
+"dissections of",
+"{4} to truncated and augmented squares",
+"http://www.gavin-theobald.uk/HTML/SquareOther.html#TruncatedSquare"
+]
+]
+}

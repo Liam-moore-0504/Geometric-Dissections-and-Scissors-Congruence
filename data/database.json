@@ -1,0 +1,571 @@
+{
+ "fetched": "2026-12-26",
+ "theobald": {
+  "3-4": {
+   "noflip": 4,
+   "flip": 4,
+   "url": "http://www.gavin-theobald.uk/HTML/Triangle.html#Square"
+  },
+  "3-5": {
+   "noflip": 6,
+   "flip": 6,
+   "url": "http://www.gavin-theobald.uk/HTML/Triangle.html#Pentagon"
+  },
+  "3-6": {
+   "noflip": 5,
+   "flip": 5,
+   "url": "http://www.gavin-theobald.uk/HTML/Triangle.html#Hexagon"
+  },
+  "3-7": {
+   "noflip": 8,
+   "flip": 8,
+   "url": "http://www.gavin-theobald.uk/HTML/Triangle.html#Heptagon"
+  },
+  "3-8": {
+   "noflip": 7,
+   "flip": 7,
+   "url": "http://www.gavin-theobald.uk/HTML/Triangle.html#Octagon"
+  },
+  "3-9": {
+   "noflip": 8,
+   "flip": 8,
+   "url": "http://www.gavin-theobald.uk/HTML/Triangle.html#Enneagon"
+  },
+  "3-10": {
+   "noflip": 7,
+   "flip": 7,
+   "url": "http://www.gavin-theobald.uk/HTML/Triangle.html#Decagon"
+  },
+  "3-11": {
+   "noflip": 11,
+   "flip": 11,
+   "url": "http://www.gavin-theobald.uk/HTML/Triangle.html#Hendecagon"
+  },
+  "3-12": {
+   "noflip": 8,
+   "flip": 8,
+   "url": "http://www.gavin-theobald.uk/HTML/Triangle.html#Dodecagon"
+  },
+  "3-13": {
+   "noflip": 12,
+   "flip": 12,
+   "url": "http://www.gavin-theobald.uk/HTML/Triangle.html#Tridecagon"
+  },
+  "3-14": {
+   "noflip": 11,
+   "flip": 11,
+   "url": "http://www.gavin-theobald.uk/HTML/Triangle.html#Tetradecagon"
+  },
+  "3-16": {
+   "noflip": 12,
+   "flip": 12,
+   "url": "http://www.gavin-theobald.uk/HTML/Triangle.html#Hexadecagon"
+  },
+  "3-18": {
+   "noflip": 13,
+   "flip": 12,
+   "url": "http://www.gavin-theobald.uk/HTML/Triangle.html#Octadecagon"
+  },
+  "3-20": {
+   "noflip": 13,
+   "flip": 13,
+   "url": "http://www.gavin-theobald.uk/HTML/Triangle.html#Icosagon"
+  },
+  "4-5": {
+   "noflip": 6,
+   "flip": 6,
+   "url": "http://www.gavin-theobald.uk/HTML/Pentagon.html#Square"
+  },
+  "5-6": {
+   "noflip": 7,
+   "flip": 7,
+   "url": "http://www.gavin-theobald.uk/HTML/Pentagon.html#Hexagon"
+  },
+  "5-7": {
+   "noflip": 9,
+   "flip": 9,
+   "url": "http://www.gavin-theobald.uk/HTML/Pentagon.html#Heptagon"
+  },
+  "5-8": {
+   "noflip": 9,
+   "flip": 8,
+   "url": "http://www.gavin-theobald.uk/HTML/Pentagon.html#Octagon"
+  },
+  "5-9": {
+   "noflip": 10,
+   "flip": 10,
+   "url": "http://www.gavin-theobald.uk/HTML/Pentagon.html#Enneagon"
+  },
+  "5-10": {
+   "noflip": 9,
+   "flip": 9,
+   "url": "http://www.gavin-theobald.uk/HTML/Pentagon.html#Decagon"
+  },
+  "5-11": {
+   "noflip": 12,
+   "flip": 12,
+   "url": "http://www.gavin-theobald.uk/HTML/Pentagon.html#Hendecagon"
+  },
+  "5-12": {
+   "noflip": 10,
+   "flip": 10,
+   "url": "http://www.gavin-theobald.uk/HTML/Pentagon.html#Dodecagon"
+  },
+  "5-13": {
+   "noflip": 14,
+   "flip": 14,
+   "url": "http://www.gavin-theobald.uk/HTML/Pentagon.html#Tridecagon"
+  },
+  "5-14": {
+   "noflip": 12,
+   "flip": 12,
+   "url": "http://www.gavin-theobald.uk/HTML/Pentagon.html#Tetradecagon"
+  },
+  "5-15": {
+   "noflip": 14,
+   "flip": 14,
+   "url": "http://www.gavin-theobald.uk/HTML/Pentagon.html#Pentadecagon"
+  },
+  "5-16": {
+   "noflip": 13,
+   "flip": 13,
+   "url": "http://www.gavin-theobald.uk/HTML/Pentagon.html#Hexadecagon"
+  },
+  "5-18": {
+   "noflip": 13,
+   "flip": 13,
+   "url": "http://www.gavin-theobald.uk/HTML/Pentagon.html#Octadecagon"
+  },
+  "5-20": {
+   "noflip": 14,
+   "flip": 14,
+   "url": "http://www.gavin-theobald.uk/HTML/Pentagon.html#Icosagon"
+  },
+  "4-6": {
+   "noflip": 5,
+   "flip": 5,
+   "url": "http://www.gavin-theobald.uk/HTML/Hexagon.html#Square"
+  },
+  "6-7": {
+   "noflip": 8,
+   "flip": 8,
+   "url": "http://www.gavin-theobald.uk/HTML/Hexagon.html#Heptagon"
+  },
+  "6-8": {
+   "noflip": 8,
+   "flip": 7,
+   "url": "http://www.gavin-theobald.uk/HTML/Hexagon.html#Octagon"
+  },
+  "6-9": {
+   "noflip": 11,
+   "flip": 10,
+   "url": "http://www.gavin-theobald.uk/HTML/Hexagon.html#Enneagon"
+  },
+  "6-10": {
+   "noflip": 9,
+   "flip": 8,
+   "url": "http://www.gavin-theobald.uk/HTML/Hexagon.html#Decagon"
+  },
+  "6-11": {
+   "noflip": 12,
+   "flip": 11,
+   "url": "http://www.gavin-theobald.uk/HTML/Hexagon.html#Hendecagon"
+  },
+  "6-12": {
+   "noflip": 6,
+   "flip": 6,
+   "url": "http://www.gavin-theobald.uk/HTML/Hexagon.html#Dodecagon"
+  },
+  "6-14": {
+   "noflip": 11,
+   "flip": 10,
+   "url": "http://www.gavin-theobald.uk/HTML/Hexagon.html#Tetradecagon"
+  },
+  "6-16": {
+   "noflip": 12,
+   "flip": 12,
+   "url": "http://www.gavin-theobald.uk/HTML/Hexagon.html#Hexadecagon"
+  },
+  "6-18": {
+   "noflip": 12,
+   "flip": 12,
+   "url": "http://www.gavin-theobald.uk/HTML/Hexagon.html#Octadecagon"
+  },
+  "6-20": {
+   "noflip": 13,
+   "flip": 13,
+   "url": "http://www.gavin-theobald.uk/HTML/Hexagon.html#Icosagon"
+  },
+  "4-7": {
+   "noflip": 7,
+   "flip": 7,
+   "url": "http://www.gavin-theobald.uk/HTML/Heptagon.html#Square"
+  },
+  "7-8": {
+   "noflip": 11,
+   "flip": 10,
+   "url": "http://www.gavin-theobald.uk/HTML/Heptagon.html#Octagon"
+  },
+  "7-9": {
+   "noflip": 13,
+   "flip": 13,
+   "url": "http://www.gavin-theobald.uk/HTML/Heptagon.html#Enneagon"
+  },
+  "7-10": {
+   "noflip": 11,
+   "flip": 11,
+   "url": "http://www.gavin-theobald.uk/HTML/Heptagon.html#Decagon"
+  },
+  "7-11": {
+   "noflip": 15,
+   "flip": 15,
+   "url": "http://www.gavin-theobald.uk/HTML/Heptagon.html#Hendecagon"
+  },
+  "7-12": {
+   "noflip": 11,
+   "flip": 11,
+   "url": "http://www.gavin-theobald.uk/HTML/Heptagon.html#Dodecagon"
+  },
+  "7-14": {
+   "noflip": 13,
+   "flip": 13,
+   "url": "http://www.gavin-theobald.uk/HTML/Heptagon.html#Tetradecagon"
+  },
+  "4-8": {
+   "noflip": 5,
+   "flip": 5,
+   "url": "http://www.gavin-theobald.uk/HTML/Octagon.html#Square"
+  },
+  "8-9": {
+   "noflip": 12,
+   "flip": 12,
+   "url": "http://www.gavin-theobald.uk/HTML/Octagon.html#Enneagon"
+  },
+  "8-10": {
+   "noflip": 10,
+   "flip": 10,
+   "url": "http://www.gavin-theobald.uk/HTML/Octagon.html#Decagon"
+  },
+  "8-11": {
+   "noflip": 16,
+   "flip": 15,
+   "url": "http://www.gavin-theobald.uk/HTML/Octagon.html#Hendecagon"
+  },
+  "8-12": {
+   "noflip": 10,
+   "flip": 10,
+   "url": "http://www.gavin-theobald.uk/HTML/Octagon.html#Dodecagon"
+  },
+  "8-16": {
+   "noflip": 14,
+   "flip": 14,
+   "url": "http://www.gavin-theobald.uk/HTML/Octagon.html#Hexadecagon"
+  },
+  "4-9": {
+   "noflip": 9,
+   "flip": 9,
+   "url": "http://www.gavin-theobald.uk/HTML/Enneagon.html#Square"
+  },
+  "9-10": {
+   "noflip": 13,
+   "flip": 13,
+   "url": "http://www.gavin-theobald.uk/HTML/Enneagon.html#Decagon"
+  },
+  "9-12": {
+   "noflip": 13,
+   "flip": 13,
+   "url": "http://www.gavin-theobald.uk/HTML/Enneagon.html#Dodecagon"
+  },
+  "9-18": {
+   "noflip": 19,
+   "flip": 19,
+   "url": "http://www.gavin-theobald.uk/HTML/Enneagon.html#Octadecagon"
+  },
+  "4-10": {
+   "noflip": 7,
+   "flip": 7,
+   "url": "http://www.gavin-theobald.uk/HTML/Decagon.html#Square"
+  },
+  "10-12": {
+   "noflip": 12,
+   "flip": 11,
+   "url": "http://www.gavin-theobald.uk/HTML/Decagon.html#Dodecagon"
+  },
+  "10-20": {
+   "noflip": 21,
+   "flip": 21,
+   "url": "http://www.gavin-theobald.uk/HTML/Decagon.html#Icosagon"
+  },
+  "4-11": {
+   "noflip": 10,
+   "flip": 10,
+   "url": "http://www.gavin-theobald.uk/HTML/Hendecagon.html#Square"
+  },
+  "4-12": {
+   "noflip": 6,
+   "flip": 6,
+   "url": "http://www.gavin-theobald.uk/HTML/Dodecagon.html#Square"
+  },
+  "3-rect": {
+   "noflip": 3,
+   "flip": 2,
+   "url": "http://www.gavin-theobald.uk/HTML/RectangleOpt.html#Triangle"
+  },
+  "4-rect": {
+   "noflip": 1,
+   "flip": 1,
+   "url": "http://www.gavin-theobald.uk/HTML/RectangleOpt.html"
+  },
+  "5-rect": {
+   "noflip": 4,
+   "flip": 4,
+   "url": "http://www.gavin-theobald.uk/HTML/RectangleOpt.html#Pentagon"
+  },
+  "6-rect": {
+   "noflip": 3,
+   "flip": 3,
+   "url": "http://www.gavin-theobald.uk/HTML/RectangleOpt.html#Hexagon"
+  },
+  "7-rect": {
+   "noflip": 5,
+   "flip": 5,
+   "url": "http://www.gavin-theobald.uk/HTML/RectangleOpt.html#Heptagon"
+  },
+  "8-rect": {
+   "noflip": 4,
+   "flip": 4,
+   "url": "http://www.gavin-theobald.uk/HTML/RectangleOpt.html#Octagon"
+  },
+  "9-rect": {
+   "noflip": 7,
+   "flip": 7,
+   "url": "http://www.gavin-theobald.uk/HTML/RectangleOpt.html#Enneagon"
+  },
+  "10-rect": {
+   "noflip": 4,
+   "flip": 4,
+   "url": "http://www.gavin-theobald.uk/HTML/RectangleOpt.html#Decagon"
+  },
+  "11-rect": {
+   "noflip": 9,
+   "flip": 9,
+   "url": "http://www.gavin-theobald.uk/HTML/RectangleOpt.html#Hendecagon"
+  },
+  "12-rect": {
+   "noflip": 5,
+   "flip": 5,
+   "url": "http://www.gavin-theobald.uk/HTML/RectangleOpt.html#Dodecagon"
+  },
+  "13-rect": {
+   "noflip": 10,
+   "flip": 10,
+   "url": "http://www.gavin-theobald.uk/HTML/RectangleOpt.html#Tridecagon"
+  },
+  "14-rect": {
+   "noflip": 7,
+   "flip": 7,
+   "url": "http://www.gavin-theobald.uk/HTML/RectangleOpt.html#Tetradecagon"
+  },
+  "15-rect": {
+   "noflip": 10,
+   "flip": 10,
+   "url": "http://www.gavin-theobald.uk/HTML/RectangleOpt.html#Pentadecagon"
+  },
+  "16-rect": {
+   "noflip": 9,
+   "flip": 9,
+   "url": "http://www.gavin-theobald.uk/HTML/RectangleOpt.html#Hexadecagon"
+  },
+  "18-rect": {
+   "noflip": 9,
+   "flip": 9,
+   "url": "http://www.gavin-theobald.uk/HTML/RectangleOpt.html#Octadecagon"
+  },
+  "4-13": {
+   "noflip": 11,
+   "flip": 11,
+   "url": "http://www.gavin-theobald.uk/HTML/SquareOdd.html#Tridecagon"
+  },
+  "4-14": {
+   "noflip": 9,
+   "flip": 9,
+   "url": "http://www.gavin-theobald.uk/HTML/SquareEven.html#Tetradecagon"
+  },
+  "4-15": {
+   "noflip": 11,
+   "flip": 11,
+   "url": "http://www.gavin-theobald.uk/HTML/SquareOdd.html#Pentadecagon"
+  },
+  "4-16": {
+   "noflip": 10,
+   "flip": 10,
+   "url": "http://www.gavin-theobald.uk/HTML/SquareEven.html#Hexadecagon"
+  },
+  "4-17": {
+   "noflip": 12,
+   "flip": 12,
+   "url": "http://www.gavin-theobald.uk/HTML/SquareOdd.html#Heptadecagon"
+  },
+  "4-18": {
+   "noflip": 10,
+   "flip": 10,
+   "url": "http://www.gavin-theobald.uk/HTML/SquareEven.html#Octadecagon"
+  },
+  "4-19": {
+   "noflip": 13,
+   "flip": 13,
+   "url": "http://www.gavin-theobald.uk/HTML/SquareOdd.html#Enneadecagon"
+  },
+  "4-20": {
+   "noflip": 11,
+   "flip": 11,
+   "url": "http://www.gavin-theobald.uk/HTML/SquareEven.html#Icosagon"
+  }
+ },
+ "mathworld": {
+  "3-4": {
+   "flip": 4,
+   "noflip": 4
+  },
+  "3-5": {
+   "flip": 6,
+   "noflip": 6
+  },
+  "4-5": {
+   "flip": 6,
+   "noflip": 6
+  },
+  "3-6": {
+   "flip": 5,
+   "noflip": 5
+  },
+  "4-6": {
+   "flip": 5,
+   "noflip": 5
+  },
+  "5-6": {
+   "flip": 7,
+   "noflip": 7
+  },
+  "3-7": {
+   "flip": 8,
+   "noflip": 8
+  },
+  "4-7": {
+   "flip": 7,
+   "noflip": 7
+  },
+  "5-7": {
+   "flip": 9,
+   "noflip": 9
+  },
+  "6-7": {
+   "flip": 8,
+   "noflip": 8
+  },
+  "3-8": {
+   "flip": 7,
+   "noflip": 7
+  },
+  "4-8": {
+   "flip": 5,
+   "noflip": 5
+  },
+  "5-8": {
+   "flip": 8,
+   "noflip": 9
+  },
+  "6-8": {
+   "flip": 8,
+   "noflip": 8
+  },
+  "7-8": {
+   "flip": 10,
+   "noflip": 11
+  },
+  "3-9": {
+   "flip": 8,
+   "noflip": 8
+  },
+  "4-9": {
+   "flip": 9,
+   "noflip": 9
+  },
+  "5-9": {
+   "flip": 10,
+   "noflip": 10
+  },
+  "6-9": {
+   "flip": 10,
+   "noflip": 11
+  },
+  "7-9": {
+   "flip": 13,
+   "noflip": 13
+  },
+  "8-9": {
+   "flip": 12,
+   "noflip": 12
+  },
+  "3-10": {
+   "flip": 7,
+   "noflip": 7
+  },
+  "4-10": {
+   "flip": 7,
+   "noflip": 7
+  },
+  "5-10": {
+   "flip": 9,
+   "noflip": 9
+  },
+  "6-10": {
+   "flip": 8,
+   "noflip": 9
+  },
+  "7-10": {
+   "flip": 11,
+   "noflip": 11
+  },
+  "8-10": {
+   "flip": 10,
+   "noflip": 10
+  },
+  "9-10": {
+   "flip": 13,
+   "noflip": 13
+  },
+  "3-12": {
+   "flip": 8,
+   "noflip": 8
+  },
+  "4-12": {
+   "flip": 6,
+   "noflip": 6
+  },
+  "5-12": {
+   "flip": 10,
+   "noflip": 10
+  },
+  "6-12": {
+   "flip": 6,
+   "noflip": 6
+  },
+  "7-12": {
+   "flip": 11,
+   "noflip": 11
+  },
+  "8-12": {
+   "flip": 10,
+   "noflip": 10
+  },
+  "9-12": {
+   "flip": 13,
+   "noflip": 14
+  },
+  "10-12": {
+   "flip": 11,
+   "noflip": 12
+  }
+ }
+}
