@@ -1,7 +1,7 @@
 {
-"fetched": "2026-12-26",
-"stated": 786,
-"updated": "25 December 2026",
+"fetched": "2026-12-28",
+"stated": 788,
+"updated": "28 December 2026",
 "groups": [
 {
 "title": "Polygon/Polygram Dissections: {p}–{q}",
@@ -3968,7 +3968,7 @@
 "url": "http://www.gavin-theobald.uk/HTML/Triangles.html#TrianglesX7",
 "date": [
 "2026-12-25",
-"corrected"
+"modified"
 ]
 },
 {
@@ -4000,8 +4000,12 @@
 "3",
 "11×3"
 ],
-"k": 18,
-"url": "http://www.gavin-theobald.uk/HTML/Triangles.html#TrianglesX11"
+"k": 17,
+"url": "http://www.gavin-theobald.uk/HTML/Triangles.html#TrianglesX11",
+"date": [
+"2026-12-28",
+"improved"
+]
 },
 {
 "s": [
@@ -4018,6 +4022,26 @@
 ],
 "k": 19,
 "url": "http://www.gavin-theobald.uk/HTML/Triangles.html#TrianglesX13"
+},
+{
+"s": [
+"3",
+"14×3"
+],
+"k": 20,
+"url": "http://www.gavin-theobald.uk/HTML/Triangles.html#TrianglesX14",
+"date": [
+"2026-12-26",
+"added"
+]
+},
+{
+"s": [
+"3",
+"15×3"
+],
+"k": 22,
+"url": "http://www.gavin-theobald.uk/HTML/Triangles.html#TrianglesX15"
 },
 {
 "s": [
@@ -6027,8 +6051,22 @@
 ],
 "recent": [
 [
+"2026-12-28",
+"Improved",
+"dissection of",
+"{3} to 11×{3}",
+"http://www.gavin-theobald.uk/HTML/Triangles.html#TrianglesX11"
+],
+[
+"2026-12-26",
+"Added",
+"dissection of",
+"{3} to 14×{3}",
+"http://www.gavin-theobald.uk/HTML/Triangles.html#TrianglesX14"
+],
+[
 "2026-12-25",
-"Corrected",
+"Modified",
 "dissection of",
 "{3} to 7×{3}",
 "http://www.gavin-theobald.uk/HTML/Triangles.html#TrianglesX7"
