@@ -64,6 +64,12 @@ The chart can leave manuscripts out.
     python3 tools/build.py                # refine, verify, write site/
     python3 -m unittest discover tests
 
+## Participate
+
+Each page of the viewer has a Participate section that says what would improve that entry, and opens a
+[GitHub issue](https://github.com/Liam-moore-0504/Geometric-Dissections-and-Scissors-Congruence/issues) with the pair filled in.
+New cuts and bounds need a paper or preprint to cite.
+
 ## Adding a result
 
 - **Bound, reference or open problem:** edit `tools/sources.py`. The build rejects uncited problems.

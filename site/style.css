@@ -145,6 +145,11 @@ i.v { color: inherit; }
 #stage .lk circle, #stage .lk polygon { fill: oklch(.6 .21 var(--h)); }
 #stage.linked .piece { opacity: .4; }
 
+/* ===== Participate ===== */
+#participate dt { font-style: italic; margin-top: 12px; }
+#participate dd { margin: 0; }
+.near { display: flex; flex-wrap: wrap; gap: 4px 24px; list-style: none; padding: 0; margin: 4px 0; }
+
 /* ===== Tables under the viewer ===== */
 table { border-collapse: collapse; font-variant-numeric: tabular-nums; }
 .scroll { overflow-x: auto; }

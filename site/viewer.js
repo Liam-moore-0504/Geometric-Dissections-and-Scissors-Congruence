@@ -239,6 +239,25 @@ function math() {
   $('math').innerHTML = h;
   if (d) $('tex').onclick = async e => { const b = e.target; try { await navigator.clipboard.writeText(latex()); b.textContent = 'Copied'; } catch { const x = document.createElement('textarea'); x.value = latex(); x.rows = 12; x.style.width = '100%'; b.parentNode.after(x); x.select(); b.textContent = 'Select and copy below'; } };
 }
+/* what would improve the page being shown, worked out from its own bounds */
+const ISSUES = 'https://github.com/Liam-moore-0504/Geometric-Dissections-and-Scissors-Congruence/issues/new';
+const pieces = k => k+(k === 1 ? ' piece' : ' pieces');
+function participate() {
+  const u = cell.up[rule], l = cell.low[rule], from = shape(d ? d.n : n), to = shape(d ? d.t : t), pair = `${cap(from)} to ${to}`, kind = A.rules.find(r => r.id === rule).name;
+  const link = (text, topic, ask) => a_(ISSUES+'?title='+encodeURIComponent(`${pair}: ${topic}`)+'&body='+encodeURIComponent(`Page: ${location.origin+location.pathname}#${[n, t, rule, ...(d ? [d.id] : [])].join('/')}\nType of dissection: ${kind}\nBounds shown: ${boundText(cell, rule, true)}\n\n${ask}\n`), text);
+  const cuts = 'Link to the paper or preprint, and figure number:\nNumber of pieces, and how many are turned over:\nCorners of each piece in both shapes, if you have them:\nWho found it:', proof = 'Link to the paper or preprint, and theorem number:\nWhat it proves, and for which kinds of pieces:';
+  const L = [], add = (h, text, a) => L.push(`<dt>${h}</dt><dd>${text} ${a}</dd>`);
+  if (u == null) add('Find a dissection', 'None is recorded for this pair, so any number of pieces would be a first entry.', link('Send a dissection', 'first dissection', cuts));
+  else if (u > l) add('Use fewer pieces', `The record is ${u}. A dissection with ${u-1 > l ? u-1+' or fewer' : pieces(l)} would beat it.`, link('Send a dissection', 'fewer pieces', cuts));
+  else if (u > 1) add('Find another way', `${pieces(u)} is the best possible${onlyMs(cell, rule, true) ? ' if the manuscript cited below is right' : ''}. A different dissection with ${u} can be shown beside ${d ? 'this one' : 'the record'}.`, link('Send a dissection', 'another dissection', cuts));
+  if (u == null || u > l) add('Raise the lower bound', `It is ${l}. A proof that ${pieces(l)} cannot work would raise it${u === l+1 ? ' and settle this pair' : ''}.`, link('Send a proof', 'better lower bound', proof));
+  if (onlyMs(cell, rule, true)) { const keys = [...new Map(cell.lower.filter(b => b.status === 'manuscript' && b.value === l && ruleOk(b.rule, rule)).flatMap(b => b.cites).map(c => [c.join(), c])).values()]; add('Check a proof', `The lower bound marked † has not been refereed. Read it and say what you find, right or wrong: ${keys.map(c => ref(...c)).join('; ')}.`, link('Report on the proof', 'check of the lower bound', 'Paper and theorem checked:\nWhat I found:')); }
+  add('Correct this page', 'Wrong count, missing credit, broken link or older source.', link('Report a mistake', 'correction', 'What is wrong:\nSource for the correction:'));
+  const near = Object.values(A.cells).filter(c => c !== cell && c.up[rule] != null && c.up[rule]-c.low[rule] === 1);
+  $('participate').innerHTML = `<h2 id="part-h">Participate</h2><p>Ways to improve the entry for ${esc(from)} to ${esc(to)} (${esc(kind[0].toLowerCase()+kind.slice(1))}):</p><dl>${L.join('')}</dl>
+  <p class="note">Each link opens a public GitHub issue with this pair filled in; a GitHub account is needed. New cuts and bounds are added only with a paper or preprint to cite, and the finder is credited.</p>
+  ${near.length ? `<h3>Pairs one piece away from being settled</h3><ul class="near">${near.map(c => `<li><a href="#${c.n}/${c.t}/${rule}">${cap(shape(c.n))} to ${shape(c.t)}</a> (${boundText(c, rule, true)})</li>`).join('')}</ul>` : ''}`;
+}
 function show(id) {
   stop(); cell = cellOf(n, t);
   if (!cell) { t = 'rect'; cell = cellOf(n, t); }
@@ -258,7 +277,7 @@ function show(id) {
   const th = theoUrl(cell, rule); if (th) $('cite').innerHTML += d ? `<br>${a_(th, 'Theobald’s database entry for this pair')}` : `<br><a class="button" href="${esc(th)}" target="_blank" rel="noopener">See the cuts on Theobald’s site</a>`;
   for (const i of ['stage', 'controls', 'readout']) $(i).style.display = d ? '' : 'none';
   if (d) { setup(); draw(); }
-  math(); const hash = '#'+[n, t, rule, ...(d ? [d.id] : [])].join('/'); if (location.hash !== hash) history.replaceState(null, '', hash);
+  math(); participate(); const hash = '#'+[n, t, rule, ...(d ? [d.id] : [])].join('/'); if (location.hash !== hash) history.replaceState(null, '', hash);
 }
 $('n').onchange = e => { n = +e.target.value; if (t === n || !cellOf(n, t)) t = 'rect'; show(); };
 $('t').onchange = e => { t = +e.target.value || e.target.value; show(); };
