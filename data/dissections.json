@@ -59,33 +59,53 @@
    "status": "preprint"
   },
   "M": {
-   "text": "L. Moore, Two-piece dissection of regular polygons, 2026",
-   "url": null,
+   "text": "L. Moore, Two-piece dissection of regular polygons, December 2026, posted on the author’s website",
+   "url": "https://drive.google.com/file/d/1BvxbUpEo0GdmPZy6TmKCkNA29bq0015A/view",
    "status": "manuscript"
   },
   "MT": {
-   "text": "L. Moore, An equilateral triangle needs three pieces to become a rectangle without turning pieces over, 2026",
-   "url": null,
+   "text": "L. Moore, An equilateral triangle needs three pieces to become a rectangle without turning pieces over, December 2026, posted on the author’s website",
+   "url": "https://drive.google.com/file/d/1GH30i0hjN42NyHokC-t6siL7e1eH53eb/view",
    "status": "manuscript"
   },
   "P1": {
-   "text": "L. Moore, Angle balance and lower bounds for polygon dissections, 2026",
-   "url": null,
+   "text": "L. Moore, Angle balance and lower bounds for polygon dissections, December 2026, posted on the author’s website",
+   "url": "https://drive.google.com/file/d/1uDVJ-_5OWibCe2Djqtwl19w9w0tySBWr/view",
    "status": "manuscript"
   },
   "P2": {
-   "text": "L. Moore, Three-piece dissections of regular polygons into rectangles, 2026",
-   "url": null,
+   "text": "L. Moore, Three-piece dissections of regular polygons into rectangles, December 2026, posted on the author’s website",
+   "url": "https://drive.google.com/file/d/1QA2MnHbghHQGxeo5dTNy6m_FYy3lGaD1/view",
    "status": "manuscript"
   },
   "P3": {
-   "text": "L. Moore, Three-piece dissections between regular polygons, 2026",
-   "url": null,
+   "text": "L. Moore, Three-piece dissections between regular polygons, December 2026, posted on the author’s website",
+   "url": "https://drive.google.com/file/d/1Ru3ZS7cYgh3RmB5kpLiNw-n-xJwE_eWr/view",
    "status": "manuscript"
   },
   "IO": {
-   "text": "L. Moore, Regular polygons with an even number of sides have no two-piece inside-out dissection, 2026",
-   "url": null,
+   "text": "L. Moore, Regular polygons with an even number of sides have no two-piece inside-out dissection, December 2026, posted on the author’s website",
+   "url": "https://drive.google.com/file/d/1d5aMCuOWzogInz3eBFRk1AOmIkZd0qBP/view",
+   "status": "manuscript"
+  },
+  "SQ": {
+   "text": "L. Moore, Regular n-gons can be squared with n/4 + o(n) pieces, 2026, hexagon:2612.10630",
+   "url": "https://hexagonmath.org/2612.10630v2",
+   "status": "preprint"
+  },
+  "Pejo": {
+   "text": "B. Pejó, A linear lower bound for dissections of regular polygons into rectangles with curved cuts, 2026, hexagon:2612.03825",
+   "url": "https://hexagonmath.org/2612.03825v1",
+   "status": "preprint"
+  },
+  "Kiyo": {
+   "text": "K. Kiyoshiro, On three-piece dissections of triangles into rectangles, 2026, hexagon:2612.00335",
+   "url": "https://hexagonmath.org/2612.00335v1",
+   "status": "preprint"
+  },
+  "Kani": {
+   "text": "kanicoro0, A four-piece lower bound for dissections between noncongruent regular polygons, version 1.1.0, 2026, with a Lean 4 formalization",
+   "url": "https://github.com/kanicoro0/regular-polygon-dissection",
    "status": "manuscript"
   },
   "GDD": {
@@ -1809,7 +1829,7 @@
        "Theorem B"
       ]
      ],
-     "text": "Angle balance excludes three pieces."
+     "text": "A regular 9-gon has no three-piece dissection into a rectangle of any proportions."
     },
     {
      "value": 3,
@@ -2443,7 +2463,7 @@
        "Theorem A"
       ]
      ],
-     "text": "Angle balance excludes three pieces."
+     "text": "A regular decagon has no three-piece dissection into a rectangle of any proportions."
     },
     {
      "value": 3,
@@ -13699,7 +13719,7 @@
      "rule": "noflip",
      "ref": "MT",
      "at": "proof of Theorem 1.1",
-     "url": null,
+     "url": "https://drive.google.com/file/d/1GH30i0hjN42NyHokC-t6siL7e1eH53eb/view",
      "id": "3-rect-n"
     }
    ],
@@ -14302,7 +14322,7 @@
        "Theorem B"
       ]
      ],
-     "text": "Angle balance excludes three pieces."
+     "text": "A regular 9-gon has no three-piece dissection into a rectangle of any proportions."
     }
    ],
    "up": {
@@ -14411,7 +14431,7 @@
        "Theorem A"
       ]
      ],
-     "text": "Angle balance excludes three pieces."
+     "text": "A regular decagon has no three-piece dissection into a rectangle of any proportions. Theobald’s dissection has four pieces, so the least number is exactly 4 for simple polygonal pieces."
     }
    ],
    "up": {
@@ -16522,7 +16542,7 @@
   "3-rect-n": {
    "t": "rect",
    "title": "Without turning over",
-   "credit": "Coordinates stated in L. Moore’s manuscript",
+   "credit": "The manuscript credits K. Kiyoshiro (hexagon:2612.00335); coordinates as stated by L. Moore",
    "cite": [
     [
      "MT",
@@ -41645,7 +41665,7 @@
      "Remark 17(1)"
     ]
    ],
-   "progress": "Angle arguments alone cannot rule out three pieces for n = 5, 7 or 8.",
+   "progress": "Angle balance cannot rule out three pieces for n = 5, 7 or 8, so a proof that four are needed must use more than angles.",
    "pcites": [
     [
      "P2",
@@ -41657,7 +41677,7 @@
   {
    "group": "Few pieces",
    "title": "What is the least number of pieces from a regular n-gon to a rectangle?",
-   "text": "The value is known for n = 3, 4 and 6. For other n there is a gap between the best dissection and the best refereed or preprint lower bound.",
+   "text": "Published and preprint results give the value for n = 3, 4 and 6 only. For other n they leave a gap below the best known dissection.",
    "cites": [
     [
      "ST",
@@ -41669,11 +41689,19 @@
     ]
    ],
    "seq": "A362939",
-   "progress": "A manuscript gives 4 for n = 10 with polygonal pieces, and at least 4 for n = 9.",
+   "progress": "For simple polygonal pieces, manuscripts settle n = 10, where the least number is exactly 4, and show that n = 9 needs at least 4 and every n ≥ 5 at least (n + 2)/4. The first open cases are n = 5, 7, 8 and 9. Angle balance alone cannot decide whether 4 pieces suffice for n = 12. For curved cuts, under mild conditions on the pieces, a preprint gives at least (n + 8)/6.",
    "pcites": [
     [
      "P2",
-     "Theorems A and B"
+     "Theorems A and B, Proposition 6.3"
+    ],
+    [
+     "P1",
+     "Theorem C"
+    ],
+    [
+     "Pejo",
+     "abstract"
     ]
    ],
    "link": "10-rect"
@@ -41704,11 +41732,18 @@
   {
    "group": "Triangle and square",
    "title": "Do three pieces suffice if pieces may be turned over?",
-   "text": "Four pieces are optimal when turning over is forbidden. With turning over allowed the question is open.",
+   "text": "Four pieces are optimal when turning over is forbidden. Demaine, Kamata and Uehara ask what happens when it is allowed.",
    "cites": [
     [
      "DKU",
      "Section 6"
+    ]
+   ],
+   "progress": "A manuscript with a Lean formalization, awaiting peer review, states that three pieces never suffice.",
+   "pcites": [
+    [
+     "Kani",
+     "main theorem"
     ]
    ],
    "link": "3-4"
@@ -41747,6 +41782,17 @@
      "Section 6"
     ]
    ],
+   "progress": "A preprint answers the first question in the negative: every right triangle gives infinitely many rectangles. For the equilateral triangle it bounds the proportions and gives two rectangles without turning over. Two pieces make a rectangle from an equilateral triangle only if exactly one is turned over.",
+   "pcites": [
+    [
+     "Kiyo",
+     "abstract"
+    ],
+    [
+     "MT",
+     "Theorem 1.1"
+    ]
+   ],
    "link": "3-rect-n"
   },
   {
@@ -41759,11 +41805,19 @@
      "Section 6"
     ]
    ],
-   "progress": "A manuscript reduces this to twelve pairs, and shows that angles alone cannot settle eleven of them.",
+   "progress": "Angle balance rules out every pair except (4,3), (5,3), (5,4), (6,3), (6,4), (6,5), (7,3), (7,4), (8,3), (8,4), (8,6) and (9,3), and cannot by itself settle the last eleven. For (4,3), three pieces are impossible without turning over. A separate manuscript with a Lean formalization, awaiting peer review, states that no pair has a three-piece dissection.",
    "pcites": [
     [
      "P3",
      "Theorems A and B"
+    ],
+    [
+     "DKU",
+     "Theorem 1"
+    ],
+    [
+     "Kani",
+     "main theorem"
     ]
    ]
   },
@@ -41777,8 +41831,12 @@
      "footnote to the remark on lower bounds, Section 1"
     ]
    ],
-   "progress": "For polygonal pieces the lower bound for squares is published, and a manuscript extends it to rectangles. The upper-bound half is open.",
+   "progress": "For polygonal pieces, both halves are now claimed for squares and rectangles: s(n)/n and r(n)/n tend to 1/4. The lower bound is published for squares and in a manuscript for rectangles. The upper bound n/4 + o(n) is in a preprint whose proof was generated with Claude (Anthropic); it says nothing useful about small n. The lower bound for monotiles, q(n)/n ≥ 1/4, remains open.",
    "pcites": [
+    [
+     "SQ",
+     "Theorem 1.1 and Corollary 1.2"
+    ],
     [
      "KKU",
      "Theorem 8"
@@ -41797,6 +41855,13 @@
     [
      "ST",
      "remark on monotiles, Section 1"
+    ]
+   ],
+   "progress": "Only convex monotiles are covered so far: for n ≥ 7, forming one from a regular n-gon needs at least (n + 2)/6 pieces, and for n ≥ 9 two pieces never suffice.",
+   "pcites": [
+    [
+     "P1",
+     "Proposition 5.3"
     ]
    ],
    "seq": "A362938",
@@ -41838,11 +41903,33 @@
   {
    "group": "Inside-out dissections",
    "title": "Can the square be dissected inside out with three pieces?",
-   "text": "A manuscript shows that two pieces are impossible and four suffice.",
+   "text": "Two pieces are impossible and four suffice, so the least number is 3 or 4.",
    "cites": [
     [
      "IO",
-     "Section 5"
+     "Corollary 1.4 and Question 5.4"
+    ]
+   ]
+  },
+  {
+   "group": "Inside-out dissections",
+   "title": "Can any convex polygon be dissected inside out with two pieces?",
+   "text": "The question is open even for the equilateral triangle and the 3/2 × 1 rectangle.",
+   "cites": [
+    [
+     "IO",
+     "Question 5.3"
+    ]
+   ],
+   "progress": "No regular polygon with an even number of sides can, even if pieces may be turned over. So the regular hexagon, which has a three-piece dissection, needs exactly 3.",
+   "pcites": [
+    [
+     "IO",
+     "Theorem 1.3 and Corollary 1.4"
+    ],
+    [
+     "ARS",
+     "Fig. 4"
     ]
    ]
   },
