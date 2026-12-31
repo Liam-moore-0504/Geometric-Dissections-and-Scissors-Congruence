@@ -284,6 +284,7 @@ $('t').onchange = e => { t = +e.target.value || e.target.value; show(); };
 $('rule').onchange = e => { rule = e.target.value; show(d && d.id); };
 $('variants').onclick = e => { const b = e.target.closest('button'); if (b) show(b.dataset.id); };
 function fromHash() {
+  if (location.hash === '#participate') { show(d && d.id); return $('participate').scrollIntoView(); }   // menu link: keep the current pair
   const [a, b, r, id] = location.hash.slice(1).split('/'), x = +a, y = +b || b;
   if (x >= 3 && y && x !== y && cellOf(x, y)) { n = x; t = y; if (A.rules.some(q => q.id === r)) rule = r; }
   show(id);
